@@ -19,6 +19,13 @@
 				<property name="added_items" value="Backpack" />
 				<property name="added_item_counts" value="1" />
 			</action>
+			
+			<action class="SetItemSlots">
+				<property name="items_location" value="Equipment" />
+				<property name="items" value="armorPrimitiveHelmet,armorPrimitiveOutfit,armorPrimitiveGloves,armorPrimitiveBoots" />
+				<property name="item_counts" value="2,2,2,2" />
+			</action>
+			
 			<action class="AddQuest">
 				<property name="phase" value="1" />
 				<property name="quest" value="quest_whiteRiverCitizen1" />

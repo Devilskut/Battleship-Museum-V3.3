@@ -1,64 +1,60 @@
 <configs>
 	
   <append xpath="/recipes">
-			<!-- Unlocks at craftingFood Level 1 (with Grilled/Boiled Meat) -->
-	<recipe name="foodSaltedSalmon" count="1" craft_area="campfire" craft_time="25" tags="learnable">
-		<ingredient name="foodCanSalmon" count="1"/>
-		<ingredient name="resourceSalt" count="2"/>
-	</recipe>
+	  <!-- ==================== CUSTOM FOOD & DRINK RECIPES ==================== -->
 
-	<!-- Unlocks at craftingFood Level 2 (with Bacon & Eggs) -->
-	<recipe name="foodSaltedBaconAndEggs" count="1" craft_area="campfire" craft_tool="toolCookingPot" craft_time="30" tags="learnable">
-		<ingredient name="foodRawMeat" count="5"/>
-		<ingredient name="foodEgg" count="2"/>
-		<ingredient name="resourceSalt" count="1"/>
-	</recipe>
-
-	<!-- Unlocks at craftingFood Level 5 (with Meat Stew) -->
-	<recipe name="foodSaltedTunaStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" craft_time="45" tags="learnable">
-		<ingredient name="foodCanTuna" count="1"/>
-		<ingredient name="drinkJarBoiledWater" count="1"/>
-		<ingredient name="foodCropPotato" count="1"/>
-		<ingredient name="resourceSalt" count="2"/>
-	</recipe>
-
-				<!-- Unlocks at craftingFood Level 6 (with Steak & Potato) -->
-	<recipe name="foodSaltedSteakAndEggs" count="1" craft_area="campfire" craft_tool="toolCookingPot" craft_time="45" tags="learnable">
-		<ingredient name="foodRawMeat" count="8"/>
-		<ingredient name="foodEgg" count="3"/>
-		<ingredient name="resourceAnimalFat" count="1"/>
-		<ingredient name="resourceSalt" count="2"/>
-	</recipe>
-	
-
-	  <!-- Weak Coffee: Brewed straight from Sea Water + 1 Coffee Bean -->
-	  <recipe name="drinkJarWeakCoffee" count="1" craft_area="campfire" craft_tool="toolCookingPot" craft_time="15" tags="learnable">
+	  <!-- Weak Coffee: Sea Water + Coffee Beans (Available immediately at Level 0 in Campfire) -->
+	  <recipe name="drinkJarWeakCoffee" count="1" craft_area="campfire" craft_time="15">
 		  <ingredient name="drinkJarRiverWater" count="1"/>
 		  <ingredient name="resourceCropCoffeeBeans" count="1"/>
 	  </recipe>
 
-	  <!-- Cucumber Water: Uses clean Boiled Water (distilled from Sea Water) + Cucumbers -->
-	  <recipe name="drinkJarCucumberWater" count="1" craft_area="campfire" craft_tool="toolCookingPot" craft_time="20" tags="learnable">
+	  <!-- Cucumber Water: Boiled Water + 2 Cucumbers (Backpack Food/Cooking dropdown, unlocks at craftingFood Lv 7) -->
+	  <recipe name="drinkJarCucumberWater" count="1" craft_time="15" tags="learnable">
 		  <ingredient name="drinkJarBoiledWater" count="1"/>
 		  <ingredient name="Cucumber" count="2"/>
 	  </recipe>
 
-	  <!-- Brined Pickles: Uses Sea Water directly for the brine + Cucumbers + Salt -->
-	  <recipe name="foodPickles" count="2" craft_area="campfire" craft_tool="toolCookingPot" craft_time="30" tags="learnable">
+	  <!-- Pickles: 2 Cucumbers + Sea Water + Salt (Backpack Food/Cooking dropdown, unlocks at craftingFood Lv 2) -->
+	  <recipe name="foodPickles" count="1" craft_time="18" tags="learnable">
 		  <ingredient name="Cucumber" count="2"/>
 		  <ingredient name="drinkJarRiverWater" count="1"/>
 		  <ingredient name="resourceSalt" count="1"/>
 	  </recipe>
 
-	  <recipe name="foodTunaPickleSandwich" count="1" craft_time="10" tags="learnable">
-		  <ingredient name="foodShamSandwich" count="2"/>
+	  <!-- Salted Salmon: Canned Salmon + Salt (Campfire Food/Cooking dropdown, unlocks at craftingFood Lv 2) -->
+	  <recipe name="foodSaltedSalmon" count="1" craft_area="campfire" craft_time="8" tags="learnable">
+		  <ingredient name="foodCanSalmon" count="1"/>
+		  <ingredient name="resourceSalt" count="1"/>
+	  </recipe>
+
+	  <!-- Salted Bacon and Eggs: Bacon and Eggs + Salt (Campfire Food/Cooking dropdown, unlocks at craftingFood Lv 6) -->
+	  <recipe name="foodSaltedBaconAndEggs" count="1" craft_area="campfire" craft_time="20" tags="learnable">
+		  <ingredient name="foodBaconAndEggs" count="1"/>
+		  <ingredient name="resourceSalt" count="1"/>
+	  </recipe>
+
+	  <!-- Salted Steak and Eggs: Steak and Potato + Salt (Campfire Food/Cooking dropdown, unlocks at craftingFood Lv 14) -->
+	  <recipe name="foodSaltedSteakAndEggs" count="1" craft_area="campfire" craft_time="15" tags="learnable">
+		  <ingredient name="foodSteakAndPotato" count="1"/>
+		  <ingredient name="resourceSalt" count="1"/>
+	  </recipe>
+
+	  <!-- Tuna and Pickle Sandwich: Bread + Tuna + Pickles (Backpack Food/Cooking dropdown, unlocks at craftingFood Lv 8) -->
+	  <recipe name="foodTunaPickleSandwich" count="1" craft_time="8" tags="learnable">
+		  <ingredient name="foodCornBread" count="2"/>
 		  <ingredient name="foodCanTuna" count="1"/>
 		  <ingredient name="foodPickles" count="1"/>
 	  </recipe>
-	  
-	<recipe name="resourceCoal" count="1" craft_area="campfire" craft_time="10" >
-	    <ingredient name="resourceWood" count="1"/>
-	</recipe>
+
+	  <!-- Salted Tuna Stew: Canned Tuna + Potato + Corn + Salt + Water (Campfire Food/Cooking dropdown, unlocks at craftingFood Lv 14) -->
+	  <recipe name="foodSaltedTunaStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" craft_time="25" tags="learnable">
+		  <ingredient name="foodCanTuna" count="1"/>
+		  <ingredient name="foodCropPotato" count="1"/>
+		  <ingredient name="foodCropCorn" count="1"/>
+		  <ingredient name="resourceSalt" count="1"/>
+		  <ingredient name="drinkJarBoiledWater" count="1"/>
+	  </recipe>
 
 	<recipe name="vehicleGyrocopterRepairKit" count="1">
 		<ingredient name="vehicleWheels" count="3"/>
@@ -115,7 +111,7 @@
 			<ingredient name="resourceScrapBrass" count="50"/>
 		</recipe>
 
-		<recipe name="plantedCucumber1" count="1" tags="perkLivingOffTheLand">
+		<recipe name="plantedCucumber_plant1" count="1" tags="perkLivingOffTheLand">
 		<ingredient name="Cucumber" count="2" />
 		</recipe>
 

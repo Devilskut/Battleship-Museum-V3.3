@@ -13,7 +13,9 @@
 
 		<!-- Increases Dew Collector health (default vanilla MaxDamage is 200) -->
 		<set xpath="/blocks/block[@name='cntDewCollector']/property[@name='MaxDamage']/@value">1000</set>
-	
+
+	    <set xpath="/blocks/block[@name='cropsGrowingMaster']/property[@class='PlantGrowing']/property[@name='GrowthRate']/@value">30</set>
+
 	<insertafter xpath="/blocks/block[@name='concreteNoUpgradeMaster']">
 		<block name="corrugatedMetalNoUpgradeMaster2">
 			<property name="DescriptionKey" value="scrapIronGroupDesc"/>
@@ -1411,45 +1413,53 @@
 </insertafter>
 	
 	<append xpath="/blocks">
-		<block name="plantedCucumber1">
-		<property name="Extends" value="cropsGrowingMaster" param1="CustomIcon" />
-		<property name="CreativeMode" value="Player" />
-		<property class="PlantGrowing">
-		<property name="Next" value="plantedCucumber2" />
-		</property>
-		<property name="UnlockedBy" value="craftingSeeds" />
-		<property name="Shape" value="ModelEntity" />
-		<property name="Model" value="@:Entities/Plants/blueberry_plant_sproutPrefab.prefab" />
-		<property name="CustomIcon" value="Gurke"/>
-		<property name="PlaceAsRandomRotation" value="true" />
-		<drop event="Destroy" name="plantedCucumber1" count="1" />
-		<property name="SortOrder1" value="B957" />
-		<property name="Tags" value="seedSkill,seedMulti" />
-		<property name="SoundPickup" value="seeds_generic1_grab" />
-		<property name="SoundPlace" value="seeds_generic1_place" />
-		</block >
-	
-	<block name="plantedCucumber2">
-		<property name="Extends" value="cropsGrowingMaster" />
-		<property name="CreativeMode" value="Dev" />
-		<property class="PlantGrowing">
-			<property name="Next" value="plantedCucumber3" />
-		</property>
-		<property name="Shape" value="ModelEntity" />
-		<property name="Model" value="@:Entities/Plants/blueberry_plant_growthPrefab.prefab" />
-		<drop event="Destroy" name="plantedCucumber1" count="1" />
-	</block >
-
-		<block name="plantedCucumber3">
-			<property name="Extends" value="cropsHarvestableMaster" />	
-			<property name="CreativeMode" value="Dev" />
-			<property name="CustomIcon" value="Gurke"/>
-			<drop event="Harvest" name="Cucumber" count="2" tag="cropHarvest" />
-			<drop event="Harvest" name="Cucumber" prob="0.5" count="1" tag="bonusCropHarvest" />
-			<drop event="Harvest" name="Cucumber" count="1" tag="farmerBonusHarvest" />
-			<drop event="Harvest" name="plantedCucumber1" count="1" tag="farmerBonusSeed" />
-			<drop event="Destroy" name="plantedCucumber1" count="1" prob="0.5" />
+		<block name="plantedCucumber_plant1">
+			<property name="Extends" value="cropsGrowingMaster" />
+			<property name="CustomIcon" value="plantedPumpkin1"/>
+			<property name="CustomIconTint" value="#04B431" />
+			<property name="CreativeMode" value="Player"/>
+			<property name="UnlockedBy" value="perkLivingOffTheLand,plantedCucumber_plant1Schematic"/>
+			<property name="Material" value="Mcorn"/>
+			<property name="Shape" value="ModelEntity"/>
+			<property name="Model" value="#@modfolder:Resources/BattleshipCrops.unity3d?FantasyCucumber_plant 1"/>
+			<property name="ModelOffset" value="0,0,0"/>
+			<property name="MultiBlockDim" value="1,1,1"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="plantedCucumber_plant2"/>
+				<property name="GrowthRate" value="30"/>
+			</property>
+			<property name="Group" value="Food/Cooking"/>
+			<drop event="Destroy" name="plantedCucumber_plant1" count="1"/>
 		</block>
+
+		<block name="plantedCucumber_plant2">
+			<property name="Extends" value="plantedCucumber_plant1"/>
+			<property name="CustomIcon" value="Cucumber"/>
+			<property name="CreativeMode" value="Player"/>
+			<property name="Model" value="#@modfolder:Resources/BattleshipCrops.unity3d?FantasyCucumber_plant 2"/>
+			<property name="ModelOffset" value="0,0,0"/>
+			<property name="MultiBlockDim" value="1,1,1"/>
+			<property class="PlantGrowing">
+				<property name="Next" value="plantedCucumber_plantHarvest"/>
+				<property name="GrowthRate" value="30"/>
+			</property>
+			<drop event="Destroy" name="plantedCucumber_plant1" count="1"/>
+		</block>
+
+		<block name="plantedCucumber_plantHarvest">
+			<property name="Extends" value="cropsHarvestableMaster"/>
+			<property name="DescriptionKey" value="plantedCucumber_plantHarvest"/>
+			<property name="CustomIcon" value="Cucumber"/>
+			<property name="Shape" value="ModelEntity" />
+			<property name="Model" value="#@modfolder:Resources/BattleshipCrops.unity3d?FantasyCucumber_plantHarvest"/>
+			<property name="ModelOffset" value="0,0,0"/>
+			<property name="MultiBlockDim" value="1,1,1"/>
+			<property name="CreativeMode" value="Player"/>
+			<drop event="Harvest" name="Cucumber" count="2" tag="cropHarvest"/>
+			<drop event="Harvest" name="Cucumber" prob="0.5" count="1" tag="bonusCropHarvest"/>
+			<drop event="Destroy" name="plantedCucumber_plant1" count="1" prob="0.5"/>
+		</block>
+
 	</append>
 	
 	<append xpath="/blocks/block[@name='plantedAloe3Harvest' or @name='plantedAloeHarvestRandomHelper']">

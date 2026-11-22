@@ -28,11 +28,12 @@
   <property name="TriggerVolumeStart" value="24, 7, 2" />
   <property name="TriggerVolumeTriggers" value="6" />
   <property class="IndexedBlockOffsets">
-    <property class="Rally">
-      <property name="0" value="10, 9, 13" />
-    </property>
     <property class="TraderOnOff">
-      <property name="0" value="16, 9, 76" />
+      <property name="0" value="11, 9, 76" />
+      <property name="1" value="16, 9, 76" />
+    </property>
+    <property class="Rally">
+      <property name="0" value="3, 9, 40" />
     </property>
     <property class="POILight">
       <property name="0" value="14, 13, 80" />
@@ -42,7 +43,8 @@
       <property name="0" value="19, 9, 99" />
     </property>
     <property class="challenge_polymers">
-      <property name="0" value="16, 9, 82" />
+      <property name="0" value="11, 9, 82" />
+      <property name="1" value="16, 9, 82" />
     </property>
     <property class="challenge_cars">
       <property name="0" value="14, 9, 91" />
@@ -50,8 +52,8 @@
   </property>
   <property class="Stats">
     <property name="LightsVolume" value="14627.6" />
-    <property name="TotalVertices" value="633715" />
-    <property name="TotalTriangles" value="279874" />
+    <property name="TotalVertices" value="633691" />
+    <property name="TotalTriangles" value="279862" />
     <property class="BlockEntities">
       <property name="Vertices" value="579673" />
       <property name="Triangles" value="234314" />
@@ -69,8 +71,8 @@
       <property name="Triangles" value="228" />
     </property>
     <property class="ChunkMeshes3">
-      <property name="Vertices" value="64" />
-      <property name="Triangles" value="32" />
+      <property name="Vertices" value="40" />
+      <property name="Triangles" value="20" />
     </property>
     <property class="ChunkMeshes4">
       <property name="Vertices" value="0" />

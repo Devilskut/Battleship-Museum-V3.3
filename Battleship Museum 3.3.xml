@@ -3,53 +3,49 @@
 	<ServerGroup Name="USS New Jersey Battleship Museum Challenge" Logo="" Description="Can you escape the Battleship?">
 		<Server Name="USS New Jersey Battleship Museum Challenge V.3.3" Logo="">
 			<Description>
-				An overhaul mod pack for Release Ver.3.3 (B13) Stable.
+				An overhaul mod pack for Release Ver. 3.4 (b10).
 
-				This mod pack was created for a solo or dual survival challenge onboard an US Iowa-class Battleship (USS New Jersey BB-62), concept design and custom POIs engineered by Devilskut.
+				This mod pack was created for a solo or dual permadeath survival challenge onboard a full-scale Camden, NJ Waterfront replica of the US Iowa-class Battleship (USS New Jersey BB-62), concept design, custom POIs, items, and quests engineered by DevilsKut.
 
 				MAIN FEATURE OVERHAUL:
-				- This mod pack fully incorporates an accelerated "Learn by Doing" progression system powered by Spherii's custom mod engine. Your skills dynamically improve as you perform tasks in the field, bypassing standard rigid level gates for a more natural, responsive tactical growth curve.
+				- This mod pack fully incorporates a "Learn by Doing" progression system powered by Sphereii's custom mod engine. All 5 Attributes, General Perks, and all 23 Crafting Trees (rebalanced from 100 down to Max Level 20) dynamically improve as you perform tasks in the field—no magazine grind required (stay active to prevent skill decay). However, some zombies will also drop crafting skill books to aid in your mission.
 
-				Notes about this mini-mod changes and mechanics:
-				- Map and Logistics: Features five (5) existing pre-generated custom worlds allowing you to choose your starting area biome—Forest, Burnt, Desert, Snow, or the ultimate challenge, Wasteland.
-				- Important Tool Warning: Everything MUST be wrenched.
-				- Naval Fortifications and Transport: Deploys heavy automated defenses including 5D CWIS Turrets, 5D Patriot Mobile Launchers/Trailers, alongside tactical vehicle assets like the ATV Puma and Military Trailer.
-				- Custom made Battleship Museum POI, giving you everything you need to be able to complete your quests.
-				- Custom questline and challenges page to help guide you on your way.
+				Notes about this mod's changes and mechanics:
+				- Map and Logistics: Features five (5) pre-generated custom worlds allowing you to choose your starting area biome—Forest, Burnt, Desert, Snow, or the ultimate challenge, Wasteland.
+				- Important Wrench Rule: Wrench all vehicle parts (including tires) to level Vehicles, and wrench the 3 standard workstations of each type aboard to level Workstations—NEVER wrench special stations marked "Do Not Wrench"!
+				- Hardcore Water, Salt and Galley Cooking: Bare-handed drinking is disabled and boiling Sea Water produces Salt (not clean water). Find and repair the broken Dew Collectors aboard or use the Desalination Plant for clean Boiled Water, grow Cucumbers, and craft custom salted rations.
+				- 5 Starting Naval Classes and In-Game Guide: Open your Backpack Bundle and Class Bag at spawn to pick your class, and press ESC anytime in-game to read the full 3-tab Field Guide.
+				- Naval Fortifications and Transport: Deploys heavy automated defenses including 5D CIWS Turrets, 5D Patriot Mobile Launchers/Trailers, alongside tactical vehicle assets like the ATV Puma and Military Trailer.
+				- Custom-made Battleship Museum POI, giving you everything you need to survive and complete your quests.
+				- Custom 5-Stage questline and Challenges (Y) page to guide your escape.
 
 				THE Battleship Museum Challenge:
 
-
-
 				CHALLENGE RULES:
 
-				1: You must stay within the Battleship Museum grounds until you can build a repair kit and find your gyrocopter.
+				1: True Permadeath: You get ONE life. Bedrolls, Land Claim Blocks, and craftable vehicles are disabled. Stay within the Battleship Museum grounds until you build a Gyrocopter Repair Kit and escape from Devil's Airstrip to Trader Bob.
 
-				2: The rubble on the ground and water around the Battleship is spicy and as such may NOT be used to support any structures, or to grow any crops,
-				unless you can do this WITHOUT touching it.
+				2: The rubble/ground surrounding the Battleship is SPICY and the harbor water is lethal—jumping completely into the water or stepping into the radiated perimeter will end your challenge immediately, and neither may be used to support structures or grow crops.
 
 				3: You may NOT mine or dig under the Battleship.
 
-				4: You may only use one of the Six (6) Group preset difficulties, It's recommended to have respawns set to 5 days groups and 7 days solo and turn airdrops OFF.
+				4: Choose one of the Six (6) Naval Tour preset difficulties (Deck Tourist through Admiral of the Museum). Recommended settings: Permadeath / Delete All on Death, 7-Day Blood Moon, 0% Jar Return, and Air Drops OFF.
 
-				5: Trader Hours are set to 6 AM and 12pm (noon) sharp!
+				5: Trader Hugh's Admissions Building hours are set to 6:00 AM to 12:00 PM (Noon) SHARP! Staying inside past noon will dump you into the lethal harbor or radiated perimeter.
 
-				6: You must survive until you are able to repair your gyrocopter and fly to your Trader.
+				6: Stage 5 Bragging Rights (Wall of Heroes): Reach Trader Bob, refuse the payout, lock down his shop, and survive the final harbor horde in one permadeath life—post a screenshot of your victory in DevilsKut's Discord (https://discord.gg) to claim your permanent plaque on the Wall of Heroes!
 
 				Additional thanks for permission to use following modlets by their respective creator(s):
 
-				Military Blocks							-Author: Cannon_Fodder83,Shrader971
-				0-Score	, Learn by doing				-Author: Spherii
+				Military Blocks							-Author: Cannon_Fodder83, Shrader971
+				0-SCore, Learn by Doing					-Author: Sphereii
 
+				Shout outs and thanks to the mod authors, Special CPB Blocks permission by StallionsDen CP Team, SarahAndJeff, TFP, Specter (toSarahandjeff).
 
-				Shout outs and thanks to the mod authors, Special CPB Blocks permission by StallionsDen CP Team, SarahAndJeff, TFP. Specter(toSarahandjeff).
-
-				For full details, check the forum post here: *No post*
-
-				Found a bug or poi stability issue and wish to let us know? open an issues ticket.
+				Join the Official Discord for support, bug reports, and Wall of Heroes submissions: https://discord.gg
 
 			</Description>
-			<Version>3.3 (B13) Stable</Version>
+			<Version>3.4 (b10)</Version>
 			<EAC>Disabled</EAC>
 			<Discord>https://discord.gg</Discord>
 			<Donate></Donate>
@@ -60,3 +56,5 @@
 		</Server>
 	</ServerGroup>
 </Servers>
+
+

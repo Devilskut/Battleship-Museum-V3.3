@@ -2,7 +2,7 @@
 
 	<remove xpath="/windows/window[@name='mainMenuNews']" />
 	<remove xpath="/windows/window[@name='menuBackground']" />
-	<set xpath="/windows/window[@name='menuBackground']//video/@uri">@modfolder(BattleshipChallenge):Video/MenuBackground.webm</set>
+	
 	
 	<append xpath="/windows">
 	<window name="menuBackground" anchor="Center" pos="0,0" width="1050" height="780" depth="-5">
@@ -14,4 +14,5 @@
 	
 	</append>
 
+	
 </config>

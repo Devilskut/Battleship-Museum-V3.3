@@ -1,5 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
-	<xml>
+<configs>
 		<set xpath="/windows/window[@name='windowTargetBar']/@visibility">always</set>
-	</xml>
+
+			<append xpath="/windows">
+				<window name="windowUSSNJFieldManual" anchor="CenterCenter" pos="-380,360" width="720" height="800" depth="20">
+					<!-- Solid Dark Naval Hull Background & Steel Blue Border -->
+					<sprite depth="0" name="bg" color="14,20,28,255" type="sliced" />
+					<sprite depth="1" name="border" color="70,130,180,255" type="sliced" fillcenter="false" />
+
+					<!-- Custom PNG Header Banner (Loaded from UIAtlases\ItemIconAtlas\ussnj_header.png) -->
+					<texture depth="2" name="headerBanner" pos="2,-2" width="716" height="96" texture="@modfolder:UIAtlases/ItemIconAtlas/ussnj_header.png" />
+
+					<!-- V3.4 Interactive TabSelector Controller (Shifted down to sit below the 96px banner) -->
+					<rect name="tabs" controller="TabSelector" pos="0,-104" select_tab_contents_on_open="true">
+
+						<!-- Clickable Tab Buttons Bar -->
+						<rect name="tabsHeader" pos="20,0" width="680" height="38" depth="3">
+							<!-- Tab 1 Button -->
+							<rect controller="TabSelectorButton" pos="0,0" width="220" height="36">
+								<button depth="1" name="clickable" sprite="menu_empty" defaultcolor="28,42,58,255" hovercolor="45,75,105,255" selectedcolor="35,75,115,255" type="sliced" selected="{tab_selected}" sound="[paging_click]" />
+								<label depth="2" pos="0,-6" width="220" height="26" text="{tab_name_localized}" font_size="16" color="{# tab_selected ? '255,215,0,255' : '176,196,222,255' }" justify="center" />
+							</rect>
+
+							<!-- Tab 2 Button -->
+							<rect controller="TabSelectorButton" pos="230,0" width="220" height="36">
+								<button depth="1" name="clickable" sprite="menu_empty" defaultcolor="28,42,58,255" hovercolor="45,75,105,255" selectedcolor="35,75,115,255" type="sliced" selected="{tab_selected}" sound="[paging_click]" />
+								<label depth="2" pos="0,-6" width="220" height="26" text="{tab_name_localized}" font_size="16" color="{# tab_selected ? '255,215,0,255' : '176,196,222,255' }" justify="center" />
+							</rect>
+
+							<!-- Tab 3 Button -->
+							<rect controller="TabSelectorButton" pos="460,0" width="220" height="36">
+								<button depth="1" name="clickable" sprite="menu_empty" defaultcolor="28,42,58,255" hovercolor="45,75,105,255" selectedcolor="35,75,115,255" type="sliced" selected="{tab_selected}" sound="[paging_click]" />
+								<label depth="2" pos="0,-6" width="220" height="26" text="{tab_name_localized}" font_size="16" color="{# tab_selected ? '255,215,0,255' : '176,196,222,255' }" justify="center" />
+							</rect>
+						</rect>
+
+						<!-- Tab Pages (Automatically Linked 1-to-1 with TabSelectorButtons Above) -->
+						<rect name="tabsContents" pos="28,-48" width="664" height="636" depth="3">
+							<!-- Page 1: Ship & Story -->
+							<rect controller="TabSelectorTab" tab_key="tabHistory" tab_caption_key="ussnjTab1Title" tab_sprite="ui_game_symbol_book">
+								<label depth="3" name="guideText1" pos="0,0" width="664" height="636" text_key="ussnjHistoryTabDesc" font_size="19" justify="left" spacing_y="3" />
+							</rect>
+
+							<!-- Page 2: Learn By Doing -->
+							<rect controller="TabSelectorTab" tab_key="tabLBD" tab_caption_key="ussnjTab2Title" tab_sprite="ui_game_symbol_skills">
+								<label depth="3" name="guideText2" pos="0,0" width="664" height="636" text_key="noteDuke01Desc" font_size="19" justify="left" spacing_y="3" />
+							</rect>
+
+							<!-- Page 3: Survival & Escape -->
+							<rect controller="TabSelectorTab" tab_key="tabEscape" tab_caption_key="ussnjTab3Title" tab_sprite="ui_game_symbol_twitch_horde">
+								<label depth="3" name="guideText3" pos="0,0" width="664" height="636" text_key="ussnjGuideTab3Desc" font_size="19" justify="left" spacing_y="3" />
+							</rect>
+						</rect>
+
+					</rect>
+				</window>
+
+
+
+			</append>
+
+		</configs>
 	

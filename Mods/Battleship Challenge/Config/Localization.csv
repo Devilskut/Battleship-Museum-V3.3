@@ -2,9 +2,15 @@ Key,English
 goGameWorld,[FF4F00]Select LBD (BIOME)[-] V3
 goLootRespawnDays,Loot Respawn[FF4F00]Select 7 Days [-]
 
-noteDuke01,"Note from Devilskut"
+ussnjTab1Title,I. SHIP & STORY
+ussnjTab2Title,II. LEARN BY DOING
+ussnjTab3Title,III. SURVIVAL & ESCAPE
 
-noteDuke01Desc,"Welcome to the Battleship Museum Overhaul!\n\nYou have been taken captive by Trader Hugh. To earn your freedom, you must survive long enough to escape via Devil's Air Strip." />
+ussnjHistoryTabDesc,"[FFD700]USS NEW JERSEY (BB-62) — CAMDEN MUSEUM REPLICA[-]\n[B0C4DE]Permadeath Escape Challenge • Built and modded by DevilsKut[-]\n\n[00FFFF]THE STORY & TRADER HUGH'S LOCKDOWN[-]\nModeled after the Battleship New Jersey Museum on the Camden, NJ waterfront, this 887-foot dreadnought is now Trader Hugh's fortified prison. Hugh holds the Admissions Building on the pier—his doors open [FFD700]6:00 AM to 12:00 PM (Noon) SHARP[-]. Staying inside the trader area past noon sharp is not advised—you will be dumped into the lethal harbor or into the radiated field.\n\n[00FFFF]6 DIFFICULTY TIERS & FIRST 60 SECONDS[-]\n• [FFD700]Choose Your Tour Preset:[-] Scale your run from [FFD700]Deck Tourist[-] (Easy) and [FFD700]Harbor Sightseer[-] (Default) up to [FFD700]Galley Regular, Chief Boatswain, Fleet Historian[-], or [FF5555]Admiral of the Museum[-] (Extreme).\n\n• [FFD700]Open Your Backpack Bundle & Class Bag:[-] Your Stone Axe deals [FF5555]-90% zombie damage[-]. Craft your Class Kit immediately ([FFD700]Ordnance, Security, Bio-Warfare, Recon, or Systems Engineer[-]), and you already have standard-issue armor equipped.\n\n[00FFFF]DECK-BY-DECK COMPARTMENTS TO SEARCH[-]\n• [FFD700]Weapons Room & Turrets:[-] Fire-control stations for active [FFD700]20mm Phalanx CIWS[-], [FFD700]Patriot launchers[-], three [FFD700]16-inch/50 triple turrets[-], six [FFD700]5-inch/38 twin mounts[-], Tomahawk/Harpoon missile decks & 25mm Bushmasters.\n• [FFD700]Bridge, CIC, Quarters & Services:[-] Search conning tower, CIC, Crew/Officer Quarters, Barbershop, Laundry, [FFD700]Mailroom[-] & Brig for safes, Old Cash, schematics & mail parcels.\n• [FFD700]Medical Bay, Morgue, Galleys & Engineering:[-] Scavenge [FFD700]Medical & the Morgue[-] for antibiotics, beakers & meds; galleys for cooking gear & canned fish; and Engineering turbines for resources, pipes & parts."
+	
+noteDuke01Desc,"[FFD700]LEARN BY DOING (LBD) — MOD BY SPHEREII[-]\n\n[00FFFF]1. NO MAGAZINE GRIND — CRAFT, FIGHT & WRENCH TO UNLOCK TIERS[-]\nPowered by Sphereii's Learn By Doing system, all 5 Attributes ([FFD700]Perception, Strength, Fortitude, Agility, Intellect[-]), [FFD700]General Perks[-], and [FFD700]all 23 Crafting Trees[-] (rebalanced from [FFD700]100 down to Max Level 20[-]) level automatically through hands-on use—not skill points or magazine farming. However, some zombies will also drop crafting and skill books to aid in your mission.\n\n[00FFFF]2. TALENT & ATTRIBUTE TRAINING EXAMPLES[-]\n• [FFD700]Strength & Perception:[-] Power attacks pay [FFD700]5x XP[-] vs. light hits ([FFD700]Pummel Pete, Skull Crusher, Boomstick, Miner 69'er & Pack Mule[-]). Headshots, armored hits, lockpicking, digging & full car/machine teardowns ([FFD700]+25 XP[-]) train [FFD700]Dead Eye, Penetrator, Lock Picking, Treasure Hunter & Salvage Ops[-].\n• [FFD700]Agility & Fortitude:[-] Train [FFD700]Hidden Strike, From the Shadows, Run & Gun & Parkour[-] via sneak hits, dark crouch-movement, shooting on the move & survivable drops. Taking hits, sprinting, healing & eating train [FFD700]Armor, Pain Tolerance, Cardio, Healing Factor & Slow Metabolism[-].\n• [FFD700]Intellect, Vehicles & Workstations:[-] Quests & trading train [FFD700]Daring Adventurer & Better Barter[-]; long crafts train [FFD700]Grease Monkey & Master Chef[-]. Wrench [FFD700]all vehicle parts—including tires[-]—to level Vehicles, and wrench the [FFD700]3 standard workstations of each type[-] aboard to level Workstations (except the 'Do Not Wrench' stations).\n\n[00FFFF]3. FAST TRAINING TIPS & SKILL DECAY WARNING[-]\n• [FFD700]Quick Gains:[-] Craft & use [FFD700]Band Aids[-] (1 Leather + 5 Cloth) to train [FFD700]Physician[-]; carry heavy loads to train [FFD700]Pack Mule[-].\n• [FF5555]Decay Tickers:[-] Attributes and Crafting Skills slowly decay if neglected—stay active across combat, wrenching, cooking & crafting."  
+
+ussnjGuideTab3Desc,"[FFD700]PERMADEATH RULES, RECIPES & ESCAPE ROADMAP[-]\n\n[00FFFF]1. HARDCORE SURVIVAL, WATER & CUSTOM RECIPES[-]\n• [FF5555]Instant-Death Hazards:[-] Never jump into the harbor water or step into the [FF5555]SPICY radiated perimeter[-]. Bedrolls, Land Claims, and craftable vehicles are disabled.\n• [FFD700]Sea Water = Salt (Not Boiled Water!):[-] Boiling Sea Water makes [FFD700]Salt[-]—clean Boiled Water only comes from repaired or crafted (LVL 6 workstations) [FFD700]Dew Collectors[-]. Salt has been added to most vanilla recipes as well as new crafted recipes for example [FFD700]Cucumber Water[-] and [FFD700]Salted Tuna Stew[-].\n• [FFD700]Crafting Shortcuts:[-] Any crop crafts into [FFD700]Seeds for 2 crops[-] (no perk needed); check recipes for [FFD700]Old Cash, Acid & Beakers[-].\n\n[00FFFF]2. FOLLOW THE 5 CHALLENGE STAGES (PRESS 'Y')[-]\n• [FFD700]Stage 1–2:[-] Open Backpack/Class Bag, meet Hugh (6 AM–12 PM), [FFD700]find & repair broken Dew Collectors[-], plant Farm Plots, and trees.\n• [FFD700]Stage 3–4:[-] Survive Hugh's Toll-Booth, Engineering Trap & Yacht Party missions and if needed survive the Day 7 Blood Moon, craft the [FFD700]Gyrocopter Repair Kit[-], and fly from Devil's Airstrip to Trader Bob.\n• [FFD700]Stage 5 (Bragging Rights — Wall of Heroes):[-] Reach Trader Bob and refuse the payout—lock down his shop, survive the final harbor horde in one permadeath life, and post a screenshot of your victory in [FFD700]DevilsKut's Discord (discord.gg/jxXMkH5NuS)[-] to claim your permanent plaque on the Wall of Heroes!\n\n[00FFFF]3. CUSTOM THREATS, SECRETS & LOOT BAGS[-]\nWatch for [FF5555]secret wall shortcuts[-] and traps aboard the ship. Kill leaping [FFD700]Nutty Monkeys[-] (DK Bomb) at range and watch for [FFD700]Feral Ashblast, Bastard From Hell, MicroTech[-] (50% resist) & Colonel Sanders."
 
 drinkJarRiverWater,Sea Water
 drinkJarRiverWaterDesc,Unfiltered sea water collected from open water sources. Boil it down in a campfire with a cooking pot to harvest salt.
@@ -45,9 +51,12 @@ Trader_dock,Museum Trader
 Spicy_Sea_10,Yacht Club
 ENTRANCE_TRAP,Museum Toll Booths
 
-creativeMenuBlockGroupDesc,Cucumber (POI)
-plantedCucumber2,Cucumber (Growing)
-Cucumber seed, Cucumber (Seed)
+plantedCucumber_plant1,Cucumber (Seed)
+plantedCucumber_plant1Desc,"Plant in a farm plot or fertile soil to grow fresh cucumbers. Essential for crafting Cucumber Water and Salted Pickles."
+plantedCucumber_plant2,Cucumber (Growing)
+plantedCucumber_plant2Desc,"A growing cucumber vine. Give it time to mature before harvesting."
+plantedCucumber_plantHarvest,Cucumber (Ripe)
+plantedCucumber_plantHarvestDesc,"A ripe cucumber vine ready to harvest for fresh cucumbers and seeds."
 
 Biker Bag,Duffle Bag
 Chip Bag,Duffle Bag
@@ -72,7 +81,7 @@ ChemiestationCustom,Chemistry Station Do not wrench
 Workbench1,Workbench Do not wrench
 drinkCanMegaCrush,Goldens Swallow
 medicalFirstAidBandage2,Band Aid
-plantedCucumber1,Cucumber seed
+
 
 gunT4Minigun,Minigun
 MinigunDesc," Very beefy and heavy gun "You will be slowed" "
@@ -327,55 +336,58 @@ challengeMeetHughDesc,"Trader Hugh is a grizzled veteran holed up in the Admissi
 challengeMeetBobShort,Meet Trader Bob
 challengeMeetBobDesc,"Bob's Salvage is home to scrapped vehicles,broken appliances, and local gear-head Trader Bob.If you are in the market for Vehicles and tools he's the man to talk to."
 
-
 # --- Trader Joel ---
 challengeMeetJoelShort,Meet Trader Shadow_Floodlight
 challengeMeetJoelDesc,"Track down Trader Shadow_Floodlight at his heavily fortified Hunter's Camp. Try and not bring any of those zed heads with you."
 
+
 loadingTipBattleship1_title,Seeds
-loadingTipBattleship1,"All seed crafting is unlocked by default, and some seeds only require a couple of food items to craft."
+loadingTipBattleship1,"All crop seed recipes are unlocked by default and only require 2 crops to craft—no Living Off The Land perk needed."
 
-loadingTipBattleship2_title,Jars
-loadingTipBattleship2,"The jar return should be set to ZERO. They can be found in loot or crafted in the forge."
+loadingTipBattleship2_title,Jars & Hydration
+loadingTipBattleship2,"Empty jars are not returned when drinking, and bare-handed drinking is disabled. Loot or forge empty jars, and repair the ship's broken Dew Collectors for clean water."
 
-loadingTipBattleship3_title,Books
-loadingTipBattleship3,"Books are shared among all players, and all zombies have a chance to drop certain types of books."
+loadingTipBattleship3_title,Books & Loot Bags
+loadingTipBattleship3,"Schematics are shared among players, and zombies have a 33% chance to drop specialty loot bags—watch for Medical, Soldier, Bio, Utility, and Boss bags."
 
-loadingTipBattleship4_title,Cucumbered?
-loadingTipBattleship4,"Becoming encumbered advances the Pack Mule skill, but it also increases your chances of death onboard the ship."
+loadingTipBattleship4_title,Encumbered?
+loadingTipBattleship4,"Carrying heavy loads automatically trains your Pack Mule skill, but being slowed down in tight below-deck corridors can cost you your life."
 
-loadingTipBattleship5_title,Water Source
-loadingTipBattleship5,"Look for the Desalination Plant onboard for water, or dip into the harbor. Be careful—don't jump completely in, or it will end your challenge!"
+loadingTipBattleship5_title,Water & Salt
+loadingTipBattleship5,"Boiling Sea Water in a cooking pot produces Salt—NOT clean water. Use repaired Dew Collectors for clean Water, and never jump all the way into the harbor!"
 
-loadingTipBattleship6_title,Resources
-loadingTipBattleship6,"Resources are scarce on the ship, but you will be able to find or craft everything you need to complete the challenge. Some resources, like old cash, are used in unique recipes—so make sure you check the recipes for EVERYTHING. Additionally, rare resources like acid, antibiotics, and beakers can now be crafted or looted from zombies."
+loadingTipBattleship6_title,Resources & Recipes
+loadingTipBattleship6,"Resources are scarce aboard the Museum, so check recipes for EVERYTHING—including Old Cash, Arrows and bolt, Acid, Beakers, and Antibiotics."
 
-loadingTipBattleship7_title,Crafting Skills
-loadingTipBattleship7,"In this challenge, you learn by doing."
+loadingTipBattleship7_title,Learn By Doing (Max Level 20)
+loadingTipBattleship7,"There is no magazine grind—every attribute, perk, and all 23 crafting trees (rebalanced from 100 down to Max Level 20) level through hands-on use. Stay active across combat, cooking, and crafting to prevent skill decay."
 
 loadingTipBattleship8_title,Trying to Leave?
-loadingTipBattleship8,"Trying to leave the Naval Museum is not advised. The ground is SPICY, and the air surrounding the area is radiated—stepping out will end your challenge..."
+loadingTipBattleship8,"Trying to leave the Camden Naval Museum on foot is fatal. The surrounding ground is SPICY and the air is radiated—stepping out ends your challenge instantly."
 
-loadingTipBattleship9_title,Wrench
-loadingTipBattleship9,"Use this on everything! All car parts including tires, hoods and fenders."
+loadingTipBattleship9_title,Wrench Smart
+loadingTipBattleship9,"Wrench all car parts (including tires, hoods, and fenders) to level Vehicles, and wrench the 3 standard workstations of each type aboard to level Workstations—NEVER wrench stations marked 'Do Not Wrench'!"
 
 loadingTipBattleship10_title,Special Thanks
-loadingTipBattleship10,"Special thanks to Spherii for the custom code."
+loadingTipBattleship10,"Built by DevilsKut, with special thanks to Sphereii for the custom Learn By Doing code."
 
 loadingTipBattleship11_title,Horde Night
-loadingTipBattleship11,"Horde night? Better suck it up, buttercup. This should be set to 7 days... to die!"
+loadingTipBattleship11,"Horde Night? Better suck it up, buttercup—set to every 7 days."
 
 loadingTipBattleship12_title,Battleship Resources
-loadingTipBattleship12,"Resource gathering has many changes from vanilla. Clay soil, for example, can be harvested from potted plants, farm plots, and destroyed stone."
+loadingTipBattleship12,"Resource gathering is heavily customized from vanilla—clay soil, for example, can be harvested directly from potted plants, farm plots, and destroyed stone."
 
 loadingTipBattleship13_title,Search Everywhere
-loadingTipBattleship13,"For a military vessel, there are considerable nooks, crannies, hidey-holes, and hidden stashes all over the place. Some say there are secret shortcuts within the walls too! Navy brass would be rolling in their graves if they weren't ambling around in hordes of the reanimated dead..."
+loadingTipBattleship13,"This 887-foot dreadnought is packed with hidden stashes, locked compartments, and secret wall shortcuts. Check the Weapons Room, CIC, Brig, Morgue, Mailroom, and Engineering."
 
 loadingTipBattleship14_title,Medic!
-loadingTipBattleship14,"Want to level up medical use your "band aids" to help level your skills in physician."
+loadingTipBattleship14,"Want to level your Physician skill? Craft and use 'band aids' (1 Leather + 5 Cloth) to train medical skills through hands-on practice."
 
-loadingTipBattleship15_title,Permadeath
-loadingTipBattleship15,"This has been designed for a Permadeath challenge."
+loadingTipBattleship15_title,Permadeath & Curfew
+loadingTipBattleship15,"Designed for true Permadeath: bedrolls, land claims, and craftable vehicles are disabled. Remember—Trader Hugh's doors are only open 6:00 AM to 12:00 PM SHARP!"
+
+loadingTipBattleship16_title,Wall of Heroes — Bragging Rights
+loadingTipBattleship16,"Escaping the Museum is only half the battle. At Trader Bob's compound, refuse the payout, lock down the shop, and survive the final harbor horde in one permadeath life—then take a screenshot of your completed challenge and post it in DevilsKut's Discord (discord.gg/jxXMkH5NuS) to earn your permanent plaque on the Wall of Heroes!"
 
 dishongTowerBundle,Battleship Starter Items,,
 dishongTowerBundleDesc,Starter items for the Battleship challenge.,,

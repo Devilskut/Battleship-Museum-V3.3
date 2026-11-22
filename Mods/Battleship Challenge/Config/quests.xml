@@ -80,7 +80,6 @@
 			<property name="category_key" value="quest"/>
 			<property name="difficulty_tier" value="5"/>
 			<property name="offer_key" value="quest_BattleshipMuseum" />
-			<property name="login_rally_reset" value="true"/>
 			<property name="extra_tags" value="" param1="extra_tags"/>
 			<property name="shareable" value="true"/>
 
@@ -96,8 +95,9 @@
 
 			<action type="TrackQuest"/>
 
+			<!-- Reduced completion_distance to 15 so it doesn't instant-complete at spawn before chunks load -->
 			<objective type="GotoPOISDX, SCore" value="10-6000" phase="1">
-				<property name="completion_distance" value="50" />
+				<property name="completion_distance" value="15" />
 				<property name="phase" value="1" />
 				<property name="PrefabName" value="Museum_Entrance" />
 				<property name="nav_object" value="quest" />
@@ -122,12 +122,13 @@
 				<property name="nav_object" value="fetch_container"/>
 			</objective>
 
+			<!-- Increased radius from 25 to 50 to cover the entire Battleship/Museum POI footprint -->
 			<objective type="POIStayWithin">
 				<property name="phase" value="3"/>
-				<property name="radius" value="25"/>
+				<property name="radius" value="50"/>
 			</objective>
 
-			<action type="UnlockPOI" >
+			<action type="UnlockPOI">
 				<property name="phase" value="4"/>
 			</action>
 
@@ -137,11 +138,10 @@
 			</objective>
 
 			<reward type="Exp" value="5060"/>
-			<reward type="Quest" id="quest_BattleshipMuseum6"/> 
-
+			<reward type="Quest" id="quest_BattleshipMuseum6"/>
 			<reward type="LootItem" id="groupQuestWoodShapes" ischosen="true" value="2"/>
-
 		</quest>
+
 		<quest id="quest_BattleshipMuseum6">
 			<property name="name_key" value="quest_BattleshipMuseum6" param1="name"/>
 			<property name="subtitle_key" value="quest_BattleshipMuseum6_subtitle"/>

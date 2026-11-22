@@ -498,7 +498,7 @@
 
     <!-- Add Cucumber Seeds to seed loot groups -->
     <append xpath="/lootcontainers/lootgroup[contains(@name, 'seeds') or contains(@name, 'Seeds')]">
-        <item name="plantedCucumber1" count="1,2" prob="0.8"/>
+        <item name="plantedCucumber_plant1" count="1,2" prob="0.8"/>
     </append>
 
 	<append xpath="/lootcontainers">
