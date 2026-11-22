@@ -1418,7 +1418,7 @@
 			<property name="CustomIcon" value="plantedPumpkin1"/>
 			<property name="CustomIconTint" value="#04B431" />
 			<property name="CreativeMode" value="Player"/>
-			<property name="UnlockedBy" value="perkLivingOffTheLand,plantedCucumber_plant1Schematic"/>
+			<property name="UnlockedBy" value="perkLivingOffTheLand"/>
 			<property name="Material" value="Mcorn"/>
 			<property name="Shape" value="ModelEntity"/>
 			<property name="Model" value="#@modfolder:Resources/BattleshipCrops.unity3d?FantasyCucumber_plant 1"/>
@@ -1705,7 +1705,7 @@
 			<property name="FilterTags" value="MC_building,SC_electrical"/>
 		</block>
 	</insertafter>
- <insertafter xpath="/blocks/block[@name]/property[1]">
+   <insertafter xpath="/blocks/block[@name]/property[1]">
 		<property name="CreativeMode" value="None"/>
 	</insertafter>
 	<set xpath="/blocks/block[@name]/property[@name='CreativeMode']/@value">None</set> 

@@ -111,7 +111,7 @@
 			<ingredient name="resourceScrapBrass" count="50"/>
 		</recipe>
 
-		<recipe name="plantedCucumber_plant1" count="1" tags="perkLivingOffTheLand">
+		<recipe name="plantedCucumber_plant1" count="1">
 		<ingredient name="Cucumber" count="2" />
 		</recipe>
 
