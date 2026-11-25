@@ -82,6 +82,10 @@ Workbench1,Workbench Do not wrench
 drinkCanMegaCrush,Goldens Swallow
 medicalFirstAidBandage2,Band Aid
 
+Completion,Finale Ticket: Escape to Freedom
+CompletionDesc,"[00FF00]ENDING A: THE ESCAPE[-]\n\nRead this ticket to trigger the Trader Mechanic airfield showdown. Clear the final perimeter and secure your ride off the island."
+Bragging Rights,Finale Ticket: Bragging Rights
+BraggingRightsDesc,"[FF00BF]ENDING B: BRAGGING RIGHTS[-]\n\nRead this ticket to stand and fight the incoming horde for Trader Bob. Prove you own the battleship and claim ultimate bragging rights."
 
 gunT4Minigun,Minigun
 MinigunDesc," Very beefy and heavy gun "You will be slowed" "
@@ -446,8 +450,28 @@ Challenge_Completion_subtitle,"Escape Complete!"
 Challenge_Completion_description,"Congratulations! You defied Trader Hugh's tyrannical hold, survived the treacherous gauntlet of the battleship and the yacht party, and successfully executed your airborne escape. Your forced labor at the forge is over, and your true survival story begins now."
 
 
+quest_Battleship_FinaleChoice,The Final Call
+quest_Battleship_FinaleChoice_subtitle,Choose Your Endgame
+quest_Battleship_FinaleChoice_description,"The airstrip is secure, but your final move is up to you. Speak with the Trader and choose your ticket: [00FF00]Completion[-] to fly out, or [FF00BF]Bragging Rights[-] to stand and fight at Trader Bob's rather than tucking your tail and running."
+
+challenge_BattleshipMuseum05_Alt,quests,The Final Breakout
+challenge_BattleshipMuseum05_Alt_subtitle,Escape to Freedom
+challenge_BattleshipMuseum05_Alt_description,quests,Quest,,,You've chosen to break out for good. Push through the final compound, secure your ride, and leave the harbor behind.
+challenge_BattleshipMuseum05_Alt_offer,quests,Quest,,,Take the Completion Ticket, clear the final compound, and fly out to freedom.
+
+challenge_BattleshipMuseum05,Stand and Fight: Hold Trader Bob's
+challenge_BattleshipMuseum05_subtitle,Bragging Rights
+challenge_BattleshipMuseum05_description,"Rather than tucking your tail and running, you're digging in right where you landed. Fortify Trader Bob's compound, wipe out the incoming infected, and claim ultimate bragging rights."
+challenge_BattleshipMuseum05_offer,"Rather than tucking your tail and running, hold your ground at Trader Bob's compound and clear every last infected at the landing zone."
+
 Congrats,"Battleship Challenge Complete"
 Congrats_message,"Congrats!  You have completed the Battleship Museum Challenge! GG!! Thank you for playing! If you are up for another challenge Please try the [FFFF00] Destroyer of Dreams High Seas [-] and [FFFF00] Aircraft Carrier Challenge High Seas [-]on the 7D2D Mod launcher by Sphereii or on 7daystodiemods.com"
+
+Challenge_Completion_BraggingRights,Victory: Ultimate Bragging Rights
+Challenge_Completion_BraggingRights_subtitle,You Stood Your Ground
+Challenge_Completion_BraggingRights_description,"You refused to run and held Trader Bob's compound against the worst the island had to throw at you. You didn't just survive—you conquered the USS New Jersey Battleship Museum challenge."
+BraggingRights_Congrats_Title,"ULTIMATE BRAGGING RIGHTS!"
+Congrats_message_BraggingRights,"[FF00BF]YOU STOOD YOUR GROUND AND WON![-]\n\nRather than tucking your tail and running, you held the landing zone at Trader Bob's and wiped out the final onslaught. Nobody on the island can question your grit—you've earned true Bragging Rights!"
 
 
 

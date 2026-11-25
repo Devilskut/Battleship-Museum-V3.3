@@ -1,7 +1,7 @@
 ﻿<configs>
 
 		<!-- Both unmodded and modded outputs produce clean Drinking Water -->
-		<set xpath="/blocks/block[@name='cntDewCollector']/property[@name='OutputTypes']/@value">{water,jar,1,1,1,drinkJarBoiledWater,drinkJarBoiledWater,2,2,6000,10000,collector_complete_item}</set>
+		<set xpath="/blocks/block[@name='cntDewCollector']/property[@name='OutputTypes']/@value">{water,jar,1,1,1,drinkJarBoiledWater,drinkJarBoiledWater,2,2,1200,1200,collector_complete_item}</set>
 
 		<!-- Keep toolDewFilter as the strict lock on slot 3 so empty jars CANNOT go into slot 3 -->
 		<set xpath="/blocks/block[@name='cntDewCollector']/property[@name='RequiredMods']/@value">toolDewGatherer,toolDewTarp,toolDewFilter</set>

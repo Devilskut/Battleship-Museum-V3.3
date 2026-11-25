@@ -304,29 +304,82 @@
 			 </action>
 		 </action_sequence>
 
-<!--    <action_sequence name="BasicsCompleteTriggerSkillQuests">
-			 <property name="allow_user_trigger" value="false" />
-			 <property name="action_type" value="Game" />
-			 <action class="AddXP">
-				 <property name="xp_amount" value="2000"/>
+		<action_sequence name="play_pancakes_sound">
+			<action class="PlaySound">
+				<property name="sound" value="ILikePancakesSound" />
+				<property name="inside_head" value="true" />
+			</action>
+		</action_sequence>
+		 
+		 <action_sequence name="ussnj_play_tip_01">
+			 <action class="PlaySound">
+				 <property name="sound" value="ussnj_tip_01"/>
+				 <property name="inside_head" value="true"/>
 			 </action>
-			 <action class="AddQuest">
-				 <property name="phase" value="1" />
-				 <property name="quest" value="challenge_chef1" />
+		 </action_sequence>
+
+		 <action_sequence name="ussnj_play_tip_02">
+			 <action class="PlaySound">
+				 <property name="sound" value="ussnj_tip_02"/>
+				 <property name="inside_head" value="true"/>
 			 </action>
-			 <action class="AddQuest">
-				 <property name="phase" value="2" />
-				 <property name="quest" value="challenge_medic1" />
+		 </action_sequence>
+
+		 <action_sequence name="ussnj_play_tip_03">
+			 <action class="PlaySound">
+				 <property name="sound" value="ussnj_tip_03"/>
+				 <property name="inside_head" value="true"/>
 			 </action>
-			 <action class="AddQuest">
-				 <property name="phase" value="3" />
-				 <property name="quest" value="challenge_Engineer1" />
+		 </action_sequence>
+
+		 <action_sequence name="ussnj_play_tip_04">
+			 <action class="PlaySound">
+				 <property name="sound" value="ussnj_tip_04"/>
+				 <property name="inside_head" value="true"/>
 			 </action>
-			 <action class="AddQuest">
-				 <property name="phase" value="4" />
-				 <property name="quest" value="challenge_Mechanic1" />
+		 </action_sequence>
+
+		 <action_sequence name="ussnj_play_tip_05">
+			 <action class="PlaySound">
+				 <property name="sound" value="ussnj_tip_05"/>
+				 <property name="inside_head" value="true"/>
 			 </action>
-		 </action_sequence> -->
+		 </action_sequence>
+
+		 <action_sequence name="ussnj_play_tip_06">
+			 <action class="PlaySound">
+				 <property name="sound" value="ussnj_tip_06"/>
+				 <property name="inside_head" value="true"/>
+			 </action>
+		 </action_sequence>
+		 
+		 <action_sequence name="ussnj_play_tip_07">
+			 <action class="PlaySound">
+				 <property name="sound" value="ussnj_tip_07"/>
+				 <property name="inside_head" value="true"/>
+			 </action>
+		 </action_sequence>
+		 
+		 <action_sequence name="ussnj_play_tip_08">
+			 <action class="PlaySound">
+				 <property name="sound" value="ussnj_tip_08"/>
+				 <property name="inside_head" value="true"/>
+			 </action>
+		 </action_sequence>
+		 
+		 <action_sequence name="ussnj_play_tip_09">
+			 <action class="PlaySound">
+				 <property name="sound" value="ussnj_tip_09"/>
+				 <property name="inside_head" value="true"/>
+			 </action>
+		 </action_sequence>
+
+		 <action_sequence name="ussnj_play_hugh_intro">
+			 <action class="PlaySound">
+				 <property name="sound" value="ussnj_hugh_intro"/>
+				 <property name="inside_head" value="true"/>
+			 </action>
+		 </action_sequence>
 		 
 		 <action_sequence name="GyrocopterKitCompleteReward">
 			    <property name="allow_user_trigger" value="false" />
@@ -340,17 +393,6 @@
 				</action>
 			</action_sequence>
 			 
-	     <action_sequence name="BattleEnding"> 
-			 <property name="allow_user_trigger" value="false" />
-			 <property name="action_type" value="Game" />
-			 <action class="Delay">
-				 <property name="time" value="5" />
-			 </action>
-		         <action class="AddQuest">
-			     <property name="phase" value="1" />
-			     <property name="quest" value="Completion" />
-		     </action>
-	     </action_sequence>
 	 </append>
 	    
 	 </configs> 

@@ -398,113 +398,159 @@
 		<property name="Group" value="Resources,Chemicals"/>
 	</item>
 	</insertafter>
+
+	<!-- Set SmellUse to 0 inside Action0 on the 4 vanilla foods that require salt in your mod -->
+		<set xpath="/items/item[@name='foodGrilledMeat' or @name='foodBoiledMeat' or @name='foodMeatStew' or @name='foodFishTacos']/property[@class='Action0']/property[@name='SmellUse']/@value">0</set>
+		<set xpath="/items/item[@name='foodGrilledMeat' or @name='foodBoiledMeat' or @name='foodMeatStew' or @name='foodFishTacos']/effect_group/display_value[@name='dSmellUse']/@value">0</set>
 	
+	<!-- Remove -5 water debuff and negative water UI from Charred Meat, Grilled Corn, and Baked Potato -->
+	    <set xpath="/items/item[@name='foodCharredMeat' or @name='foodCornOnTheCob' or @name='foodBakedPotato']/property[@name='DisplayType']/@value">food</set>
+	    <remove xpath="/items/item[@name='foodCharredMeat' or @name='foodCornOnTheCob' or @name='foodBakedPotato']/effect_group/triggered_effect[@stat='water']"/>
+	    <remove xpath="/items/item[@name='foodCharredMeat' or @name='foodCornOnTheCob' or @name='foodBakedPotato']/effect_group/display_value[@name='$waterAmountAdd']"/>
+
 	<append xpath="/items">
-		<!-- Salted Salmon Jerky: High food, slight thirst cost, zero spoilage/poison chance -->
-		<item name="foodSaltedSalmon">
-			<property name="CreativeMode" value="Player"/>
-			<property name="Extends" value="foodCanSalmon"/>
-			<property name="CustomIcon" value="foodCanSalmon"/>
-			<property name="CustomIconTint" value="255,220,200"/>
-			<property name="DescriptionKey" value="foodSaltedSalmonDesc"/>
-			<property name="SmellUse" value="0"/>
-			<property name="dSmellUse" value="0"/>
-			<property name="UnlockedBy" value="craftingFood"/>
-			<property name="EconomicValue" value="45"/>
-			<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
-			<effect_group tiered="false" name="Food Effects">
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="25"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="9"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="-5"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
-			</effect_group>
-		</item>
 
-		<!-- Salted Tuna & Sea Broth: Restores both hunger and hydration -->
-		<item name="foodSaltedTunaStew">
-			<property name="CreativeMode" value="Player"/>
-			<property name="Extends" value="foodMeatStew"/>
-			<property name="CustomIcon" value="foodMeatStew"/>
-			<property name="CustomIconTint" value="210,235,255"/>
-			<property name="DescriptionKey" value="foodSaltedTunaStewDesc"/>
-			<property name="UnlockedBy" value="craftingFood"/>
-			<property name="SmellUse" value="0"/>
-			<property name="dSmellUse" value="0"/>
-			<property name="EconomicValue" value="75"/>
-			<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
-			<effect_group tiered="false" name="Food Effects">
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="55"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="30"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="25"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
-			</effect_group>
-		</item>
-	
-		<!-- Salted Bacon & Eggs: Upgraded campfire breakfast with extra food and health -->
-		<item name="foodSaltedBaconAndEggs">
-			<property name="CreativeMode" value="Player"/>
-			<property name="Extends" value="foodBaconAndEggs"/>
-			<property name="CustomIcon" value="foodBaconAndEggs"/>
-			<property name="CustomIconTint" value="255,240,210"/>
-			<property name="DescriptionKey" value="foodSaltedBaconAndEggsDesc"/>
-			<property name="UnlockedBy" value="craftingFood"/>
-			<property name="SmellUse" value="0"/>
-			<property name="dSmellUse" value="0"/>
-			<property name="EconomicValue" value="65"/>
-			<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
-			<effect_group tiered="false" name="Food Effects">
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="38"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="18"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="-3"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
-			</effect_group>
-		</item>
+			<!-- Pickles -->
+			<item name="foodPickles">
+				<property name="CreativeMode" value="Player"/>
+				<property name="Extends" value="foodCropYuccaFruit" param1="effect_group"/>
+				<property name="CustomIcon" value="foodCropYuccaFruit"/>
+				<property name="CustomIconTint" value="140,210,120"/>
+				<property name="DescriptionKey" value="foodPicklesDesc"/>
+				<property name="DisplayType" value="foodWaterNegative"/>
+				<property name="UnlockedBy" value="craftingFood"/>
+				<property name="EconomicValue" value="25"/>
+				<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+				<property class="Action0">
+					<property name="SmellUse" value="0"/>
+				</property>
+				<effect_group tiered="false" name="Food Effects">
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="12"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="5"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="2"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+					<display_value name="$foodAmountAdd" value="12"/>
+					<display_value name="$waterAmountAdd" value="2"/>
+					<display_value name="foodHealthAmount" value="5"/>
+					<display_value name="dSmellUse" value="0"/>
+				</effect_group>
+			</item>
 
-		<!-- Salted Steak & Eggs: High-protein ration using raw meat, eggs, cornmeal, and salt -->
-		<item name="foodSaltedSteakAndEggs">
-			<property name="CreativeMode" value="Player"/>
-			<property name="Extends" value="foodSteakAndPotato"/>
-			<property name="CustomIcon" value="foodSteakAndPotato"/>
-			<property name="CustomIconTint" value="255,225,205"/>
-			<property name="DescriptionKey" value="foodSaltedSteakAndEggsDesc"/>
-			<property name="UnlockedBy" value="craftingFood"/>
-			<property name="SmellUse" value="0"/>
-			<property name="dSmellUse" value="0"/>
-			<property name="EconomicValue" value="95"/>
-			<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
-			<effect_group tiered="false" name="Food Effects">
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="58"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="25"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="-5"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
-			</effect_group>
-		</item>
-		
-		<!-- Tuna & Pickle Sandwich: Eliminates the food poisoning risk of raw Sham Sandwiches -->
-		<item name="foodTunaPickleSandwich">
-			<property name="CreativeMode" value="Player"/>
-			<property name="Extends" value="foodShamSandwich"/>
-			<property name="CustomIcon" value="foodShamSandwich"/>
-			<property name="CustomIconTint" value="200,245,215"/>
-			<property name="DescriptionKey" value="foodTunaPickleSandwichDesc"/>
-			<property name="DisplayType" value="foodWaterNegative"/>
-			<property name="UnlockedBy" value="craftingFood"/>
-			<property name="SmellUse" value="0"/>
-			<property name="dSmellUse" value="0"/>
-			<property name="EconomicValue" value="55"/>
-			<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
-			<effect_group tiered="false" name="Food Effects">
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="42"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="20"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="5"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
-				<display_value name="$foodAmountAdd" value="42"/>
-				<display_value name="$waterAmountAdd" value="5"/>
-				<display_value name="foodHealthAmount" value="20"/>
-			</effect_group>
-		</item>
-		
-			<!-- Weak Coffee: Modest hydration (+12), mild stamina boost (2 min), and a small 4% dysentery risk from the sea water -->
+			<!-- Salted Salmon Jerky -->
+			<item name="foodSaltedSalmon">
+				<property name="CreativeMode" value="Player"/>
+				<property name="Extends" value="foodCanSalmon" param1="effect_group"/>
+				<property name="CustomIcon" value="foodCanSalmon"/>
+				<property name="CustomIconTint" value="255,220,200"/>
+				<property name="DescriptionKey" value="foodSaltedSalmonDesc"/>
+				<property name="UnlockedBy" value="craftingFood"/>
+				<property name="EconomicValue" value="45"/>
+				<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+				<property class="Action0">
+					<property name="SmellUse" value="0"/>
+				</property>
+				<effect_group tiered="false" name="Food Effects">
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="25"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="9"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="-5"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+					<display_value name="dSmellUse" value="0"/>
+				</effect_group>
+			</item>
+
+			<!-- Salted Tuna & Sea Broth -->
+			<item name="foodSaltedTunaStew">
+				<property name="CreativeMode" value="Player"/>
+				<property name="Extends" value="foodMeatStew" param1="effect_group"/>
+				<property name="CustomIcon" value="foodMeatStew"/>
+				<property name="CustomIconTint" value="210,235,255"/>
+				<property name="DescriptionKey" value="foodSaltedTunaStewDesc"/>
+				<property name="UnlockedBy" value="craftingFood"/>
+				<property name="EconomicValue" value="75"/>
+				<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+				<property class="Action0">
+					<property name="SmellUse" value="0"/>
+				</property>
+				<effect_group tiered="false" name="Food Effects">
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="55"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="30"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="25"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+					<display_value name="dSmellUse" value="0"/>
+				</effect_group>
+			</item>
+
+			<!-- Salted Bacon & Eggs -->
+			<item name="foodSaltedBaconAndEggs">
+				<property name="CreativeMode" value="Player"/>
+				<property name="Extends" value="foodBaconAndEggs" param1="effect_group"/>
+				<property name="CustomIcon" value="foodBaconAndEggs"/>
+				<property name="CustomIconTint" value="255,240,210"/>
+				<property name="DescriptionKey" value="foodSaltedBaconAndEggsDesc"/>
+				<property name="UnlockedBy" value="craftingFood"/>
+				<property name="EconomicValue" value="65"/>
+				<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+				<property class="Action0">
+					<property name="SmellUse" value="0"/>
+				</property>
+				<effect_group tiered="false" name="Food Effects">
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="38"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="18"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="-3"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+					<display_value name="dSmellUse" value="0"/>
+				</effect_group>
+			</item>
+
+			<!-- Salted Steak & Eggs -->
+			<item name="foodSaltedSteakAndEggs">
+				<property name="CreativeMode" value="Player"/>
+				<property name="Extends" value="foodSteakAndPotato" param1="effect_group"/>
+				<property name="CustomIcon" value="foodSteakAndPotato"/>
+				<property name="CustomIconTint" value="255,225,205"/>
+				<property name="DescriptionKey" value="foodSaltedSteakAndEggsDesc"/>
+				<property name="UnlockedBy" value="craftingFood"/>
+				<property name="EconomicValue" value="95"/>
+				<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+				<property class="Action0">
+					<property name="SmellUse" value="0"/>
+				</property>
+				<effect_group tiered="false" name="Food Effects">
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="58"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="25"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="-5"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+					<display_value name="dSmellUse" value="0"/>
+				</effect_group>
+			</item>
+
+			<!-- Tuna & Pickle Sandwich -->
+			<item name="foodTunaPickleSandwich">
+				<property name="CreativeMode" value="Player"/>
+				<property name="Extends" value="foodShamSandwich" param1="effect_group"/>
+				<property name="CustomIcon" value="foodShamSandwich"/>
+				<property name="CustomIconTint" value="200,245,215"/>
+				<property name="DescriptionKey" value="foodTunaPickleSandwichDesc"/>
+				<property name="DisplayType" value="foodWaterNegative"/>
+				<property name="UnlockedBy" value="craftingFood"/>
+				<property name="EconomicValue" value="55"/>
+				<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+				<property class="Action0">
+					<property name="SmellUse" value="0"/>
+				</property>
+				<effect_group tiered="false" name="Food Effects">
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="42"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="20"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="5"/>
+					<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+					<display_value name="$foodAmountAdd" value="42"/>
+					<display_value name="$waterAmountAdd" value="5"/>
+					<display_value name="foodHealthAmount" value="20"/>
+					<display_value name="dSmellUse" value="0"/>
+				</effect_group>
+			</item>
+
+	<!-- Weak Coffee: Modest hydration (+12), mild stamina boost (2 min), and a small 4% dysentery risk from the sea water -->
 			<item name="drinkJarWeakCoffee">
 				<property name="CreativeMode" value="Player"/>
 				<property name="Extends" value="drinkJarCoffee"/>
@@ -559,6 +605,23 @@
 					<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
 				</effect_group>
 			</item>
+	
+		<item name="Completion">
+			<property name="Extends" value="adminQuestTicketMaster"/>
+			<property name="DescriptionKey" value="CompletionDesc"/>		
+			<property name="CustomIconTint" value="00ff00"/>
+			<property class="Action0">
+				<property name="QuestGiven" value="quest_BattleshipMuseum05_Alt"/>
+			</property>
+		</item>
+		<item name="BraggingRights">
+			<property name="Extends" value="adminQuestTicketMaster"/>
+			<property name="DescriptionKey" value="BraggingRightsDesc"/>	
+			<property name="CustomIconTint" value="ff00bf"/>
+			<property class="Action0">
+			<property name="QuestGiven" value="quest_BattleshipMuseum05"/>
+			</property>
+		</item>
 		</append>
 
 	<remove xpath="/items/item[@name='questRewardGyrocopterPartsBundle']" />
@@ -1076,7 +1139,7 @@
 			</property>
 
 			<effect_group tiered="false">
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingWorkstations" level="2" show_message="false"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingWorkstations" level="1" show_message="false"/>
 			</effect_group>
 		</item>
 
@@ -1554,5 +1617,5 @@
 	<insertafter xpath="/items/item[@name]/property[1]">
 		<property name="CreativeMode" value="None"/>
 	</insertafter>
-	<set xpath="/items/item//property[@name='CreativeMode']/@value">None</set> 
+	<set xpath="/items/item//property[@name='CreativeMode']/@value">None</set>
 </configs>

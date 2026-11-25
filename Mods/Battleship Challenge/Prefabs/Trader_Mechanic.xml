@@ -26,9 +26,9 @@
   <property name="POIMarkerPartRotations" value="2,2" />
   <property name="POIMarkerPartSpawnChance" value="1,1" />
   <property name="AllowDecorations" value="True" />
-  <property name="EditorGroups" value="commercial" />
+  <property name="EditorGroups" value="commercial, downtown" />
   <property name="ThemeTags" value="trader, traderBob" />
-  <property name="QuestTags" value="trader, clear, restore_power, infested" />
+  <property name="QuestTags" value="trader, clear, treasure, fetch, crafting, restore_power, infested, bandit" />
   <property name="SleeperVolumeSize" value="43, 15, 43" />
   <property name="SleeperVolumeStart" value="1, 5, 4" />
   <property name="SleeperVolumeGroupId" value="0" />

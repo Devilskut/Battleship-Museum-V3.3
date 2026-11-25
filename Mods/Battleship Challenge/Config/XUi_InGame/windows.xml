@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <configs>
-		<set xpath="/windows/window[@name='windowTargetBar']/@visibility">always</set>
+	
+	<set xpath="/windows/window[@name='windowTargetBar']/@visibility">always</set>
 
-			<append xpath="/windows">
+	<append xpath="/windows">
 				<window name="windowUSSNJFieldManual" anchor="CenterCenter" pos="-380,360" width="720" height="800" depth="20">
 					<!-- Solid Dark Naval Hull Background & Steel Blue Border -->
 					<sprite depth="0" name="bg" color="14,20,28,255" type="sliced" />
@@ -61,4 +62,4 @@
 			</append>
 
 		</configs>
-	
+

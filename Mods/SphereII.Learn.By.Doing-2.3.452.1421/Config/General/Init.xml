@@ -10,11 +10,11 @@
 
             <!-- perkMasterChef -->
             <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perkmasterchef_lbd_xp" operation="set" value="0"/>
-            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perkmasterchef_lbd_xptonext" operation="set" value="200"/>
+            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perkmasterchef_lbd_xptonext" operation="set" value="100"/>
 
             <!-- perkLivingOffTheLand -->
             <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perklivingofftheland_lbd_xp" operation="set" value="0"/>
-            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perklivingofftheland_lbd_xptonext" operation="set" value="50"/>
+            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perklivingofftheland_lbd_xptonext" operation="set" value="10"/>
 
             <!-- perkLockPicking -->
             <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perklockpicking_lbd_xp" operation="set" value="0"/>

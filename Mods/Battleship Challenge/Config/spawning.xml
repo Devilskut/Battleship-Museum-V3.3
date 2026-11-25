@@ -34,5 +34,29 @@
 	<set xpath="//biome[@name='wasteland']//spawn[4]/@maxcount">3</set>
 	<set xpath="//biome[@name='wasteland']//spawn[5]/@maxcount">3</set>
 	<set xpath="//biome[@name='wasteland']//spawn[6]/@maxcount">3</set>
-	
+
+	<!--Wilderness-->
+	<!--Desert-->
+	<set xpath="/spawning/biome[@name='desert']/spawn/@maxcount">3</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn/@respawndelay">0.2</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn/@maxcount">3</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn/@respawndelay">0.2</set>
+	<!--Snow-->
+	<set xpath="/spawning/biome[@name='snow']/spawn/@maxcount">3</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn/@respawndelay">0.2</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn/@maxcount">3</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn/@respawndelay">0.2</set>
+	<!--Wasteland-->
+	<set xpath="/spawning/biome[@name='wasteland']/spawn/@maxcount">3</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn/@respawndelay">0.1</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn/@maxcount">3</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn/@respawndelay">0.05</set>
+
+	<!--Daytime City / Downtown (dz02, dz03) across all 5 biomes: scale with player level (no Day 1 ferals)-->
+	<set xpath="/spawning/biome/spawn[@id='dz02' or @id='dz03']/@entitygroup">ZombiesAll</set>
+
+	<!--Both Day & Night City / Downtown (dz02, nz02, dz03, nz03): keep moderate street density-->
+	<set xpath="/spawning/biome/spawn[@id='dz02' or @id='nz02' or @id='dz03' or @id='nz03']/@maxcount">2</set>
+	<set xpath="/spawning/biome/spawn[@id='dz02' or @id='nz02' or @id='dz03' or @id='nz03']/@respawndelay">0.5,0.875,0.675,0.5,0.325,0.175</set>
+
 </configs>

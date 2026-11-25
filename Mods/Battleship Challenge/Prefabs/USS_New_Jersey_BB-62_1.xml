@@ -61,16 +61,16 @@
     </property>
   </property>
   <property class="Stats">
-    <property name="LightsVolume" value="6453.116" />
-    <property name="TotalVertices" value="2459943" />
-    <property name="TotalTriangles" value="896262" />
+    <property name="LightsVolume" value="6453.117" />
+    <property name="TotalVertices" value="2459919" />
+    <property name="TotalTriangles" value="896250" />
     <property class="BlockEntities">
       <property name="Vertices" value="1996446" />
       <property name="Triangles" value="601099" />
     </property>
     <property class="ChunkMeshes0">
-      <property name="Vertices" value="284213" />
-      <property name="Triangles" value="182555" />
+      <property name="Vertices" value="284189" />
+      <property name="Triangles" value="182543" />
     </property>
     <property class="ChunkMeshes1">
       <property name="Vertices" value="154304" />

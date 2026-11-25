@@ -46,5 +46,129 @@
 	<MaxVoices value="10"/>
 	<MaxRepeatRate value="0.001"/>
 </SoundDataNode>
-</append>
+
+	 <SoundDataNode name="ussnj_hugh_intro">
+		 <AudioSource name="@:Sounds/Prefabs/AudioSource_UI.prefab"/>
+		 <AudioClip ClipName="#@modfolder:Resources/ussnj_voices.unity3d?ussn_hugh_intro"/>
+		 <LocalCrouchVolumeScale value="1.0"/>
+		 <CrouchNoiseScale value="0.0"/>
+		 <NoiseScale value="0.0"/>
+		 <MaxVoices value="1"/>
+		 <MaxRepeatRate value="1.0"/>
+	 </SoundDataNode>
+
+	 <SoundDataNode name="ussnj_bob_intro">
+		 <AudioSource name="@:Sounds/Prefabs/AudioSource_UI.prefab"/>
+		 <AudioClip ClipName="#@modfolder:Resources/ussnj_voices.unity3d?ussn_bob_intro"/>
+		 <LocalCrouchVolumeScale value="1.0"/>
+		 <CrouchNoiseScale value="0.0"/>
+		 <NoiseScale value="0.0"/>
+		 <MaxVoices value="1"/>
+		 <MaxRepeatRate value="1.0"/>
+	 </SoundDataNode>
+
+	 <SoundDataNode name="ussnj_tip_01">
+		 <AudioSource name="@:Sounds/Prefabs/AudioSource_UI.prefab"/>
+		 <AudioClip ClipName="#@modfolder:Resources/ussnj_voices.unity3d?ussnj_tip_01"/>
+		 <LocalCrouchVolumeScale value="1.0"/>
+		 <CrouchNoiseScale value="0.0"/>
+		 <NoiseScale value="0.0"/>
+		 <MaxVoices value="1"/>
+		 <MaxRepeatRate value="1.0"/>
+	 </SoundDataNode>
+
+	 <SoundDataNode name="ussnj_tip_02">
+		 <AudioSource name="@:Sounds/Prefabs/AudioSource_UI.prefab"/>
+		 <AudioClip ClipName="#@modfolder:Resources/ussnj_voices.unity3d?ussnj_tip_02"/>
+		 <LocalCrouchVolumeScale value="1.0"/>
+		 <CrouchNoiseScale value="0.0"/>
+		 <NoiseScale value="0.0"/>
+		 <MaxVoices value="1"/>
+		 <MaxRepeatRate value="1.0"/>
+	 </SoundDataNode>
+
+	 <SoundDataNode name="ussnj_tip_03">
+		 <AudioSource name="@:Sounds/Prefabs/AudioSource_UI.prefab"/>
+		 <AudioClip ClipName="#@modfolder:Resources/ussnj_voices.unity3d?ussnj_tip_03"/>
+		 <LocalCrouchVolumeScale value="1.0"/>
+		 <CrouchNoiseScale value="0.0"/>
+		 <NoiseScale value="0.0"/>
+		 <MaxVoices value="1"/>
+		 <MaxRepeatRate value="1.0"/>
+	 </SoundDataNode>
+
+	 <SoundDataNode name="ussnj_tip_04">
+		 <AudioSource name="@:Sounds/Prefabs/AudioSource_UI.prefab"/>
+		 <AudioClip ClipName="#@modfolder:Resources/ussnj_voices.unity3d?ussnj_tip_04"/>
+		 <LocalCrouchVolumeScale value="1.0"/>
+		 <CrouchNoiseScale value="0.0"/>
+		 <NoiseScale value="0.0"/>
+		 <MaxVoices value="1"/>
+		 <MaxRepeatRate value="1.0"/>
+	 </SoundDataNode>
+
+	 <SoundDataNode name="ussnj_tip_05">
+		 <AudioSource name="@:Sounds/Prefabs/AudioSource_UI.prefab"/>
+		 <AudioClip ClipName="#@modfolder:Resources/ussnj_voices.unity3d?ussnj_tip_05"/>
+		 <LocalCrouchVolumeScale value="1.0"/>
+		 <CrouchNoiseScale value="0.0"/>
+		 <NoiseScale value="0.0"/>
+		 <MaxVoices value="1"/>
+		 <MaxRepeatRate value="1.0"/>
+	 </SoundDataNode>
+
+	 <SoundDataNode name="ussnj_tip_06">
+		 <AudioSource name="@:Sounds/Prefabs/AudioSource_UI.prefab"/>
+		 <AudioClip ClipName="#@modfolder:Resources/ussnj_voices.unity3d?ussnj_tip_06"/>
+		 <LocalCrouchVolumeScale value="1.0"/>
+		 <CrouchNoiseScale value="0.0"/>
+		 <NoiseScale value="0.0"/>
+		 <MaxVoices value="1"/>
+		 <MaxRepeatRate value="1.0"/>
+	 </SoundDataNode>
+
+	 <SoundDataNode name="ussnj_tip_07">
+		 <AudioSource name="@:Sounds/Prefabs/AudioSource_UI.prefab"/>
+		 <AudioClip ClipName="#@modfolder:Resources/ussnj_voices.unity3d?ussnj_tip_07"/>
+		 <LocalCrouchVolumeScale value="1.0"/>
+		 <CrouchNoiseScale value="0.0"/>
+		 <NoiseScale value="0.0"/>
+		 <MaxVoices value="1"/>
+		 <MaxRepeatRate value="1.0"/>
+	 </SoundDataNode>
+
+	 <SoundDataNode name="ussnj_tip_08">
+		 <AudioSource name="@:Sounds/Prefabs/AudioSource_UI.prefab"/>
+		 <AudioClip ClipName="#@modfolder:Resources/ussnj_voices.unity3d?ussnj_tip_08"/>
+		 <LocalCrouchVolumeScale value="1.0"/>
+		 <CrouchNoiseScale value="0.0"/>
+		 <NoiseScale value="0.0"/>
+		 <MaxVoices value="1"/>
+		 <MaxRepeatRate value="1.0"/>
+	 </SoundDataNode>
+
+	 <SoundDataNode name="ussnj_tip_09">
+		 <AudioSource name="@:Sounds/Prefabs/AudioSource_UI.prefab"/>
+		 <AudioClip ClipName="#@modfolder:Resources/ussnj_voices.unity3d?ussnj_tip_09"/>
+		 <LocalCrouchVolumeScale value="1.0"/>
+		 <CrouchNoiseScale value="0.0"/>
+		 <NoiseScale value="0.0"/>
+		 <MaxVoices value="1"/>
+		 <MaxRepeatRate value="1.0"/>
+	 </SoundDataNode>
+
+	 <SoundDataNode name="ILikePancakesSound">
+			<AudioSource name="@:Sounds/Prefabs/AudioSource_Interact.prefab"/>
+			<AudioClip ClipName="#@modfolder:Resources/Pancakes.unity3d?I Like Pancakes"/>
+			<LocalCrouchVolumeScale value="1.0"/>
+			<CrouchNoiseScale value="0.5"/>
+			<NoiseScale value="1"/>
+			<MaxVoices value="10"/>
+			<MaxRepeatRate value="1.111"/>
+		</SoundDataNode>
+	</append>
+
 </config>
+
+
+
