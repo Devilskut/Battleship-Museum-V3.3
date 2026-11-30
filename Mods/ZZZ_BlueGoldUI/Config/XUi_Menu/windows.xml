@@ -1,0 +1,20 @@
+﻿<configs>
+	<set xpath="//*[@color='228, 18, 21, 170']/@color">40,115,235,170</set>
+	<set xpath="//*[@color='228, 18, 21, 255']/@color">40,115,235,140</set>
+	<set xpath="//*[@bordercolor='228, 18, 21, 255']/@bordercolor">40,115,235,140</set>
+	<set xpath="//*[@color='228,18,21,170']/@color">40,115,235,170</set>
+	<set xpath="//*[@color='228,18,21,200']/@color">40,115,235,140</set>
+	<set xpath="//*[@color='228,18,21,255']/@color">40,115,235,140</set>
+	<set xpath="//*[@bordercolor='228,18,21,255']/@bordercolor">40,115,235,140</set>
+	<set xpath="//*[@color='230,26,22']/@color">40,115,235</set>
+	<set xpath="//*[@hovercolor]/@hovercolor">40,115,235,140</set>
+	<set xpath="//*[@selectedcolor]/@selectedcolor">65,145,255,155</set>
+	<set xpath="//*[@color='0,0,0,150']/@color">22,32,48,165</set>
+	<set xpath="//*[@color='0,0,0,255']/@color">14,21,34,255</set>
+	<set xpath="//*[@color='0,0,0,180']/@color">19,28,43,190</set>
+
+<set xpath="//*[@sandbox_values_template]/@sandbox_values_template">[A0A0A0]%0:[-] [D4AF55]%1[-]
+</set>
+	<set xpath="//button[@name='btnContinue']/@hovercolor">100,100,100,100</set>
+</configs>
+

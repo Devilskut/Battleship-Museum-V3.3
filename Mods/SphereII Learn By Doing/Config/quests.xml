@@ -12,7 +12,7 @@
 
     <!-- Rewards offering nothing but magazines: the whole node goes. 52 challenge and
          animal-hunter rewards, plus 5 next-trader turn-ins. -->
-    <remove xpath="/quests/quest/reward[@id='groupChallengeRewardSkillMagazinesAll']"/>
+<!--    <remove xpath="/quests/quest/reward[@id='groupChallengeRewardSkillMagazinesAll']"/> -->
     <remove xpath="/quests/quest/reward[@id='groupQuestT1SkillMagazineBundle']"/>
 
     <!--

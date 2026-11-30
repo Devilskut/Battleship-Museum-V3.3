@@ -37,8 +37,25 @@
 	<remove xpath="//crafting_skill[@name='craftingFood']" />
 	<remove xpath="//crafting_skill[@name='craftingTraps']" />
 	<remove xpath="//crafting_skill[@name='craftingElectrician']" />
+	<remove xpath="//crafting_skill[@name='craftingBackpack']" />
 	
 	<insertbefore xpath="//perk[@name='perkDeadEye']">
+
+		<crafting_skill name="craftingBackpack" max_level="20" parent="attCrafting" name_key="craftingBackpackName" desc_key="craftingBackpackDesc" long_desc_key="craftingBackpackLongDesc" icon="ui_game_symbol_backpack">
+			<display_entry item="backpackSmall" unlock_level="0,1,2,3,4,5"/>
+			<display_entry item="backpackMedium" unlock_level="8,9,10,11,12,13"/>
+			<display_entry item="backpackLarge" unlock_level="15,16,17,18,19,20"/>
+
+			<effect_group>
+				<passive_effect name="RecipeTagUnlocked" operation="base_set" level="0,20" value="1" tags="backpackSmall"/>
+				<passive_effect name="RecipeTagUnlocked" operation="base_set" level="8,20" value="1" tags="backpackMedium"/>
+				<passive_effect name="RecipeTagUnlocked" operation="base_set" level="15,20" value="1" tags="backpackLarge"/>
+
+				<passive_effect name="CraftingTier" operation="base_add" level="1,2,3,4,5,20" value="1,2,3,4,5,5" tags="backpackSmall"/>
+				<passive_effect name="CraftingTier" operation="base_add" level="9,10,11,12,13,20" value="1,2,3,4,5,5" tags="backpackMedium"/>
+				<passive_effect name="CraftingTier" operation="base_add" level="16,17,18,19,20" value="1,2,3,4,5" tags="backpackLarge"/>
+			</effect_group>
+		</crafting_skill>
 		
 		<!-- *** VEHICLE_SKILLS -->
 		<crafting_skill name="craftingVehicles" max_level="10" parent="attCrafting" name_key="craftingVehiclesName" desc_key="craftingVehiclesDesc" long_desc_key="craftingVehiclesLongDesc" icon="ui_game_symbol_4x4">

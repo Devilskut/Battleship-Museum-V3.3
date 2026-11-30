@@ -1,7 +1,7 @@
 ﻿<configs>
 
 		<!-- Both unmodded and modded outputs produce clean Drinking Water -->
-		<set xpath="/blocks/block[@name='cntDewCollector']/property[@name='OutputTypes']/@value">{water,jar,1,1,1,drinkJarBoiledWater,drinkJarBoiledWater,2,2,1200,1200,collector_complete_item}</set>
+		<set xpath="/blocks/block[@name='cntDewCollector']/property[@name='OutputTypes']/@value">{water,jar,1,1,1,drinkJarBoiledWater,drinkJarBoiledWater,2,2,1600,2000,collector_complete_item}</set>
 
 		<!-- Keep toolDewFilter as the strict lock on slot 3 so empty jars CANNOT go into slot 3 -->
 		<set xpath="/blocks/block[@name='cntDewCollector']/property[@name='RequiredMods']/@value">toolDewGatherer,toolDewTarp,toolDewFilter</set>
@@ -14,7 +14,7 @@
 		<!-- Increases Dew Collector health (default vanilla MaxDamage is 200) -->
 		<set xpath="/blocks/block[@name='cntDewCollector']/property[@name='MaxDamage']/@value">1000</set>
 
-	    <set xpath="/blocks/block[@name='cropsGrowingMaster']/property[@class='PlantGrowing']/property[@name='GrowthRate']/@value">30</set>
+	    <set xpath="/blocks/block[@name='cropsGrowingMaster']/property[@class='PlantGrowing']/property[@name='GrowthRate']/@value">40</set>
 
 	<insertafter xpath="/blocks/block[@name='concreteNoUpgradeMaster']">
 		<block name="corrugatedMetalNoUpgradeMaster2">

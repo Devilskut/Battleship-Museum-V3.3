@@ -1,0 +1,15 @@
+﻿<configs>
+	<set xpath="//*[@color='185,0,0,255']/@color">65,145,255,155</set>
+	<set xpath="//*[@color='255,0,0,0']/@color">40,115,235,0</set>
+	<set xpath="//*[@color='255,0,0,128']/@color">40,115,235,128</set>
+	<set xpath="//*[@color='255,0,0,255']/@color">40,115,235,140</set>
+	<set xpath="//*[@color='0,0,0,150']/@color">22,32,48,165</set>
+	<set xpath="//*[@color='0,0,0,255']/@color">14,21,34,255</set>
+<!-- V3.4 Dark 3px Slot Borders, Translucent Blue Fill & Blue/Gold Rows -->
+<set xpath="//item_stack//sprite[@name='backgroundMain']/@color">15,45,110,255</set>
+<set xpath="//recipe_entry//sprite[@name='backgroundMain']/@color">65,135,235,140</set>
+<set xpath="//recipe_entry//label/@color">245,205,85,255</set>
+<set xpath="//trader_item//sprite[@name='backgroundMain']/@color">65,135,235,140</set>
+<set xpath="//trader_item//label/@color">245,205,85,255</set>
+</configs>
+

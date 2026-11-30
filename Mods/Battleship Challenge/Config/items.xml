@@ -1025,52 +1025,13 @@
 			</effect_group>
 		</item>
 
-		<item name="SkillMagazine10">
-			<property name="Extends" value="masterSkillMagazine"/>
-			<property name="CreativeMode" value="None"/>
-			<property name="Tags" value="admin"/>
-			<property name="CustomIcon" value="bookTechPlanet"/>
-			<property name="CustomIconTint" value="98FB98"/>
-			<property name="DescriptionKey" value="adminSkillMagazine2Desc"/>
-			<property name="SoundPickup" value="magazine_grab"/>
-			<property name="SoundPlace" value="magazine_place"/>
 
-			<property class="Action0">
-				<property name="Sound_start" value="read_skillbook_final"/>
-				<property name="Sound_in_head" value="true"/>
-			</property>
-
-			<effect_group tiered="false">
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingHarvestingTools" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingRepairTools" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingSalvageTools" level="10" show_message="false"/>
-
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingKnuckles" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingBlades" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingClubs" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingSledgehammers" level="10" show_message="false"/>
-
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingBows" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingSpears" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingHandguns" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingShotguns" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingRifles" level="10" show_message="false"/>
-
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingMachineGuns" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingExplosives" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingRobotics" level="10" show_message="false"/>
-
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingArmor" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingElectrician" level="10" show_message="false"/>
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingTraps" level="10" show_message="false"/>
-			</effect_group>
-		</item>
 		<item name="Electrical Skill Book">
 			<property name="Extends" value="masterSkillMagazine"/>
 			<property name="CreativeMode" value="None"/>
 			<property name="CustomIcon" value="bookWiring101"/>
 			<property name="CustomIconTint" value="98FB98"/>
-			<property name="DescriptionKey" value="adminSkillMagazine2Desc"/>
+			<property name="DescriptionKey" value="adminSkillElectricMagazineDesc"/>
 			<property name="SoundPickup" value="magazine_grab"/>
 			<property name="SoundPlace" value="magazine_place"/>
 
@@ -1089,7 +1050,7 @@
 			<property name="CreativeMode" value="None"/>
 			<property name="CustomIcon" value="bookMedicalJournal"/>
 			<property name="CustomIconTint" value="98FB98"/>
-			<property name="DescriptionKey" value="adminSkillMagazine2Desc"/>
+			<property name="DescriptionKey" value="adminSkillMedicalMagazineDesc"/>
 			<property name="SoundPickup" value="magazine_grab"/>
 			<property name="SoundPlace" value="magazine_place"/>
 
@@ -1109,7 +1070,7 @@
 			<property name="Tags" value="admin"/>
 			<property name="CustomIcon" value="bookHomeCookingWeekly"/>
 			<property name="CustomIconTint" value="98FB98"/>
-			<property name="DescriptionKey" value="adminSkillMagazine2Desc"/>
+			<property name="DescriptionKey" value="adminSkillCookingMagazineDesc"/>
 			<property name="SoundPickup" value="magazine_grab"/>
 			<property name="SoundPlace" value="magazine_place"/>
 
@@ -1129,7 +1090,7 @@
 			<property name="Tags" value="admin"/>
 			<property name="CustomIcon" value="bookForgeAhead"/>
 			<property name="CustomIconTint" value="98FB98"/>
-			<property name="DescriptionKey" value="adminSkillMagazine2Desc"/>
+			<property name="DescriptionKey" value="adminSkillWorkstationMagazineDesc"/>
 			<property name="SoundPickup" value="magazine_grab"/>
 			<property name="SoundPlace" value="magazine_place"/>
 
@@ -1149,7 +1110,7 @@
 			<property name="Tags" value="admin"/>
 			<property name="CustomIcon" value="bookVehicleAdventures"/>
 			<property name="CustomIconTint" value="98FB98"/>
-			<property name="DescriptionKey" value="adminSkillMagazine2Desc"/>
+			<property name="DescriptionKey" value="adminSkillVehicleMagazineDesc"/>
 			<property name="SoundPickup" value="magazine_grab"/>
 			<property name="SoundPlace" value="magazine_place"/>
 

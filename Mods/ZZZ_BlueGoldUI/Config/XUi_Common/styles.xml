@@ -1,0 +1,5 @@
+﻿<configs>
+<set xpath="//style[@name='itemStack']/style_entry[@name='background_color']/@value">75,145,245,135</set>
+<set xpath="//style[@name='itemStack']/style_entry[@name='highlight_color']/@value">255,220,40,220</set>
+<set xpath="//style[@name='itemStack']/style_entry[@name='select_color']/@value">255,235,90,255</set>
+</configs>

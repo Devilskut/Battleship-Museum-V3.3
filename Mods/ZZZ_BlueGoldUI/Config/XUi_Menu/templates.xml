@@ -1,0 +1,15 @@
+﻿<configs>
+	<set xpath="//*[@color='228, 18, 21, 255']/@color">40,115,235,140</set>
+	<set xpath="//*[@color='228,18,21,170']/@color">40,115,235,170</set>
+	<set xpath="//*[@color='228,18,21,255']/@color">40,115,235,140</set>
+	<set xpath="//*[@color_hovered='228,18,21,255']/@color_hovered">40,115,235,140</set>
+	<set xpath="//*[@text_color_hovered='228,18,21,255']/@text_color_hovered">40,115,235,140</set>
+	<set xpath="//*[@hovercolor]/@hovercolor">40,115,235,140</set>
+	<set xpath="//*[@color='0,0,0,220']/@color">14,21,34,225</set>
+
+<set xpath="//*[@color_changed='228,18,21,255']/@color_changed">40,115,235,140</set>
+
+
+	<set xpath="//button[@name='btnLink']/@hovercolor">100,100,100,100</set>
+</configs>
+

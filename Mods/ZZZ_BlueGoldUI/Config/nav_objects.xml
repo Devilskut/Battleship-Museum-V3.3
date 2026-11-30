@@ -1,0 +1,12 @@
+﻿<configs>
+	<set xpath="//property[@name='color' and @value='0,255,0,255']/@value">140,168,205,255</set>
+	<set xpath="//property[@name='color' and @value='0,255,255,255']/@value">140,168,205,255</set>
+	<set xpath="//property[@name='color' and @value='145,70,255,255']/@value">140,168,205,255</set>
+	<set xpath="//property[@name='color' and @value='200,200,200,255']/@value">140,168,205,255</set>
+	<set xpath="//property[@name='color' and @value='255,0,0,0']/@value">40,115,235,0</set>
+	<set xpath="//property[@name='color' and @value='255,0,0,255']/@value">40,115,235,140</set>
+	<set xpath="//property[@name='color' and @value='255,175,175,255']/@value">140,168,205,255</set>
+	<set xpath="//property[@name='color' and @value='255,180,0,255']/@value">232,202,122,255</set>
+	<set xpath="//property[@name='color' and @value='255,255,0,255']/@value">232,202,122,255</set>
+	<set xpath="//property[@name='color' and @value='255,255,255,255']/@value">175,198,230,255</set>
+</configs>

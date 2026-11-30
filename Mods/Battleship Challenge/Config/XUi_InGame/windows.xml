@@ -1,7 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <configs>
-	
+
 	<set xpath="/windows/window[@name='windowTargetBar']/@visibility">always</set>
+
+	<!-- Resize windowBackpack width to fit 16 columns of 50px cells (800px + 6px border) -->
+	<set xpath="/windows/window[@name='windowBackpack']/@width">806</set>
+	<set xpath="/windows/window[@name='windowBackpack']/rect[@name='header']/label[@pos='492,-8']/@pos">695,-8</set>
+	<set xpath="/windows/window[@name='windowBackpack']/rect[@name='header']/sprite[@name='costIcon']/@pos">780,-10</set>
+
+	<!-- Set content panel height to fit 6 rows of 50px cells (300px + 6px border) and disable scroll input -->
+	<set xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/@height">306</set>
+	<set xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/@on_scroll">false</set>
+
+	<!-- Make any background sprite inside content transparent -->
+	<setattribute xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/sprite" name="color">0,0,0,0</setattribute>
+
+	<!-- Load PNG directly via @modfolder: so UIAtlas lookup isn't needed -->
+	<insertBefore xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/scrollview">
+		<texture name="customBackpackBG" depth="4" pos="3,-3" width="800" height="300" texture="@modfolder:Textures/backpack_bg.png" color="255,255,255,230" />
+	</insertBefore>
+
+	<!-- Keep scrollbar referenced so XUiV_ScrollView doesn't throw NullReferenceException, but hide it -->
+	<setattribute xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/defaultscrollbar" name="width">0</setattribute>
+	<setattribute xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/defaultscrollbar" name="visible">false</setattribute>
+
+	<!-- Expand scrollview to full inner width and disable scroll speed -->
+	<set xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/scrollview/@width">${parentinnerwidth-6}</set>
+	<setattribute xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/scrollview" name="scroll_speed">0</setattribute>
+
+	<!-- Change grid to 16 columns x 6 rows (96 slots) with 50x50px cells and translucent slot backgrounds -->
+	<set xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/scrollview/grid[@name='inventory']/@cols">16</set>
+	<set xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/scrollview/grid[@name='inventory']/@rows">6</set>
+	<set xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/scrollview/grid[@name='inventory']/@cell_width">50</set>
+	<set xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/scrollview/grid[@name='inventory']/@cell_height">50</set>
+	<set xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/scrollview/grid[@name='inventory']/item_stack/@cell_size">50</set>
+	<setattribute xpath="/windows/window[@name='windowBackpack']/rect[@name='content']/scrollview/grid[@name='inventory']/item_stack" name="background_color">0,0,0,90</setattribute>
 
 	<append xpath="/windows">
 				<window name="windowUSSNJFieldManual" anchor="CenterCenter" pos="-380,360" width="720" height="800" depth="20">

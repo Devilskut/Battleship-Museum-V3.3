@@ -98,6 +98,17 @@ ammoGrenade40mmFragDesc,"Main Ammo for the RG40 Grenade Launcher "
 ammoGrenade40mmFragAP,40mm Frag
 ammoGrenade40mmFragAPDesc,"Ammo for the RG40 Grenade Launcher "
 
+Electrical Skill Book,Electrical Skill Book
+adminSkillElectricMagazineDesc,Read to permanently increase your Electrician crafting skill by 1 level.
+Medical Skill Book,Medical Skill Book
+adminSkillMedicalMagazineDesc,Read to permanently increase your Medical crafting skill by 1 level.
+Cooking Skill Book,Cooking Skill Book
+adminSkillCookingMagazineDesc,Read to permanently increase your Food crafting skill by 2 levels.
+Workstation Skill Book,Workstation Skill Book
+adminSkillWorkstationMagazineDesc,Read to permanently increase your Workstations crafting skill by 1 level.
+Vehicle Skill Book,Vehicle Skill Book
+adminSkillVehicleMagazineDesc,Read to permanently increase your Vehicles crafting skill by 2 levels.
+
 CF_CWIS_Base,CIWS
 CF_CWIS_Turret_Up_60,5D CIWS Turret
 CF_CWIS_Turret_Up_30,5D CIWS Turret
@@ -461,7 +472,7 @@ challenge_BattleshipMuseum05_Alt_offer,quests,Quest,,,Take the Completion Ticket
 
 challenge_BattleshipMuseum05,Stand and Fight: Hold Trader Bob's
 challenge_BattleshipMuseum05_subtitle,Bragging Rights
-challenge_BattleshipMuseum05_description,"Rather than tucking your tail and running, you're digging in right where you landed. Fortify Trader Bob's compound, wipe out the incoming infected, and claim ultimate bragging rights."
+challenge_BattleshipMuseum05_description,"Rather than tucking your tail and running, you're digging in right where you landed. Help Trader Bob's compound, wipe out the incoming infected, and claim ultimate bragging rights."
 challenge_BattleshipMuseum05_offer,"Rather than tucking your tail and running, hold your ground at Trader Bob's compound and clear every last infected at the landing zone."
 
 Congrats,"Battleship Challenge Complete"
@@ -470,6 +481,7 @@ Congrats_message,"Congrats!  You have completed the Battleship Museum Challenge!
 Challenge_Completion_BraggingRights,Victory: Ultimate Bragging Rights
 Challenge_Completion_BraggingRights_subtitle,You Stood Your Ground
 Challenge_Completion_BraggingRights_description,"You refused to run and held Trader Bob's compound against the worst the island had to throw at you. You didn't just survive—you conquered the USS New Jersey Battleship Museum challenge."
+				
 BraggingRights_Congrats_Title,"ULTIMATE BRAGGING RIGHTS!"
 Congrats_message_BraggingRights,"[FF00BF]YOU STOOD YOUR GROUND AND WON![-]\n\nRather than tucking your tail and running, you held the landing zone at Trader Bob's and wiped out the final onslaught. Nobody on the island can question your grit—you've earned true Bragging Rights!"
 

@@ -1,0 +1,20 @@
+﻿<configs>
+	<set xpath="//*[@color='181,57,57']/@color">65,145,255</set>
+	<set xpath="//*[@color='185,0,0,255']/@color">65,145,255,155</set>
+	<set xpath="//*[@color='200,0,0,180']/@color">65,145,255,180</set>
+	<set xpath="//*[@color='255,0,0,128']/@color">40,115,235,128</set>
+	<set xpath="//*[@color='255,0,0,160']/@color">40,115,235,160</set>
+	<set xpath="//*[@color='255,128,0']/@color">40,115,235</set>
+	<set xpath="//*[@hoversprite='ui_game_select_row']/@hoversprite">menu_empty</set>
+	<set xpath="//*[@hovercolor]/@hovercolor">40,115,235,140</set>
+	<set xpath="//*[@selectedcolor]/@selectedcolor">65,145,255,155</set>
+	<set xpath="//*[@color='0,0,0,150']/@color">22,32,48,165</set>
+	<set xpath="//*[@color='0,0,0,255']/@color">14,21,34,255</set>
+
+	<set xpath="//sprite[@name='crosshair']/@color">235,205,125,210</set>
+	<!-- Red Health Bar Fill Overrides -->
+	<set xpath="//window[@name='HUDLeftStatBars']//rect[@stat_type='Health']//sprite[@name='BarContent']/@color">245, 75, 35, 140</set>
+	<set xpath="//window[@name='HUDLeftStatBars']//rect[@stat_type='Health']//sprite[@name='background']/@color">0, 0, 0, 140</set>
+	<set xpath="//window[@name='windowTargetBar']//sprite[@name='BarContent']/@color">210, 30, 30, 255</set>
+
+</configs>

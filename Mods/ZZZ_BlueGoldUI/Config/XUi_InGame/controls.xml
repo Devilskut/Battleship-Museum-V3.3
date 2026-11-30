@@ -1,0 +1,4 @@
+﻿<configs>
+<!-- Lighter Blue Backpack & Item Slots -->
+<set xpath="//item_stack//sprite[@name='backgroundMain']/@color">175,215,255,220</set>
+</configs>

@@ -38,7 +38,7 @@
     <remove xpath="/lootcontainers/lootgroup/item[@name='trapsSkillMagazine']"/>
     <remove xpath="/lootcontainers/lootgroup/item[@name='vehiclesSkillMagazine']"/>
     <remove xpath="/lootcontainers/lootgroup/item[@name='workstationSkillMagazine']"/>
-
+	<remove xpath="/lootcontainers/lootgroup/item[@name='backpackSkillMagazine']"/>
     <!--
         These groups held nothing but magazines and are empty once the removals above
         apply. An empty lootgroup is not valid, so each gets a paper placeholder.

@@ -1,0 +1,20 @@
+﻿<configs>
+	<set xpath="//*[@defaultcolor='200,0,0']/@defaultcolor">65,145,255</set>
+	<set xpath="//*[@color='228, 18, 21, 170']/@color">40,115,235,170</set>
+	<set xpath="//*[@color='228, 18, 21, 255']/@color">40,115,235,140</set>
+	<set xpath="//*[@bordercolor='228, 18, 21, 255']/@bordercolor">40,115,235,140</set>
+	<set xpath="//*[@color='228, 18, 21, 70']/@color">40,115,235,70</set>
+	<set xpath="//*[@color='228,18,21,160']/@color">40,115,235,160</set>
+	<set xpath="//*[@color='228,18,21,255']/@color">40,115,235,140</set>
+	<set xpath="//*[@bordercolor='228,18,21,255']/@bordercolor">40,115,235,140</set>
+	<set xpath="//*[@hoversprite='ui_game_select_row']/@hoversprite">menu_empty</set>
+	<set xpath="//*[@selectedsprite='ui_game_select_row']/@selectedsprite">menu_empty</set>
+	<set xpath="//*[@hovercolor]/@hovercolor">40,115,235,140</set>
+	<set xpath="//*[@selectedcolor]/@selectedcolor">65,145,255,155</set>
+	<set xpath="//*[@hovered_font_color]/@hovered_font_color">230,200,120,255</set>
+	<set xpath="//*[@color='0,0,0,255']/@color">14,21,34,255</set>
+	<set xpath="//*[@color='0,0,0,200']/@color">17,25,39,210</set>
+	<set xpath="//*[@selection_color]/@selection_color">65,145,255,155</set>
+</configs>
+
+
