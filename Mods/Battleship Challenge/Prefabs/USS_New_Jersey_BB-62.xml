@@ -31,12 +31,12 @@
   <property name="WallVolumeSize" value="19, 23, 1#9, 5, 1#2, 6, 99#1, 6, 4#1, 6, 11#4, 6, 1#1, 6, 5#1, 6, 9#1, 6, 8#1, 6, 10#1, 6, 12#1, 6, 12#1, 6, 7#1, 6, 5#1, 6, 7#1, 6, 7#1, 6, 5#1, 6, 7#1, 6, 12#1, 6, 12#1, 6, 10#1, 6, 8#1, 6, 6#3, 6, 1#4, 3, 1" />
   <property name="WallVolumeStart" value="19, 17, 200#24, 15, 188#9, 14, 0#11, 14, 104#13, 14, 117#14, 14, 127#10, 14, 99#12, 14, 108#17, 14, 128#18, 14, 136#19, 14, 146#20, 14, 158#21, 14, 170#22, 14, 177#23, 14, 182#33, 14, 182#34, 14, 177#35, 14, 170#36, 14, 158#37, 14, 146#38, 14, 136#39, 14, 128#42, 14, 122#39, 14, 127#43, 14, 122" />
   <property class="Stats">
-    <property name="LightsVolume" value="33385.18" />
-    <property name="TotalVertices" value="7334184" />
-    <property name="TotalTriangles" value="2934580" />
+    <property name="LightsVolume" value="40824.39" />
+    <property name="TotalVertices" value="7291698" />
+    <property name="TotalTriangles" value="2926516" />
     <property class="BlockEntities">
-      <property name="Vertices" value="5972749" />
-      <property name="Triangles" value="2074420" />
+      <property name="Vertices" value="5930263" />
+      <property name="Triangles" value="2066356" />
     </property>
     <property class="ChunkMeshes0">
       <property name="Vertices" value="1007225" />
@@ -68,14 +68,14 @@
       <property name="0" value="45, 16, 87" />
       <property name="1" value="45, 12, 97" />
     </property>
+    <property class="challenge_polymers">
+      <property name="0" value="30, 16, 176" />
+    </property>
     <property class="POILight">
       <property name="0" value="51, 26, 116" />
       <property name="1" value="53, 26, 116" />
       <property name="2" value="51, 26, 119" />
       <property name="3" value="53, 26, 119" />
-    </property>
-    <property class="challenge_polymers">
-      <property name="0" value="30, 16, 176" />
     </property>
     <property class="TraderOnOff">
       <property name="0" value="50, 17, 116" />
