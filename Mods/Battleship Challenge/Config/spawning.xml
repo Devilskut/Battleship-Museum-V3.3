@@ -1,5 +1,5 @@
 <configs>
-	<!-- change biome spawns for desert to match forest -->
+	<!-- Change biome spawns for desert to match forest -->
 	<set xpath="//biome[@name='desert']//spawn[1]/@respawndelay">2.9</set>
 	<set xpath="//biome[@name='desert']//spawn[2]/@respawndelay">3.3</set>
 	<set xpath="//biome[@name='desert']//spawn[3]/@respawndelay">0.3</set>
@@ -8,8 +8,8 @@
 	<set xpath="//biome[@name='desert']//spawn[6]/@respawndelay">0.1</set>
 	<set xpath="//biome[@name='desert']//spawn[3]/@maxcount">2</set>
 	<set xpath="//biome[@name='desert']//spawn[6]/@maxcount">3</set>
-	
-	<!-- change biome spawns for snow to match forest -->
+
+	<!-- Change biome spawns for snow to match forest -->
 	<set xpath="//biome[@name='snow']//spawn[1]/@respawndelay">2.9</set>
 	<set xpath="//biome[@name='snow']//spawn[2]/@respawndelay">3.3</set>
 	<set xpath="//biome[@name='snow']//spawn[3]/@respawndelay">0.3</set>
@@ -20,8 +20,8 @@
 	<set xpath="//biome[@name='snow']//spawn[4]/@maxcount">3</set>
 	<set xpath="//biome[@name='snow']//spawn[5]/@maxcount">3</set>
 	<set xpath="//biome[@name='snow']//spawn[6]/@maxcount">3</set>
-	
-	<!-- change biome spawns for wasteland to match forest -->
+
+	<!-- Change biome spawns for wasteland to match forest -->
 	<set xpath="//biome[@name='wasteland']//spawn[1]/@respawndelay">2.9</set>
 	<set xpath="//biome[@name='wasteland']//spawn[2]/@respawndelay">3.3</set>
 	<set xpath="//biome[@name='wasteland']//spawn[3]/@respawndelay">0.3</set>
@@ -35,28 +35,21 @@
 	<set xpath="//biome[@name='wasteland']//spawn[5]/@maxcount">3</set>
 	<set xpath="//biome[@name='wasteland']//spawn[6]/@maxcount">3</set>
 
-	<!--Wilderness-->
-	<!--Desert-->
-	<set xpath="/spawning/biome[@name='desert']/spawn/@maxcount">3</set>
-	<set xpath="/spawning/biome[@name='desert']/spawn/@respawndelay">0.2</set>
-	<set xpath="/spawning/biome[@name='desert']/spawn/@maxcount">3</set>
-	<set xpath="/spawning/biome[@name='desert']/spawn/@respawndelay">0.2</set>
-	<!--Snow-->
-	<set xpath="/spawning/biome[@name='snow']/spawn/@maxcount">3</set>
-	<set xpath="/spawning/biome[@name='snow']/spawn/@respawndelay">0.2</set>
-	<set xpath="/spawning/biome[@name='snow']/spawn/@maxcount">3</set>
-	<set xpath="/spawning/biome[@name='snow']/spawn/@respawndelay">0.2</set>
-	<!--Wasteland-->
-	<set xpath="/spawning/biome[@name='wasteland']/spawn/@maxcount">3</set>
-	<set xpath="/spawning/biome[@name='wasteland']/spawn/@respawndelay">0.1</set>
-	<set xpath="/spawning/biome[@name='wasteland']/spawn/@maxcount">3</set>
-	<set xpath="/spawning/biome[@name='wasteland']/spawn/@respawndelay">0.05</set>
+	<!-- Wilderness Only (notags excludes commercial, industrial, and downtown) -->
+	<set xpath="/spawning/biome[@name='desert']/spawn[contains(@notags, 'downtown')]/@maxcount">3</set>
+	<set xpath="/spawning/biome[@name='desert']/spawn[contains(@notags, 'downtown')]/@respawndelay">0.2</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn[contains(@notags, 'downtown')]/@maxcount">3</set>
+	<set xpath="/spawning/biome[@name='snow']/spawn[contains(@notags, 'downtown')]/@respawndelay">0.2</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn[contains(@notags, 'downtown')]/@maxcount">3</set>
+	<set xpath="/spawning/biome[@name='wasteland']/spawn[contains(@notags, 'downtown')]/@respawndelay">0.1</set>
 
-	<!--Daytime City / Downtown (dz02, dz03) across all 5 biomes: scale with player level (no Day 1 ferals)-->
-	<set xpath="/spawning/biome/spawn[@id='dz02' or @id='dz03']/@entitygroup">ZombiesAll</set>
+	<!-- Replace all zombie animals, predators, and vultures (ae01, ne01, av01, nv01) across ALL biomes with normal forest wildlife -->
+	<set xpath="/spawning/biome/spawn[@id='ae01' or @id='av01']/@entitygroup">WildGameForest</set>
+	<set xpath="/spawning/biome/spawn[@id='ne01' or @id='nv01']/@entitygroup">WildGameForestNight</set>
 
-	<!--Both Day & Night City / Downtown (dz02, nz02, dz03, nz03): keep moderate street density-->
+	<!-- Day & Night City / Downtown (dz02, nz02, dz03, nz03) across ALL biomes: normal zombies only -->
+	<set xpath="/spawning/biome/spawn[@id='dz02' or @id='nz02' or @id='dz03' or @id='nz03']/@entitygroup">ZombiesAll</set>
+
 	<set xpath="/spawning/biome/spawn[@id='dz02' or @id='nz02' or @id='dz03' or @id='nz03']/@maxcount">2</set>
 	<set xpath="/spawning/biome/spawn[@id='dz02' or @id='nz02' or @id='dz03' or @id='nz03']/@respawndelay">0.5,0.875,0.675,0.5,0.325,0.175</set>
-
 </configs>

@@ -5,11 +5,26 @@
 	<set xpath="//*[@color='255,0,0,255']/@color">40,115,235,140</set>
 	<set xpath="//*[@color='0,0,0,150']/@color">22,32,48,165</set>
 	<set xpath="//*[@color='0,0,0,255']/@color">14,21,34,255</set>
-<!-- V3.4 Dark 3px Slot Borders, Translucent Blue Fill & Blue/Gold Rows -->
-<set xpath="//item_stack//sprite[@name='backgroundMain']/@color">15,45,110,255</set>
-<set xpath="//recipe_entry//sprite[@name='backgroundMain']/@color">65,135,235,140</set>
-<set xpath="//recipe_entry//label/@color">245,205,85,255</set>
-<set xpath="//trader_item//sprite[@name='backgroundMain']/@color">65,135,235,140</set>
-<set xpath="//trader_item//label/@color">245,205,85,255</set>
-</configs>
+	<!-- V3.4 Dark 3px Slot Borders, Translucent Blue Fill & Blue/Gold Rows -->
+	<set xpath="//item_stack//sprite[@name='backgroundMain']/@color">15,45,110,255</set>
+	<!-- Keep row background bar one solid blue -->
+	<set xpath="//recipe_entry//sprite[@name='backgroundMain']/@color">65,135,235,140</set>
 
+	<!-- Recipe name text: Solid Gold (craftable) vs. Darker Muted Gold (not enough supplies) -->
+	<setattribute xpath="//recipe_entry/rect[@controller='RecipeEntry']" name="enabled_font_color">245,205,85,255</setattribute>
+	<setattribute xpath="//recipe_entry/rect[@controller='RecipeEntry']" name="disabled_font_color">145,120,50,180</setattribute>
+	<set xpath="//recipe_entry//label/@color">{hasingredientsstatecolor}</set>
+
+	<set xpath="//trader_item//sprite[@name='backgroundMain']/@color">65,135,235,140</set>
+	<set xpath="//trader_item//label/@color">245,205,85,255</set>
+
+
+	<!-- Skill & Perk List Row Backgrounds -->
+	<set xpath="//skill_entry//sprite[@name='backgroundMain']/@color">65,135,235,140</set>
+	<set xpath="//skill_crafting_entry//sprite[@name='backgroundMain']/@color">65,135,235,140</set>
+
+	<!-- Skill & Perk Label Colors (Gold) -->
+	<set xpath="//skill_entry//label/@color">245,205,85,255</set>
+	<set xpath="//skill_crafting_entry//label/@color">245,205,85,255</set>
+
+</configs>

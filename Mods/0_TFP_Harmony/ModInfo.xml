@@ -4,7 +4,7 @@
 	<DisplayName value="Harmony Wrapper" />
 	<Description value="Sets up basic HarmonyX configuration to be used with 7 Days to Die" />
 	<Author value="The Fun Pimps LLC" />
-	<Version value="1.1.0.4" />
+	<Version value="1.1.1.0" />
 	<Website value="" />
 	<SkipWithAntiCheat value="true" />
 </xml>

@@ -36,6 +36,9 @@ foodTunaPickleSandwichDesc,"Two salvaged Sham sandwiches stacked with canned tun
 drinkJarRedTea,Bug Juice
 drinkJarRedTeaDesc,Rumors Say it can clean the paint off bulkheads.
 
+foodRawMeat,Prime Kuts
+foodRawMeatDesc,"Prime Kuts: Because nothing says 'five-star dining' like hacking up a deer in a radiated wasteland."
+
 cntCollapsedDewCollector,Broken Dew Collector (Needs 50 Polymers to Upgrade)
 
 escape_hugh,Storage Facility
@@ -259,7 +262,16 @@ zombieFemaleFatRadiated,Radiated KatPop
 zombieFemaleFatCharged,Charged KatPop
 zombieFemaleFatInfernal,Infernal KatPop
 
+zombieNurse,KatsPurr
+zombieNurseFeral,Feral Katspurr
+zombieNurseRadiated,Radiated KatsPurr
+zombieNurseCharged,Charged KatsPurr
+zombieNurseInfernal,Infernal KatsPurr
+
 animalMountainLion,KatPop
+
+Devils_Pup,Devils' Pup
+
 
 # ============================================================
 # CHALLENGES - GROUPS

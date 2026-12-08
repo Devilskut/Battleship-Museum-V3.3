@@ -93,15 +93,17 @@
 	<setattribute xpath="//lootcontainer[@name='chemPileMed']" name="destroy_on_close">empty</setattribute>
 	<setattribute xpath="//lootcontainer[@name='chemPileLarge']" name="destroy_on_close">empty</setattribute>
 	<setattribute xpath="//lootcontainer[@name='collapsedDewCollector']" name="destroy_on_close">false</setattribute>
-	
-	<!-- removes paper from bookshelf loot -->
-	<remove xpath="//lootgroup[@name='groupBookcase01']//item[@name='resourcePaper']" />
-	<remove xpath="//lootgroup[@name='groupBookcase02']//item[@name='resourcePaper']" />
-	<remove xpath="//lootgroup[@name='groupMailbox01']//item[@name='resourcePaper']" />
-	<remove xpath="//lootgroup[@name='groupMailbox02']//item[@name='resourcePaper']" />
-	<remove xpath="//lootgroup[@name='groupCrackabookShelves01']//item[@name='resourcePaper']" />
-	<remove xpath="//lootgroup[@name='groupFileCabinet01']//item[@name='resourcePaper']" />
-	
+
+	<!-- Remove paper from bookshelves, Crack-a-Book shelves, mailboxes, file cabinets, desks, trash, and toilets -->
+	<remove xpath="//lootgroup[@name='groupBookcase01' or @name='groupBookcase02' or @name='groupCrackabookShelves01' or @name='groupMailbox01' or @name='groupMailbox02' or @name='groupFileCabinet01' or @name='groupDesks01' or @name='groupGarbage01' or @name='groupGarbage02' or @name='groupToilet01' or @name='groupToilet02']/item[@name='resourcePaper']"/>
+
+	<!-- Add extra perk books and scaled books/schematics to bookshelves, mailboxes, file cabinets, and desks -->
+	<append xpath="//lootgroup[@name='groupBookcase01' or @name='groupBookcase02' or @name='groupCrackabookShelves01' or @name='groupMailbox01' or @name='groupMailbox02' or @name='groupFileCabinet01' or @name='groupDesks01']">
+		<item group="perkBooks" loot_prob_template="med"/>
+		<item group="booksAllScaled" loot_prob_template="high"/>
+	</append>
+
+
 	<!-- changes to cement mixer loot -->
 	
     <set xpath="/lootcontainers/lootgroup[@name='groupCementMixerLoot']">

@@ -61,7 +61,7 @@
     </property>
   </property>
   <property class="Stats">
-    <property name="LightsVolume" value="6453.117" />
+    <property name="LightsVolume" value="6453.12" />
     <property name="TotalVertices" value="2459919" />
     <property name="TotalTriangles" value="896250" />
     <property class="BlockEntities">
