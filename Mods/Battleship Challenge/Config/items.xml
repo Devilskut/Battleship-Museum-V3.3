@@ -606,12 +606,12 @@
 				</effect_group>
 			</item>
 	
-		<item name="Completion">
+		<item name="SweetLife">
 			<property name="Extends" value="adminQuestTicketMaster"/>
 			<property name="DescriptionKey" value="CompletionDesc"/>		
 			<property name="CustomIconTint" value="00ff00"/>
 			<property class="Action0">
-				<property name="QuestGiven" value="quest_BattleshipMuseum05_Alt"/>
+				<property name="QuestGiven" value="sweet_life"/>
 			</property>
 		</item>
 		<item name="BraggingRights">

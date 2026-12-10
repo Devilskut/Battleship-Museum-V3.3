@@ -113,12 +113,19 @@ This release of 0-SCore introduces significant enhancements across several core 
 		  base they no longer stamp a phantom duplicate one cell above, so a
 		  cube declared "1,1,1" now genuinely occupies one cell.
 
-Version: 3.5.7.704
-	Game Version: v3.5.0 (b13)
+Version: 3.5.8.1508
+	Game Version: v3.5.0 (b16)
 
 	[ Game Version 3.5 ]
 		- Ported to 7 Days To Die V 3.5 (b10). The version is now 3.5.<day>.<time>,
 		  counted from 2026-12-02.
+		- Rebuilt against 3.5 stable (b16). SCore 3.5.5.x and earlier don't
+		  work on 3.5 b13 or later: b13 changed the game's Log.Error
+		  overloads, so older builds throw MissingMethodException at the
+		  main menu and when saving. Mods built against 3.5 b10-b12 need the
+		  same rebuild. Nothing in b13-b16 changed code that SCore patches,
+		  and SCore's XPath patches still match the updated items.xml and
+		  buffs.xml.
 		- Fixed: the OnBuffAdded event patch no longer bound. 3.5 added a
 		  trailing string parameter (_instigatorItemName) to EntityBuffs.AddBuff,
 		  so the patch's overload no longer existed. Harmony stops at the first
@@ -127,7 +134,7 @@ Version: 3.5.7.704
 		  overload, which every AddBuff call still passes through.
 		- Checked, no change needed:
 			- SCore compiles against 3.5 with no errors.
-			- Every Harmony patch target resolves: 367 found, 0 broken. The 7
+			- Every Harmony patch target resolves: 369 found, 0 broken. The 7
 			  that pick their target at runtime were checked by hand.
 			- The 6 transpiler targets (ItemValue constructor and ReadData,
 			  the trader buy and sell prices, the combine grid, multi-block
@@ -152,6 +159,41 @@ Version: 3.5.7.704
 			  crafting's ingredient removal, custom scrap items, and the
 			  missing-transform chunk check. This only affects TFP's
 			  telemetry; gameplay is unchanged.
+
+	[ SphereII Quest Examples ]
+		- Fixed: the modlet never loaded. Its ModInfo Name had spaces, which
+		  the game rejects, so it was skipped at startup. The Name is now
+		  SphereII_Quest_Examples.
+		- Fixed: the example outpost trader used trader_info id 6500. The game
+		  only holds ids 0-255, so once the modlet loaded, traders.xml failed
+		  ("Index was outside the bounds of the array") and no trader got
+		  stock. It now uses id 250. The POI Outposts ReadMe shows the new id
+		  and explains the limit.
+
+	[ Custom Quality Levels - Loot Quality Ranges ]
+		- Fixed quality ranges in loot quality templates, such as
+		  <loot quality="7,9" prob="0.5"/>, being thrown away. Any item built
+		  with a min and max quality that differed was rolled across the whole
+		  QualityLevels range, so a 7-9 entry could come out at 2 or 650. This
+		  hit quest rewards and container loot alike.
+		- Only vanilla's 1,6 "any quality" pair is widened to QualityLevels
+		  now. Any other range is rolled as written. Single values such as
+		  quality="7" were never affected.
+		- Note for modders: the sandbox "Loot Max Tier" and "Trader Max Tier"
+		  options only go up to 6. Anything other than Default caps loot or
+		  trader quality at that value, so leave them on Default when using
+		  CustomQualityLevels.
+		- Note for modders: in quest reward templates (questT1QualTemplate and
+		  the like), each qualitytemplate's level is matched against the
+		  reward's loot tier, which is the value on the LootItem reward. It is
+		  not matched against the player's gamestage. Put higher-quality
+		  entries in level bands that reward tier actually reaches, or they
+		  never roll:
+			<lootqualitytemplate name="questT3QualTemplate">
+				<qualitytemplate level="6,7" default_quality="7">
+					<loot quality="7,9" prob="1"/>
+				</qualitytemplate>
+			</lootqualitytemplate>
 
 	[ Custom Quality Levels - Workstations ]
 		- Fixed workstation crafts above quality 255 coming out wrong when the
@@ -199,6 +241,10 @@ Version: 3.5.7.704
 		- true: only the recipe's tool wears, or stops crafting, whether the
 		  workstation is open or closed. A recipe with no craft_tool wears
 		  nothing. Effects using DegradeItemValueMod on the tool need no change.
+		- Fixed: with the workstation open, a fully worn tool stopped the craft
+		  but the timer kept counting into negative numbers. Once the tool was
+		  repaired or swapped, that built-up time paid out as a burst of
+		  instant crafts. The timer now holds at 0 until the tool is usable.
 
 	[ NPC Needs ]
 		- New feature (Features/NPCNeeds), off by default: hired NPCs get
@@ -284,6 +330,36 @@ Version: 3.5.7.704
 		- V4 NPC names now travel in the sync data, so clients show a
 		  picked-up and redeployed NPC's own name. This adds a field to the
 		  V4 sync data, so client and server need matching SCore versions.
+
+	[ NPC Pickup Item ]
+		- Fixed: a picked-up NPC could not be placed. spherePickUpNPC's
+		  placement preview pointed at Entities/Vehicles/minibike_Prefab,
+		  which the game no longer ships, so holding the item threw
+		  "The Object you want to instantiate is null" in
+		  ItemActionSpawnVehicle.StartHolding and no spot was ever valid.
+		  It now uses the vanilla minibike placeable's prefab,
+		  Entities/Vehicles/VBikeMini/VBikeMiniP.prefab. Pickup items that
+		  extend spherePickUpNPC and set their own Meshfile were not
+		  affected.
+		- Fixed: a picked-up NPC was locked in the backpack or toolbelt and
+		  could not be moved, dropped or placed. spherePickUpNPC was flagged
+		  IsQuestItem, and the game quest-locks quest items in those slots.
+		  NPC packs that redefined spherePickUpNPC never saw it; packs whose
+		  pickup items extend SCore's did. The flag is removed, so packs no
+		  longer need to set IsQuestItem to false.
+		- New item tag: nostorage. An item with the tag cannot be put into
+		  storage: loot containers, storage blocks, vehicle and drone bags.
+		  It is the same check as the NoStorage metadata already stamped on
+		  every picked-up NPC, so the same tooltip shows (the item's
+		  DisallowedKey, or ItemCannotBePlaced). spherePickUpNPC carries
+		  the tag.
+				<property name="Tags" value="nostorage" />
+		- Fixed: shift-clicking an item from the backpack into a vehicle or
+		  drone bag, or using the stash buttons on one, skipped the
+		  NoStorage check, so a picked-up NPC could be put in a bag. Both
+		  are blocked now. The stash buttons skip such items without a
+		  tooltip. Items still go into the player's dropped backpack on
+		  death.
 
 Version:3.4.34.641
 	Game Version: v3.4.0 (b10)

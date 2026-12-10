@@ -297,7 +297,7 @@
 	<action type="UnlockPOI">
 	<property name="phase" value="4"/>
 	</action>
-	<reward type="Item" id="modVehicleExpandedSeat" value="1"/>
+	<reward type="Item" id="modGunMeleeRadRemover" value="1"/>
 	<reward type="Quest" id="quest_BattleshipMuseum04">
 	</reward>
 	</quest>
@@ -378,7 +378,7 @@
 	<property name="phase" value="2"/>
 	<property name="nav_object" value="return_to_trader"/>
 	</objective>
-		<reward type="Item" id="Completion" ischosen="true" value="1"/>
+		<reward type="Item" id="SweetLife" ischosen="true" value="1"/>
 		<reward type="Item" id="BraggingRights" ischosen="true" value="1"/>
 	</quest>
 	<!-- ENDING A: Trader Mechanic Showdown -->
@@ -438,6 +438,52 @@
 			<reward type="Quest" id="Completion_BraggingRights"/>
 		</quest>
 
+		<quest id="Completion_BraggingRights">
+			<property name="name_key" value="Challenge_Completion_BraggingRights"/>
+			<property name="subtitle_key" value="Challenge_Completion_BraggingRights_subtitle"/>
+			<property name="description_key" value="Challenge_Completion_BraggingRights_description"/>
+			<property name="icon" value="ui_game_symbol_map_trader"/>
+			<property name="category_key" value="quest"/>
+			<property name="category" value="Bragging Rights!"/>
+			<property name="difficulty" value="easy"/>
+			<property name="shareable" value="false"/>
+
+			<action type="ShowMessageWindow">
+				<property name="title" value="BraggingRights_Congrats_Title"/>
+				<property name="message" value="Congrats_message_BraggingRights"/>
+				<property name="delay" value="2"/>
+			</action>
+
+			<action type="GameEvent">
+				<property name="event" value="play_pancakes_sound"/>
+				<property name="delay" value="2"/>
+			</action>
+		</quest>
+
+		<quest id="sweet_life">
+			<property name="name_key" value="quest_sweet_life" />
+			<property name="subtitle_key" value="quest_sweet_life_subtitle" />
+			<property name="description_key" value="quest_sweet_life_description" />
+			<property name="offer_key" value="quest_sweet_life_offer" />
+			<property name="completion_key" value="quest_sweet_life_completion" />
+			<property name="icon" value="ui_game_symbol_quest" />
+			<property name="repeatable" value="false" />
+			<property name="shareable" value="false" />
+			<property name="category_key" value="quest" />
+			<property name="difficulty" value="easy" />
+			<property name="difficulty_tier" value="1" />
+			
+			<objective type="GotoPOISDX, SCore" value="10-6000" phase="1">
+				<property name="completion_distance" value="50" />
+				<property name="phase" value="1" />
+				<property name="PrefabName" value="bombshelter_10" />
+				<property name="nav_object" value="quest" />
+			</objective>
+
+			<reward type="Exp" value="500" />
+			<reward type="Quest" id="Completion"/>
+		</quest>
+
 		<quest id="quest_BattleshipMuseum05_Alt">
 		<property name="name_key" value="Challenge_Completion"/>
 		<property name="subtitle_key" value="Challenge_Completion_subtitle"/>
@@ -461,27 +507,8 @@
 		<property name="delay" value="2"/>
 		</action>
 		</quest>
-		<quest id="Completion_BraggingRights">
-			<property name="name_key" value="Challenge_Completion_BraggingRights"/>
-			<property name="subtitle_key" value="Challenge_Completion_BraggingRights_subtitle"/>
-			<property name="description_key" value="Challenge_Completion_BraggingRights_description"/>
-			<property name="icon" value="ui_game_symbol_map_trader"/>
-			<property name="category_key" value="quest"/>
-			<property name="category" value="Bragging Rights!"/>
-			<property name="difficulty" value="easy"/>
-			<property name="shareable" value="false"/>
-
-			<action type="ShowMessageWindow">
-				<property name="title" value="BraggingRights_Congrats_Title"/>
-				<property name="message" value="Congrats_message_BraggingRights"/>
-				<property name="delay" value="2"/>
-			</action>
-
-			<action type="GameEvent">
-				<property name="event" value="play_pancakes_sound"/>
-				<property name="delay" value="2"/>
-			</action>
-		</quest>
+		
+		
 		
 		<quest id="Completion">
 	<property name="name_key" value="Challenge_Completion"/>

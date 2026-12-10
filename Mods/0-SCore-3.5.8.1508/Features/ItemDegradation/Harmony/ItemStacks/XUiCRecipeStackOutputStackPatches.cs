@@ -27,6 +27,11 @@ namespace SCore.Features.ItemDegradation.Harmony.ItemStacks
                     if (!ItemDegradationHelpers.CanDegrade(itemValue)) continue;
                     if (ItemDegradationHelpers.IsDegraded(itemValue))
                     {
+                        // XUiC_RecipeStack.Update keeps subtracting from craftingTimeLeft while
+                        // isCrafting is true, even when outputStack refuses. Left alone, the timer
+                        // runs negative, and once the tool is fixed the debt pays out as a burst of
+                        // instant crafts. Hold it at zero so the craft waits, then resumes normally.
+                        __instance.craftingTimeLeft = 0f;
                         __result = false;
                         return false;
                     }

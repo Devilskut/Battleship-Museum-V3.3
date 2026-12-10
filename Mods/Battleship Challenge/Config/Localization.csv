@@ -88,7 +88,7 @@ drinkCanMegaCrush,Goldens Swallow
 medicalFirstAidBandage2,Band Aid
 
 Completion,Finale Ticket: Escape to Freedom
-CompletionDesc,"[00FF00]ENDING A: THE ESCAPE[-]\n\nRead this ticket to trigger the Trader Mechanic airfield showdown. Clear the final perimeter and secure your ride off the island."
+CompletionDesc,"[00FF00]ENDING A: THE ESCAPE[-]\n\nRead this ticket from Trader Bob and to fly to the sweet life you deserve."
 Bragging Rights,Finale Ticket: Bragging Rights
 BraggingRightsDesc,"[FF00BF]ENDING B: BRAGGING RIGHTS[-]\n\nRead this ticket to stand and fight the incoming horde for Trader Bob. Prove you own the battleship and claim ultimate bragging rights."
 
@@ -499,5 +499,11 @@ Challenge_Completion_BraggingRights_description,"You refused to run and held Tra
 BraggingRights_Congrats_Title,"ULTIMATE BRAGGING RIGHTS!"
 Congrats_message_BraggingRights,"[FF00BF]YOU STOOD YOUR GROUND AND WON![-]\n\nRather than tucking your tail and running, you held the landing zone at Trader Bob's and wiped out the final onslaught. Nobody on the island can question your grit—you've earned true Bragging Rights!"
 
+
+quest_sweet_life,Sweet Life
+quest_sweet_life_subtitle,Find the Blue Sky Project
+quest_sweet_life_description,You made it off the battleship and checked in with Trader Bob. Follow the coordinates to the Blue Sky Project bunker.
+quest_sweet_life_offer,Word is there's a quiet little bunker called the Blue Sky Project out in the wilds. Go see if it's worth calling home.
+quest_sweet_life_completion,You found the Blue Sky Project. Looks peaceful enough—until you step inside.
 
 
