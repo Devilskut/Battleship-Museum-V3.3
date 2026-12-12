@@ -15,6 +15,11 @@
 		<set xpath="/blocks/block[@name='cntDewCollector']/property[@name='MaxDamage']/@value">1000</set>
 
 	    <set xpath="/blocks/block[@name='cropsGrowingMaster']/property[@class='PlantGrowing']/property[@name='GrowthRate']/@value">40</set>
+	
+	<!-- Craft From Container -->
+    <set xpath="/blocks/block[@name='ConfigFeatureBlock']/property[@class='AdvancedRecipes']/property[@name='ReadFromContainers']/@value">true</set>
+    <set xpath="/blocks/block[@name='ConfigFeatureBlock']/property[@class='BlockUpgradeRepair']/property[@name='ReadFromContainers']/@value">true</set>
+    <set xpath="/blocks/block[@name='ConfigFeatureBlock']/property[@class='BlockUpgradeRepair']/property[@name='BlockOnNearbyEnemies']/@value">true</set>
 
 	<insertafter xpath="/blocks/block[@name='concreteNoUpgradeMaster']">
 		<block name="corrugatedMetalNoUpgradeMaster2">
@@ -1488,6 +1493,20 @@
 	<insertafter xpath="//block[@name='cntPillCaseEmpty']//drop[1]">
 		<drop event="Destroy" name="resourceAcid" prob=".5" count="1" tag="WasteTreasuresAcidHarvest"/>
 	</insertafter>
+	
+	<append xpath="/blocks/block[@name='trapSpikesWoodMaster']">
+	    <property name="Tags" value="trapsSkill" />
+	</append>
+
+	<append xpath="/blocks/block[@name='trapSpikesScrapIronMaster']/property[@name='Tags']/@value">,trapsSkill</append>
+
+	<append xpath="/blocks/block[@name='trapSpikesWoodDmg0']">
+		<property name="UnlockedBy" value="craftingTraps" />
+	</append>
+
+	<append xpath="/blocks/block[@name='trapSpikesIronDmg0']">
+		<property name="UnlockedBy" value="craftingTraps" />
+	</append>
 	
 	<append xpath="/blocks/block[starts-with(@name, 'spotlight')]">
 		<drop event="Harvest" name="resourceHeadlight" count="1" prob="1" tag="salvageHarvest"/>

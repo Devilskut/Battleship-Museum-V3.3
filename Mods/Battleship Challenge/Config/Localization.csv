@@ -88,7 +88,7 @@ drinkCanMegaCrush,Goldens Swallow
 medicalFirstAidBandage2,Band Aid
 
 Completion,Finale Ticket: Escape to Freedom
-CompletionDesc,"[00FF00]ENDING A: THE ESCAPE[-]\n\nRead this ticket from Trader Bob and to fly to the sweet life you deserve."
+CompletionDesc,"[00FF00]ENDING A: THE ESCAPE[-]\n\nRead this ticket from Trader Bob and fly to the sweet life you deserve."
 Bragging Rights,Finale Ticket: Bragging Rights
 BraggingRightsDesc,"[FF00BF]ENDING B: BRAGGING RIGHTS[-]\n\nRead this ticket to stand and fight the incoming horde for Trader Bob. Prove you own the battleship and claim ultimate bragging rights."
 
@@ -267,6 +267,18 @@ zombieNurseFeral,Feral Katspurr
 zombieNurseRadiated,Radiated KatsPurr
 zombieNurseCharged,Charged KatsPurr
 zombieNurseInfernal,Infernal KatsPurr
+
+zombieMaleHazmat,Audiogasms
+zombieMaleHazmatFeral,Feral Audiogasms
+zombieMaleHazmatRadiated,Radiated Audiogasms
+zombieMaleHazmatCharged,Charged Audiogasms
+zombieMaleHazmatInfernal,Infernal Audiogasms
+
+zombieBoe,Bollesnavs
+zombieBoeFeral,Feral Bollesnavs
+zombieBoeRadiated,Radiated Bollesnavs
+zombieBoeCharged,Charged Bollesnavs
+zombieBoeInfernal,Infernal Bollesnavs
 
 animalMountainLion,KatPop
 

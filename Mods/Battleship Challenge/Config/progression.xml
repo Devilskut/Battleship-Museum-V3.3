@@ -646,20 +646,27 @@
 
 		<crafting_skill name="craftingTraps" max_level="20" parent="attCrafting" name_key="craftingTrapsName" desc_key="craftingTrapsDesc" long_desc_key="craftingTrapsLongDesc" icon="ui_game_symbol_electric_turret">
 
-			<display_entry icon="bladeTrap" name_key="trapsT1" has_quality="false" unlock_level="5" >
+			<display_entry icon="trapSpikesWoodMaster" name_key="trapSpikesWoodDmg0" has_quality="false" unlock_level="0">
+				<unlock_entry item="trapSpikesWoodDmg0" unlock_tier="1"/>
+			</display_entry>
+			<display_entry icon="trapSpikesScrapIronMaster" name_key="trapSpikesIronDmg0" has_quality="false" unlock_level="1">
+				<unlock_entry item="trapSpikesIronDmg0" unlock_tier="1"/>
+			</display_entry>
+			<display_entry icon="bladeTrap" name_key="trapsT1" has_quality="false" unlock_level="5">
 				<unlock_entry item="electricfencepost,dartTrap,bladeTrap" unlock_tier="1"/>
 			</display_entry>
-			<display_entry icon="shotgunTurret" name_key="trapsT2" has_quality="false" unlock_level="10" >
+			<display_entry icon="shotgunTurret" name_key="trapsT2" has_quality="false" unlock_level="10">
 				<unlock_entry item="shotgunTurret" unlock_tier="1"/>
 			</display_entry>
-			<display_entry icon="autoTurret" name_key="trapsT3" has_quality="false" unlock_level="15" >
+			<display_entry icon="autoTurret" name_key="trapsT3" has_quality="false" unlock_level="15">
 				<unlock_entry item="autoTurret" unlock_tier="1"/>
 			</display_entry>
-			<display_entry icon="m60Turret" name_key="trapsT4" has_quality="false" unlock_level="20" >
+			<display_entry icon="m60Turret" name_key="trapsT4" has_quality="false" unlock_level="20">
 				<unlock_entry item="m60Turret" unlock_tier="1"/>
 			</display_entry>
 
 			<effect_group>
+				<passive_effect name="RecipeTagUnlocked" operation="base_set" level="1,20" value="1" tags="trapSpikesIronDmg0"/>
 				<passive_effect name="RecipeTagUnlocked" operation="base_set" level="5,20" value="1" tags="electricfencepost,dartTrap,bladeTrap"/>
 				<passive_effect name="RecipeTagUnlocked" operation="base_set" level="10,20" value="1" tags="shotgunTurret"/>
 				<passive_effect name="RecipeTagUnlocked" operation="base_set" level="15,20" value="1" tags="autoTurret"/>

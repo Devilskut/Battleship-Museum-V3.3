@@ -240,6 +240,8 @@
   <set xpath="/recipes/recipe[@name='farmPlotBlockVariantHelper']/ingredient[@name='resourcePotassiumNitratePowder']/@count">5</set>
   <set xpath="/recipes/recipe[@name='resourceOil' and @craft_area='chemistryStation']/ingredient[@name='resourceOilShale']/@count">5</set>
 
+  <set xpath="/recipes/recipe[@name='trapSpikesIronDmg0']/@tags">learnable,packMuleCrafting</set>
+	
   <!-- allow some food to crafted into seeds, but only two items per seed -->
   <removeattribute xpath="/recipes/recipe[@name='plantedPotato1']/@tags" />
   <set xpath="/recipes/recipe[@name='plantedPotato1']/ingredient/@count">2</set>
