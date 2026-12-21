@@ -1,8 +1,22 @@
 <config>
   <remove xpath="/buffs/buff[@name='buffDukeNote']"/>
   <remove xpath="/buffs/buff[@name='buffNewbieCoat']"/>
-	
-<insertafter xpath="//buff[@name='buffInternalBleeding']">
+
+	<append xpath="/buffs">
+		<buff name="buffUssnjFinalKillCounter" name_key="buffUssnjFinalKillCounter" hidden="false" icon="ui_game_symbol_zombie" icon_color="255,60,60">
+			<stack_type value="ignore"/>
+			<duration value="0"/>
+			<display_value value="ussnjFinalKills"/>
+			<display_value_key value="buffUssnjFinalKillCounter"/>
+			<display_value_format value="0"/>
+			<effect_group>
+				<triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="ussnjFinalKills" operation="set" value="0"/>
+				<triggered_effect trigger="onSelfKilledOther" action="ModifyCVar" cvar="ussnjFinalKills" operation="add" value="1"/>
+			</effect_group>
+		</buff>
+	</append>
+
+	<insertAfter xpath="//buff[@name='buffInternalBleeding']">
 <buff name="buffInternalBleedingAC" name_key="buffInternalBleedingName" description_key="buffInternalBleedingDesc" tooltip_key="buffInternalBleedingTooltip" icon="ui_game_symbol_critical" icon_color="255,0,0" icon_blink="true">
 	<damage_type value="bloodloss"/>		
 	<stack_type value="ignore"/>
@@ -14,6 +28,16 @@
 	</effect_group>
 </buff>
 
+	<buff name="buffConcreteRadiation10HP" hidden="true" remove_on_death="true">
+		<damage_type value="radiation"/>
+		<stack_type value="replace"/>
+		<duration value="1.5"/>
+		<effect_group>
+			<requirement name="EntityTagCompare" tags="player"/>
+			<passive_effect name="HealthChangeOT" operation="base_subtract" value="10"/>
+		</effect_group>
+	</buff>
+	
 	<buff name="buffRadiationAOE" hidden="true">
 		<stack_type value="ignore"/>
 		<duration value=".1"/>
@@ -191,5 +215,5 @@
 		<triggered_effect trigger="onSelfBuffRemove" action="ModifyScreenEffect" effect_name="Radiation" intensity="0" fade="2"/>
 	</effect_group>
 </buff>	
-</insertafter>
+</insertAfter>
 </config>

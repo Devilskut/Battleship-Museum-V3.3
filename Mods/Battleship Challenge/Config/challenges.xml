@@ -135,26 +135,29 @@
 		<objective type="Gather" item="carBattery" count="1"/>
 		<objective type="Gather" item="smallEngine" count="1"/>
 	</challenge>
-	<!-- Step 3: Gather crucible and make steel -->
+	
+	<!-- Step 3: Gather crucible and make steel -> Unlocks Chassis & Accessories -->
 	<challenge name="challengeGatherCrucibleSteel" title_key="Gather Crucible snd Steel" icon="ui_game_symbol_challenge_harvesting_wrench_vending_machine" group="Gatherer"
-	           hint="challengeGatherCrucibleSteelHint"
-	           short_description_key="challengeGatherCrucibleSteelShort" description_key="challengeGatherCrucibleSteelDesc">
+			   hint="challengeGatherCrucibleSteelHint"
+			   short_description_key="challengeGatherCrucibleSteelShort" description_key="challengeGatherCrucibleSteelDesc"
+			   reward_text_key="challenge_reward_UnlockGyroParts" reward_event="UnlockGyroPartsEvent">
 		<objective type="Gather" item="toolForgeCrucible" count="1"/>
 		<objective type="Gather" item="resourceForgedSteel" count="125"/>
 	</challenge>
 
 	<!-- Step 4: Gather GyroCopter parts -->
 	<challenge name="GatherGyroCopterParts" title_key="Gather GyroCopter Parts" icon="ui_game_symbol_challenge_harvesting_wrench_cars" group="Gatherer"
-	           hint="challengeGatherGatherGyroCopterPartsHint"
-	           short_description_key="challengeGatherGyroCopterPartsShort" description_key="challengeGatherGyroCopterPartsDesc">
+			   hint="challengeGatherGatherGyroCopterPartsHint"
+			   short_description_key="challengeGatherGyroCopterPartsShort" description_key="challengeGatherGyroCopterPartsDesc">
 		<objective type="Gather" item="vehicleGyroCopterAccessories" count="1"/>
 		<objective type="Gather" item="vehicleGyroCopterChassis" count="1"/>
 	</challenge>
 
-	<!-- Step 5: Gather GyroCopter repair kit parts -->
+	<!-- Step 5: Gather GyroCopter repair kit parts -> Unlocks Repair Kit -->
 	<challenge name="GatherGyroCopterItems" title_key="Gather Gryrocopter Items" icon="ui_game_symbol_challenge_harvesting_wrench_cars" group="Gatherer"
 		   hint="challengeGatherGyroCopterItemsHint"
-		   short_description_key="challengeGatherGyroCopterItemsShort" description_key="challengeGatherGyroCopterItemsDesc">
+		   short_description_key="challengeGatherGyroCopterItemsShort" description_key="challengeGatherGyroCopterItemsDesc"
+		   reward_text_key="challenge_reward_UnlockGyroKit" reward_event="UnlockGyroKitEvent">
 		<objective type="Gather" item="vehicleGyroCopterAccessories" count="1"/>
 		<objective type="Gather" item="vehicleGyroCopterChassis" count="1"/>
 		<objective type="Gather" item="vehicleWheels" count="3"/>
@@ -173,7 +176,7 @@
 	<!-- ========================================
 	     GROUP 4: Resources
 	     ======================================== -->
-	<challenge name="gathererOilShale" title_key="challengeGathererOilShale" icon="ui_game_symbol_mining" group="Gatherer"
+	<challenge name="gathererOilShale" title_key="challengeGathererOilShale" icon="ui_game_symbol_mining" group="Resources"
 		short_description_key="challengeGathererOilShaleShort" description_key="challengeGathererOilShaleDesc"
 		reward_text_key="challenge_reward_1000xp" reward_event="challenge_reward_1000" harvest_required="ore">
 		<objective type="Harvest" item="resourceOilShale" count="250" block_tag="ore"/>

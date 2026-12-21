@@ -69,6 +69,13 @@
 		<ingredient name="resourceCloth" count="5"/>
 	</recipe>
 
+	<recipe name="meleeToolCommandoBreacher" count="1" craft_time="5">
+		<ingredient name="resourceForgedSteel" count="5"/>
+		<ingredient name="resourceElectricParts" count="4"/>
+		<ingredient name="resourceMechanicalParts" count="4"/>
+		<ingredient name="resourceDuctTape" count="2"/>
+	</recipe>
+	  
 	<recipe name="ammoArrowStone" count="1">
 		<ingredient name="ammoCrossbowBoltStone" count="1"/>
 	</recipe>
@@ -91,10 +98,6 @@
 
 		<recipe name="ammoCrossbowBoltSteelAP" count="1">
 			<ingredient name="ammoArrowSteelAP" count="1"/>
-		</recipe>
-
-		<recipe name="resourceBatteryAcid" count="1" craft_area="chemistryStation" craft_time="40" >
-			<ingredient name="carBattery" count="1"/>
 		</recipe>
 
 		<recipe name="resourceAcid" count="1" craft_area="chemistryStation" craft_time="200" tags="perkGreaseMonkey,learnable,chemStationCrafting">
@@ -276,7 +279,14 @@
   <removeattribute xpath="/recipes/recipe[@name='plantedHop1']/@tags" />
   <set xpath="/recipes/recipe[@name='plantedHop1']/ingredient/@count">2</set>
 
-  <set xpath="/recipes/recipe[starts-with(@name, 'mod')]/@craft_area">millingMachine</set>
+  <!--  <set xpath="/recipes/recipe[starts-with(@name, 'mod')]/@craft_area">millingMachine</set> -->	
+	
+  <remove xpath="/recipes/recipe[@name='vehicleGyroCopterAccessories']/effect_group"/>
+  <remove xpath="/recipes/recipe[@name='vehicleGyroCopterChassis']/effect_group"/>
+
+  <!-- 2. Remove perkGreaseMonkey so perks can't discount the ingredients, while keeping them learnable at the workbench -->
+  <set xpath="/recipes/recipe[@name='vehicleGyroCopterAccessories']/@tags">learnable,workbenchCrafting</set>
+  <set xpath="/recipes/recipe[@name='vehicleGyroCopterChassis']/@tags">learnable,workbenchCrafting</set>
 	
   <remove xpath="//recipe[@name='vehicleGyrocopterPlaceable']" />
   <remove xpath="//recipe[@name='vehicleBicycleChassis']"/>

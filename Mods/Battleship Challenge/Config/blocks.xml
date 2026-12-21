@@ -101,29 +101,49 @@
 			<property name="CanPickup" value="false"/>
 			<property name="MaxDamage" value="500" />
 		</block>
+		
+		<block name="concreteindestructible2">
+			<property name="Tags" value="USSNJHatchCover"/>
+			<property name="CreativeMode" value="All"/>
+			<property name="DescriptionKey" value="concreteNoUpgradeGroupDesc"/>
+			<property name="DisplayType" value="blockHardened"/>
+			<property name="Material" value="McommandoVault"/>
+			<property name="MaxDamage" value="1000000"/>
+			<property name="Texture" value="8"/>
+			<property name="EconomicValue" value="50"/>
+			<property name="EconomicBundleSize" value="20"/>
+			<property class="RepairItems">
+				<property name="resourceConcreteMix" value="8"/>
+			</property>
+			<drop event="Destroy" count="0"/>
+			<drop event="Fall" count="0" prob="0"/>
+			<property name="SortOrder1" value="M070"/>
+			<property name="SortOrder2" value="0000"/>
+			<property name="Group" value="Building,advBuilding"/>
+			<property name="FilterTags" value="MC_building"/>
+		</block>
 
-	<block name="concreteRadiation">
-		<property name="CreativeMode" value="Dev"/>
-		<property name="DescriptionKey" value="concreteNoUpgradeGroupDesc"/>
-		<property name="DisplayType" value="blockHardened"/>
-		<property name="Material" value="Mbedrock"/>
-		<property name="Texture" value="8"/>
-		<property name="EconomicValue" value="50"/>
-		<property name="EconomicBundleSize" value="20"/>
-		<property name="BuffsWhenWalkedOn" value="buffInternalBleedingAC" />
-			<requirement name="EntityTagCompare" tags="player"/>
-		<property class="RepairItems">
-			<property name="resourceConcreteMix" value="8"/>
-		</property>
-		<property name="StabilitySupport" value="false"/>
-		<drop event="Harvest" name="resourceRockSmall" count="25" tag="allHarvest"/>
-		<drop event="Destroy" count="0"/>
-		<drop event="Fall" name="terrDestroyedStone" count="1" prob="0.75" stick_chance="1"/>
-		<property name="SortOrder1" value="M070"/>
-		<property name="SortOrder2" value="0000"/>
-		<property name="Group" value="Building,advBuilding"/>
-		<property name="FilterTags" value="MC_building"/>
-	</block>
+		<block name="concreteRadiation">
+			<property name="CreativeMode" value="Dev"/>
+			<property name="DescriptionKey" value="concreteNoUpgradeGroupDesc"/>
+			<property name="DisplayType" value="blockHardened"/>
+			<property name="Material" value="Mbedrock"/>
+			<property name="Texture" value="8"/>
+			<property name="EconomicValue" value="50"/>
+			<property name="EconomicBundleSize" value="20"/>
+			<property name="BuffsWhenWalkedOn" value="buffConcreteRadiation10HP"/>
+			<property class="RepairItems">
+				<property name="resourceConcreteMix" value="8"/>
+			</property>
+			<property name="StabilitySupport" value="false"/>
+			<drop event="Harvest" name="resourceRockSmall" count="25" tag="allHarvest"/>
+			<drop event="Destroy" count="0"/>
+			<drop event="Fall" name="terrDestroyedStone" count="1" prob="0.75" stick_chance="1"/>
+			<property name="SortOrder1" value="M070"/>
+			<property name="SortOrder2" value="0000"/>
+			<property name="Group" value="Building,advBuilding"/>
+			<property name="FilterTags" value="MC_building"/>
+		</block>
 	
 	<block name="concreteindestructible">
 		<property name="CreativeMode" value="Dev"/>
@@ -157,7 +177,7 @@
 	<property name="ImposterExclude" value="true"/>
 	<property name="EconomicValue" value="5"/>
 	<property name="EconomicBundleSize" value="1"/>
-	<property name="BuffsWhenWalkedOn" value="buffInternalBleedingAC" />
+	<property name="BuffsWhenWalkedOn" value="buffConcreteRadiation10HP"/>
 		<requirement name="EntityTagCompare" tags="player"/>
 	<property name="SellableToTrader" value="false"/>
 	<property name="Weight" value="90"/>
@@ -186,7 +206,7 @@
 			<property name="ImposterExclude" value="true"/>
 			<property name="EconomicValue" value="5"/>
 			<property name="EconomicBundleSize" value="1"/>
-			<property name="BuffsWhenWalkedOn" value="buffInternalBleedingAC" />
+			<property name="BuffsWhenWalkedOn" value="buffConcreteRadiation10HP"/>>
 			<requirement name="EntityTagCompare" tags="player"/>
 			<property name="SellableToTrader" value="false"/>
 			<property name="Weight" value="90"/>
@@ -596,7 +616,7 @@
 
 		<block name="U-Boat">
 			<property name="CreativeMode" value="None"/>
-			<property name="DescriptionKey" value="furnitureGroupDesc"/>
+			<property name="DescriptionKey" value="U-BoatDesc"/>
 			<property name="Class" value="CompositeTileEntity" />
 			<property class="CompositeFeatures">
 				<property class="TEFeatureStorage">
@@ -609,14 +629,23 @@
 			<property name="MultiBlockDim" value="5,3,3"/>
 			<property name="ModelOffset" value="0,0,0"/>
 			<property name="DowngradeBlock" value="U-BoatS2"/>
-			<drop event="Destroy" name="resourceCloth" count="1,3"/>
+
+			<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble"/>
+			<drop event="Harvest" name="resourceScrapIron" count="15,25" tag="allHarvest,perkJunkMiner"/>
+			<drop event="Harvest" name="resourceMechanicalParts" count="2,4" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceElectricParts" count="2,4" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceMetalPipe" count="2,4" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceOil" count="1,2" prob="0.5" tag="salvageHarvest"/>
+			
+			<drop event="Destroy" name="resourceScrapIron" count="25,40" tag="allHarvest,perkJunkMiner"/>
+		
 			<property name="IsTerrainDecoration" value="true"/>
 			<property name="FilterTags" value="MC_helpers,SC_helperOutdoor,A21_NEW"/>
 		</block>
 
 		<block name="U-BoatS2">
 			<property name="CreativeMode" value="None"/>
-			<property name="DescriptionKey" value="furnitureGroupDesc"/>
+			<property name="DescriptionKey" value="U-BoatDesc"/>
 			<property name="Material" value="Mmetal"/>
 			<property name="Shape" value="ModelEntity"/>
 			<property name="Model" value="#@modfolder:Resources/MilitaryBundle.unity3d?U-BoatS1.prefab"/>
@@ -627,7 +656,15 @@
 			<property name="Place" value="TowardsPlacer"/>
 			<property name="PlacementDistance" value="8"/>
 			<property name="BigDecorationRadius" value="5"/>
-			<drop event="Destroy" name="resourceCloth" count="1,3"/>
+
+			<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble"/>
+			<drop event="Harvest" name="resourceScrapIron" count="20,35" tag="allHarvest,perkJunkMiner"/>
+			<drop event="Harvest" name="resourceMechanicalParts" count="1,3" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceMetalPipe" count="2,5" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceSpring" count="1,3" prob="0.5" tag="salvageHarvest"/>
+			
+			<drop event="Destroy" name="resourceScrapIron" count="40,60" tag="allHarvest,perkJunkMiner"/>
+			
 			<property name="IsTerrainDecoration" value="true"/>
 			<property name="FilterTags" value="MC_helpers,SC_helperOutdoor,A21_NEW"/>
 		</block>
@@ -778,7 +815,7 @@
 
 		<block name="AIM-9 Sidewinder">
 			<property name="CreativeMode" value="Dev"/>
-			<property name="DescriptionKey" value="furnitureGroupDesc"/>
+			<property name="DescriptionKey" value="missileOrdnanceDesc"/>
 			<property name="Class" value="CompositeTileEntity" />
 			<property class="CompositeFeatures">
 				<property class="TEFeatureStorage">
@@ -790,14 +827,20 @@
 			<property name="Model" value="#@modfolder:Resources/MilitaryBundle.unity3d?AIM-9Sidewinder.prefab"/>
 			<property name="MultiBlockDim" value="1,1,6"/>
 			<property name="ModelOffset" value="-3.825,-3,0"/>
-			<drop event="Destroy" name="resourceCloth" count="1,3"/>
+			<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble"/>
+			<drop event="Harvest" name="resourceScrapIron" count="10,20" tag="allHarvest,perkJunkMiner"/>
+			<drop event="Harvest" name="resourceMechanicalParts" count="2,4" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceElectricParts" count="3,6" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceGunPowder" count="15,30" tag="salvageHarvest"/>
+
+			<drop event="Destroy" name="resourceScrapIron" count="20,30" tag="allHarvest,perkJunkMiner"/>
 			<property name="IsTerrainDecoration" value="true"/>
 			<property name="FilterTags" value="MC_helpers,SC_helperOutdoor,A21_NEW"/>
 		</block>
 
 		<block name="AIM-7 Sparrow">
 			<property name="CreativeMode" value="Dev"/>
-			<property name="DescriptionKey" value="furnitureGroupDesc"/>
+			<property name="DescriptionKey" value="missileOrdnanceDesc"/>
 			<property name="Class" value="CompositeTileEntity" />
 			<property class="CompositeFeatures">
 				<property class="TEFeatureStorage">
@@ -809,14 +852,20 @@
 			<property name="Model" value="#@modfolder:Resources/MilitaryBundle.unity3d?AIM-7Sparrow.prefab"/>
 			<property name="MultiBlockDim" value="1,1,6"/>
 			<property name="ModelOffset" value="1.5,-1.5,0"/>
-			<drop event="Destroy" name="resourceCloth" count="1,3"/>
+			<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble"/>
+			<drop event="Harvest" name="resourceScrapIron" count="10,20" tag="allHarvest,perkJunkMiner"/>
+			<drop event="Harvest" name="resourceMechanicalParts" count="2,4" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceElectricParts" count="3,6" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceGunPowder" count="15,30" tag="salvageHarvest"/>
+			
+			<drop event="Destroy" name="resourceScrapIron" count="20,30" tag="allHarvest,perkJunkMiner"/>
 			<property name="IsTerrainDecoration" value="true"/>
 			<property name="FilterTags" value="MC_helpers,SC_helperOutdoor,A21_NEW"/>
 		</block>
 
 		<block name="AGM-114 Hellfire">
 			<property name="CreativeMode" value="Dev"/>
-			<property name="DescriptionKey" value="furnitureGroupDesc"/>
+			<property name="DescriptionKey" value="missileOrdnanceDesc"/>
 			<property name="Class" value="CompositeTileEntity" />
 			<property class="CompositeFeatures">
 				<property class="TEFeatureStorage">
@@ -828,14 +877,20 @@
 			<property name="Model" value="#@modfolder:Resources/MilitaryBundle.unity3d?AGM-114Hellfire.prefab"/>
 			<property name="MultiBlockDim" value="1,1,6"/>
 			<property name="ModelOffset" value="-13.75,-5.75,0"/>
-			<drop event="Destroy" name="resourceCloth" count="1,3"/>
+			<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble"/>
+			<drop event="Harvest" name="resourceScrapIron" count="10,20" tag="allHarvest,perkJunkMiner"/>
+			<drop event="Harvest" name="resourceMechanicalParts" count="2,4" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceElectricParts" count="3,6" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceGunPowder" count="20,40" tag="salvageHarvest"/>
+			
+			<drop event="Destroy" name="resourceScrapIron" count="20,30" tag="allHarvest,perkJunkMiner"/>
 			<property name="IsTerrainDecoration" value="true"/>
 			<property name="FilterTags" value="MC_helpers,SC_helperOutdoor,A21_NEW"/>
 		</block>
 
 		<block name="AGM-65Maverick">
 			<property name="CreativeMode" value="Dev"/>
-			<property name="DescriptionKey" value="furnitureGroupDesc"/>
+			<property name="DescriptionKey" value="missileOrdnanceDesc"/>
 			<property name="Class" value="CompositeTileEntity" />
 			<property class="CompositeFeatures">
 				<property class="TEFeatureStorage">
@@ -847,14 +902,21 @@
 			<property name="Model" value="#@modfolder:Resources/MilitaryBundle.unity3d?AGM-65Maverick.prefab"/>
 			<property name="MultiBlockDim" value="1,1,6"/>
 			<property name="ModelOffset" value="11.75,-3.6,0"/>
-			<drop event="Destroy" name="resourceCloth" count="1,3"/>
+			<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble"/>
+			<drop event="Harvest" name="resourceScrapIron" count="12,24" tag="allHarvest,perkJunkMiner"/>
+			<drop event="Harvest" name="resourceMechanicalParts" count="2,5" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceElectricParts" count="3,6" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceGunPowder" count="20,40" tag="salvageHarvest"/>
+
+			<drop event="Destroy" name="resourceScrapIron" count="20,30" tag="allHarvest,perkJunkMiner"/>
+			
 			<property name="IsTerrainDecoration" value="true"/>
 			<property name="FilterTags" value="MC_helpers,SC_helperOutdoor,A21_NEW"/>
 		</block>
 
 		<block name="HJ-10">
 			<property name="CreativeMode" value="Dev"/>
-			<property name="DescriptionKey" value="furnitureGroupDesc"/>
+			<property name="DescriptionKey" value="missileOrdnanceDesc"/>
 			<property name="Class" value="CompositeTileEntity" />
 			<property class="CompositeFeatures">
 				<property class="TEFeatureStorage">
@@ -866,14 +928,21 @@
 			<property name="Model" value="#@modfolder:Resources/MilitaryBundle.unity3d?HJ-10.prefab"/>
 			<property name="MultiBlockDim" value="1,1,6"/>
 			<property name="ModelOffset" value="-10.5,-5,0"/>
-			<drop event="Destroy" name="resourceCloth" count="1,3"/>
+			<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble"/>
+			<drop event="Harvest" name="resourceScrapIron" count="10,20" tag="allHarvest,perkJunkMiner"/>
+			<drop event="Harvest" name="resourceMechanicalParts" count="2,4" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceElectricParts" count="3,6" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceGunPowder" count="15,35" tag="salvageHarvest"/>
+
+			<drop event="Destroy" name="resourceScrapIron" count="20,30" tag="allHarvest,perkJunkMiner"/>
+			
 			<property name="IsTerrainDecoration" value="true"/>
 			<property name="FilterTags" value="MC_helpers,SC_helperOutdoor,A21_NEW"/>
 		</block>
 
 		<block name="JDAM">
 			<property name="CreativeMode" value="Dev"/>
-			<property name="DescriptionKey" value="furnitureGroupDesc"/>
+			<property name="DescriptionKey" value="missileOrdnanceDesc"/>
 			<property name="Class" value="CompositeTileEntity" />
 			<property class="CompositeFeatures">
 				<property class="TEFeatureStorage">
@@ -885,14 +954,21 @@
 			<property name="Model" value="#@modfolder:Resources/MilitaryBundle.unity3d?JDAM.prefab"/>
 			<property name="MultiBlockDim" value="1,1,6"/>
 			<property name="ModelOffset" value="13.5,-2.1,0"/>
-			<drop event="Destroy" name="resourceCloth" count="1,3"/>
+			<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble"/>
+			<drop event="Harvest" name="resourceScrapIron" count="15,25" tag="allHarvest,perkJunkMiner"/>
+			<drop event="Harvest" name="resourceMechanicalParts" count="2,4" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceElectricParts" count="3,6" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceGunPowder" count="25,50" tag="salvageHarvest"/>
+
+			<drop event="Destroy" name="resourceScrapIron" count="20,30" tag="allHarvest,perkJunkMiner"/>
+			
 			<property name="IsTerrainDecoration" value="true"/>
 			<property name="FilterTags" value="MC_helpers,SC_helperOutdoor,A21_NEW"/>
 		</block>
 
 		<block name="JDAMs2">
 			<property name="CreativeMode" value="Dev"/>
-			<property name="DescriptionKey" value="furnitureGroupDesc"/>
+			<property name="DescriptionKey" value="missileOrdnanceDesc"/>
 			<property name="Class" value="CompositeTileEntity" />
 			<property class="CompositeFeatures">
 				<property class="TEFeatureStorage">
@@ -904,14 +980,21 @@
 			<property name="Model" value="#@modfolder:Resources/MilitaryBundle.unity3d?JDAMs2.prefab"/>
 			<property name="MultiBlockDim" value="1,1,6"/>
 			<property name="ModelOffset" value="13.5,-2.1,0"/>
-			<drop event="Destroy" name="resourceCloth" count="1,3"/>
+			<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble"/>
+			<drop event="Harvest" name="resourceScrapIron" count="15,25" tag="allHarvest,perkJunkMiner"/>
+			<drop event="Harvest" name="resourceMechanicalParts" count="2,4" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceElectricParts" count="3,6" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceGunPowder" count="25,50" tag="salvageHarvest"/>
+
+			<drop event="Destroy" name="resourceScrapIron" count="20,30" tag="allHarvest,perkJunkMiner"/>
+			
 			<property name="IsTerrainDecoration" value="true"/>
 			<property name="FilterTags" value="MC_helpers,SC_helperOutdoor,A21_NEW"/>
 		</block>
 
 		<block name="PL-11 (2)">
 			<property name="CreativeMode" value="Dev"/>
-			<property name="DescriptionKey" value="furnitureGroupDesc"/>
+			<property name="DescriptionKey" value="missileOrdnanceDesc"/>
 			<property name="Class" value="CompositeTileEntity" />
 			<property class="CompositeFeatures">
 				<property class="TEFeatureStorage">
@@ -923,7 +1006,14 @@
 			<property name="Model" value="#@modfolder:Resources/MilitaryBundle.unity3d?PL-11(2).prefab"/>
 			<property name="MultiBlockDim" value="1,1,6"/>
 			<property name="ModelOffset" value="5,-2.1,0"/>
-			<drop event="Destroy" name="resourceCloth" count="1,3"/>
+			<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble"/>
+			<drop event="Harvest" name="resourceScrapIron" count="15,25" tag="allHarvest,perkJunkMiner"/>
+			<drop event="Harvest" name="resourceMechanicalParts" count="2,5" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceElectricParts" count="4,8" tag="salvageHarvest"/>
+			<drop event="Harvest" name="resourceGunPowder" count="20,40" tag="salvageHarvest"/>
+
+			<drop event="Destroy" name="resourceScrapIron" count="20,30" tag="allHarvest,perkJunkMiner"/>
+			
 			<property name="IsTerrainDecoration" value="true"/>
 			<property name="FilterTags" value="MC_helpers,SC_helperOutdoor,A21_NEW"/>
 		</block>
@@ -1416,7 +1506,7 @@
 					<property name="SortOrder1" value="70i0"/>
 				</block>		
 </insertafter>
-	
+
 	<append xpath="/blocks">
 		<block name="plantedCucumber_plant1">
 			<property name="Extends" value="cropsGrowingMaster" />
@@ -1464,15 +1554,8 @@
 			<drop event="Harvest" name="Cucumber" prob="0.5" count="1" tag="bonusCropHarvest"/>
 			<drop event="Destroy" name="plantedCucumber_plant1" count="1" prob="0.5"/>
 		</block>
-
 	</append>
 	
-	<append xpath="/blocks/block[@name='plantedAloe3Harvest' or @name='plantedAloeHarvestRandomHelper']">
-		<property name="CanPickup" value="true" />
-		<property name="DowngradeBlock" value="plantedAloe1" />
-		<property name="TakeDelay" value="1" />
-	</append>
-
 	<append xpath="/blocks/block[@name='tableSaw']">
 		<drop event="Harvest" name="resourceScrapIron" count="300" tag="allHarvest,perkJunkMiner"/>
 		<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble"/>
@@ -1493,9 +1576,10 @@
 	<insertafter xpath="//block[@name='cntPillCaseEmpty']//drop[1]">
 		<drop event="Destroy" name="resourceAcid" prob=".5" count="1" tag="WasteTreasuresAcidHarvest"/>
 	</insertafter>
-	
+
 	<append xpath="/blocks/block[@name='trapSpikesWoodMaster']">
-	    <property name="Tags" value="trapsSkill" />
+		<property name="Tags" value="trapsSkill" />
+		<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble" />
 	</append>
 
 	<append xpath="/blocks/block[@name='trapSpikesScrapIronMaster']/property[@name='Tags']/@value">,trapsSkill</append>
@@ -1508,10 +1592,6 @@
 		<property name="UnlockedBy" value="craftingTraps" />
 	</append>
 	
-	<append xpath="/blocks/block[starts-with(@name, 'spotlight')]">
-		<drop event="Harvest" name="resourceHeadlight" count="1" prob="1" tag="salvageHarvest"/>
-	</append>
-
 	<insertafter xpath="//block[@name='cntCollapsedCementMixer']//drop[5]">
 		<drop event="Harvest" name="ammoGasCan" count="50,500" tag="salvageHarvest"/>
 		<drop event="Destroy" name="smallEngine" count="1" prob=".33" tag="salvageHarvest"/>	
@@ -1542,11 +1622,45 @@
 		<drop event="Harvest" name="resourceClayLump" count="8" tag="oreWoodHarvest"/> 
 	</append>
 	 
-	<remove xpath="//block[@name='spotlightDownLeft_POI']//drop[@name='resourceHeadlight']" />
-	<append xpath="//block[starts-with(@name,'projector')]">
-		<drop event="Destroy" name="resourceHeadlight" count="1" prob="1" tag="salvageHarvest"/>
+	<append xpath="/blocks/block[starts-with(@name, 'decoCarTire') or starts-with(@name, 'decoCarWheel')]">
+		<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble" />
+		<drop event="Harvest" name="resourceScrapPolymers" count="2,4" tag="salvageHarvest" />
+		<drop event="Destroy" name="vehicleWheels" count="1" prob="0.15" tool_category="Disassemble" />
 	</append>
-	
+
+	<append xpath="/blocks/block[starts-with(@name, 'decoCarRadiator')]">
+		<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble" />
+		<drop event="Harvest" name="resourceScrapBrass" count="15,30" tag="salvageHarvest" />
+		<drop event="Harvest" name="resourceMechanicalParts" count="1" prob="0.5" tag="salvageHarvest" />
+	</append>
+
+	<append xpath="/blocks/block[starts-with(@name, 'decoCarSeat')]">
+		<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble" />
+		<drop event="Harvest" name="resourceLeather" count="2,4" tag="salvageHarvest" />
+		<drop event="Harvest" name="resourceSpring" count="1,2" prob="0.5" tag="salvageHarvest" />
+	</append>
+
+	<append xpath="/blocks/block[starts-with(@name, 'decoCarFrontDoor') or starts-with(@name, 'decoCarBackDoor')]">
+		<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble" />
+		<drop event="Harvest" name="resourceScrapIron" count="5,10" tag="salvageHarvest" />
+		<drop event="Harvest" name="resourceMechanicalParts" count="1,2" prob="0.5" tag="salvageHarvest" />
+		<drop event="Harvest" name="resourceSpring" count="1" prob="0.35" tag="salvageHarvest" />
+	</append>
+
+	<append xpath="/blocks/block[starts-with(@name, 'decoCarBackBumper') or starts-with(@name, 'decoCarFrontBumper') or starts-with(@name, 'decoCarFender') or starts-with(@name, 'decoCarHood') or starts-with(@name, 'decoCarTrunkLid') or @name='decoCarPartsRamp']">
+		<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble" />
+		<drop event="Harvest" name="resourceScrapPolymers" count="2,5" tag="salvageHarvest" />
+		<drop event="Harvest" name="resourceMechanicalParts" count="1" prob="0.35" tag="salvageHarvest" />
+	</append>
+
+	<append xpath="/blocks/block[@name='forge' or @name='cntForgeWorkstationBroken']">
+		<drop event="Harvest" name="terrStone" count="0" tool_category="Disassemble" />
+		<drop event="Harvest" name="resourceCobblestones" count="5,10" tag="salvageHarvest" />
+		<drop event="Harvest" name="resourceMetalPipe" count="1,2" prob="0.5" tag="salvageHarvest" />
+		<drop event="Harvest" name="resourceLeather" count="1,3" prob="0.5" tag="salvageHarvest" />
+		<drop event="Destroy" name="resourceForgedIron" count="2,4" prob="0.5" tool_category="Disassemble" />
+	</append>
+
 	<append xpath="/blocks/block[contains(@name,'vaultDoor')]">
 		<property name="MaxDamage" value= "1500" />
 		<property name="MeshDamage" value="
@@ -1723,6 +1837,7 @@
 			<property name="SortOrder2" value="0000"/>
 			<property name="FilterTags" value="MC_building,SC_electrical"/>
 		</block>
+
 	</insertafter>
 	
 	<insertafter xpath="/blocks/block[@name]/property[1]">

@@ -24,6 +24,8 @@
   <property name="SleeperIsQuestExclude" value="False,False,False,False,False,False" />
   <property name="SleeperVolumeFlags" value="0,0,0,0,0,0" />
   <property name="SleeperVolumeTriggeredBy" value=" # # # # # " />
+  <property name="WallVolumeSize" value="1, 30, 85" />
+  <property name="WallVolumeStart" value="0, 10, 44" />
   <property class="Stats">
     <property name="LightsVolume" value="25697.71" />
     <property name="TotalVertices" value="1399542" />

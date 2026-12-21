@@ -304,6 +304,23 @@
 			 </action>
 		 </action_sequence>
 
+		 <action_sequence name="ussnj_start_kill_counter">
+			 <property name="action_type" value="Game" />
+			 <property name="target_type" value="Entity" />
+			 <action class="AddBuff">
+				 <property name="buff_name" value="buffUssnjFinalKillCounter" />
+			 </action>
+		 </action_sequence>
+
+		 <action_sequence name="ussnj_stop_kill_counter">
+			 <property name="action_type" value="Game" />
+			 <property name="target_type" value="Entity" />
+			 <action class="RemoveBuff">
+				 <property name="buff_name" value="buffUssnjFinalKillCounter" />
+			 </action>
+		 </action_sequence>
+		
+
 		<action_sequence name="play_pancakes_sound">
 			<action class="PlaySound">
 				<property name="sound" value="ILikePancakesSound" />
@@ -392,7 +409,7 @@
 					<property name="quest" value="quest_BattleshipMuseum1" />
 				</action>
 			</action_sequence>
-			 
+
 	 </append>
 	    
 	 </configs> 

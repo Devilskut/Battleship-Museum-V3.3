@@ -27,10 +27,28 @@
 		<item name="resourceRockSmall" count="10,250" />
 	</append> 
 	
-<!-- Sets the universal opening hour to exactly 4 AM -->
-    <set xpath="//trader_info/@open_time">06:05</set>
-    
-    <!-- Sets the universal closing hour to exactly 8 AM -->
-    <set xpath="//trader_info/@close_time">12:00</set>
+<!-- Sets the universal opening hour to exactly 4 AM 
+    <set xpath="//trader_info/@open_time">06:05</set> 
+    <set xpath="//trader_info/@close_time">12:00</set> -->
+
+	<!-- Trader Joel (id="1"): Open 06:00 to 22:00 -->
+	<setattribute xpath="/traders/trader_info[@id='1']" name="open_time">06:00</setattribute>
+	<setattribute xpath="/traders/trader_info[@id='1']" name="close_time">22:00</setattribute>
+
+	<!-- Trader Jen (id="2"): Open 05:00 to 21:00 -->
+	<setattribute xpath="/traders/trader_info[@id='2']" name="open_time">05:00</setattribute>
+	<setattribute xpath="/traders/trader_info[@id='2']" name="close_time">23:59</setattribute>
+
+	<!-- Trader Bob (id="6"): Open 04:00 to 20:00 -->
+	<setattribute xpath="/traders/trader_info[@id='6']" name="open_time">00:01</setattribute>
+	<setattribute xpath="/traders/trader_info[@id='6']" name="close_time">23:59</setattribute>
+
+	<!-- Trader Hugh (id="7"): Open 04:00 to 08:00 -->
+	<setattribute xpath="/traders/trader_info[@id='7']" name="open_time">06:00</setattribute>
+	<setattribute xpath="/traders/trader_info[@id='7']" name="close_time">12:00</setattribute>
+
+	<!-- Trader Rekt (id="8"): Open 07:00 to 19:00 -->
+	<setattribute xpath="/traders/trader_info[@id='8']" name="open_time">07:00</setattribute>
+	<setattribute xpath="/traders/trader_info[@id='8']" name="close_time">19:00</setattribute>
 
 </configs>

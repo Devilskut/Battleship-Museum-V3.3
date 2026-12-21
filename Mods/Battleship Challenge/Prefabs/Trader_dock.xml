@@ -31,15 +31,15 @@
   </property>
   <property class="Stats">
     <property name="LightsVolume" value="0" />
-    <property name="TotalVertices" value="129874" />
-    <property name="TotalTriangles" value="68120" />
+    <property name="TotalVertices" value="129924" />
+    <property name="TotalTriangles" value="68186" />
     <property class="BlockEntities">
       <property name="Vertices" value="66108" />
       <property name="Triangles" value="29592" />
     </property>
     <property class="ChunkMeshes0">
-      <property name="Vertices" value="8460" />
-      <property name="Triangles" value="7364" />
+      <property name="Vertices" value="8510" />
+      <property name="Triangles" value="7430" />
     </property>
     <property class="ChunkMeshes1">
       <property name="Vertices" value="52224" />

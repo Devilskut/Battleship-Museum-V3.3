@@ -24,8 +24,8 @@
   <property name="SleeperIsQuestExclude" value="False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False,False" />
   <property name="SleeperVolumeFlags" value="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0" />
   <property name="SleeperVolumeTriggeredBy" value=" # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # " />
-  <property name="WallVolumeSize" value="9, 4, 1#1, 5, 15#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 32#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 2#1, 5, 2#1, 5, 2#1, 5, 2" />
-  <property name="WallVolumeStart" value="24, 17, 9#47, 16, 50#46, 16, 47#45, 16, 44#44, 16, 41#43, 16, 38#41, 16, 32#42, 16, 35#36, 16, 17#37, 16, 20#38, 16, 23#39, 16, 26#40, 16, 29#35, 16, 14#12, 16, 41#13, 16, 38#16, 16, 29#14, 16, 35#18, 16, 23#11, 16, 44#17, 16, 26#19, 16, 20#15, 16, 32#9, 16, 50#10, 16, 47#20, 16, 17#21, 16, 14#34, 16, 12#33, 16, 10#23, 16, 10#22, 16, 12" />
+  <property name="WallVolumeSize" value="10, 4, 1#1, 5, 16#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 33#1, 5, 4#1, 5, 4#1, 5, 4#1, 5, 3#1, 5, 3#1, 5, 3#1, 5, 3" />
+  <property name="WallVolumeStart" value="24, 17, 9#47, 16, 49#46, 16, 46#45, 16, 43#44, 16, 40#43, 16, 37#41, 16, 31#42, 16, 34#36, 16, 16#37, 16, 19#38, 16, 22#39, 16, 25#40, 16, 28#35, 16, 13#12, 16, 40#13, 16, 37#16, 16, 28#14, 16, 34#18, 16, 22#11, 16, 43#17, 16, 25#19, 16, 19#15, 16, 31#9, 16, 49#10, 16, 46#20, 16, 16#21, 16, 13#34, 16, 11#33, 16, 9#23, 16, 9#22, 16, 11" />
   <property class="IndexedBlockOffsets">
     <property class="POILight">
       <property name="0" value="44, 24, 73" />
@@ -61,16 +61,16 @@
     </property>
   </property>
   <property class="Stats">
-    <property name="LightsVolume" value="6453.12" />
-    <property name="TotalVertices" value="2459919" />
-    <property name="TotalTriangles" value="896250" />
+    <property name="LightsVolume" value="6453.117" />
+    <property name="TotalVertices" value="2459293" />
+    <property name="TotalTriangles" value="896030" />
     <property class="BlockEntities">
       <property name="Vertices" value="1996446" />
       <property name="Triangles" value="601099" />
     </property>
     <property class="ChunkMeshes0">
-      <property name="Vertices" value="284189" />
-      <property name="Triangles" value="182543" />
+      <property name="Vertices" value="283563" />
+      <property name="Triangles" value="182323" />
     </property>
     <property class="ChunkMeshes1">
       <property name="Vertices" value="154304" />

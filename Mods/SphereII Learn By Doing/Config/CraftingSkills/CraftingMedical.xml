@@ -236,7 +236,7 @@
 
         <buff name="buffLBD_craftingMedical_ActionCoolDown" hidden="true"><duration value="1"/></buff>
         <!-- Throttles learning by use; separate from the 1 second craft dedup above. -->
-        <buff name="buffLBD_craftingMedical_UseCoolDown" hidden="true"><duration value="15"/></buff>
+        <buff name="buffLBD_craftingMedical_UseCoolDown" hidden="true"><duration value="3"/></buff>
 
      
     </append>

@@ -97,7 +97,7 @@
             <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$craftingbackpack_lbd_lootxp_mark" operation="set" value="@_xpFromLoot"/>
              <!-- Medical -->
             <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$craftingmedical_lbd_xp" operation="set" value="0"/>
-            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$craftingmedical_lbd_xptonext" operation="set" value="15"/>
+            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$craftingmedical_lbd_xptonext" operation="set" value="10"/>
             
             <!-- Food -->
             <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$craftingfood_lbd_xp" operation="set" value="0"/>

@@ -138,6 +138,7 @@
 
 	<reward type="Exp" value="5060"/>
 	<reward type="Quest" id="quest_BattleshipMuseum6"/>
+	<reward type="Item" id="modArmorHelmetLight" value="1"/>
 	<reward type="LootItem" id="groupQuestWoodShapes" ischosen="true" value="2"/>
 	</quest>
 
@@ -207,71 +208,87 @@
 
 	</quest>
 
-	<quest id="quest_BattleshipMuseum1">
-	<property name="name_key" value="quest_BattleshipMuseum1"/>
-	<property name="subtitle_key" value="quest_BattleshipMuseum1_subtitle"/>
-	<property name="description_key" value="quest_BattleshipMuseum1_description"/>
-	<property name="repeatable" value="false"/>
-	<property name="category_key" value="challenge" />
-	<property name="difficulty_tier" value="5" param1="difficulty"/>
-	<property name="offer_key" value="quest_BattleshipMuseum1_offer" />
-	<property name="statement_key" value="quest_restore_power_statement"/>
-	<property name="response_key" value="quest_restore_power_response"/>
-	<property name="difficulty" value="medium" />
-	
-	<property name="shareable" value="true"/>
-	<property name="extra_tags" value="escape"/>
-	<property name="login_rally_reset" value="true"/>
-	<objective type="GotoPOISDX, SCore" value="10-6000" phase="1">
-	<property name="completion_distance" value="50" />
-	<property name="phase" value="1" />
-	<property name="PrefabName" value="USS_New_Jersey_BB-62_1" />
-	<property name="nav_object" value="quest" />
-	</objective>
-	<objective type="RallyPoint">
-	<property name="phase" value="2"/>
-	<property name="nav_object" value="rally"/>
-	<property name="allowed_start_hour" value="22"/>
-	<property name="allowed_end_hour" value="4"/>
-	<property name="rally_marker_type" value="questRallyMarkerRestorePower"/>
-	</objective>
-	<objective type="POIBlockActivate" >
-	<property name="phase" value="3"/>
-	<property name="block_index" value="QuestRestorePower"/>
-	<property name="nav_object" value="restore_power"/>
-	<property name="complete_event" value="quest_poi_lights_on"/>
-	</objective>
-	<action type="GameEvent">
-	<property name="phase" value="3"/>
-	<property name="event" value="ussnj_play_tip_05"/>
-	<property name="delay" value="2"/>
-	</action>
-	<objective type="POIStayWithin">
-	<property name="phase" value="3"/>
-	<property name="radius" value="25"/>
-	</objective>
-	<action type="UnlockPOI" >
-	<property name="phase" value="4"/>
-	</action>
-	<reward type="Quest" id="quest_BattleshipMuseum03">
-	</reward>
-	</quest>
-	<quest id="quest_BattleshipMuseum03">
-	<property name="name_key" value="quest_BattleshipMuseum03"/>
-	<property name="subtitle_key" value="quest_BattleshipMuseum03_subtitle"/>
-	<property name="description_key" value="quest_BattleshipMuseum03_description"/>
-	<property name="repeatable" value="false"/>
-	<property name="category_key" value="quest" />
-	<property name="difficulty_tier" value="5" param1="difficulty"/>
-	<property name="offer_key" value="quest_BattleshipMuseum03_offer" />
-	<property name="difficulty" value="medium" />
-	<property name="shareable" value="true"/>
-	<property name="login_rally_reset" value="true"/>
-	<action type="GameEvent">
-	<property name="phase" value="1"/>
-	<property name="event" value="ussnj_play_tip_03"/>
-	<property name="delay" value="10"/>
-	</action>
+		<quest id="quest_BattleshipMuseum1">
+			<property name="name_key" value="quest_BattleshipMuseum1"/>
+			<property name="subtitle_key" value="quest_BattleshipMuseum1_subtitle"/>
+			<property name="description_key" value="quest_BattleshipMuseum1_description"/>
+			<property name="repeatable" value="false"/>
+			<property name="category_key" value="challenge" />
+			<property name="difficulty_tier" value="5" param1="difficulty"/>
+			<property name="offer_key" value="quest_BattleshipMuseum1_offer" />
+			<property name="statement_key" value="quest_restore_power_statement"/>
+			<property name="response_key" value="quest_restore_power_response"/>
+			<property name="difficulty" value="medium" />
+			<property name="shareable" value="true"/>
+			<property name="extra_tags" value="escape"/>
+			<property name="login_rally_reset" value="true"/>
+
+			<objective type="GotoPOISDX, SCore" value="10-6000" phase="1">
+				<property name="completion_distance" value="50" />
+				<property name="phase" value="1" />
+				<property name="PrefabName" value="USS_New_Jersey_BB-62_1" />
+				<property name="nav_object" value="quest" />
+			</objective>
+
+			<objective type="RallyPoint">
+				<property name="phase" value="2"/>
+				<property name="nav_object" value="rally"/>
+				<property name="allowed_start_hour" value="22"/>
+				<property name="allowed_end_hour" value="4"/>
+				<property name="rally_marker_type" value="questRallyMarkerRestorePower"/>
+			</objective>
+
+			<action type="GameEvent">
+				<property name="phase" value="3"/>
+				<property name="event" value="ussnj_play_tip_05"/>
+				<property name="delay" value="2"/>
+			</action>
+
+			<objective type="POIBlockActivate">
+				<property name="phase" value="3"/>
+				<property name="block_index" value="QuestRestorePower"/>
+				<property name="nav_object" value="restore_power"/>
+				<property name="complete_event" value="quest_poi_lights_on"/>
+			</objective>
+
+			<objective type="POIStayWithin">
+				<property name="phase" value="3"/>
+				<property name="radius" value="250"/>
+			</objective>
+
+			<action type="UnlockPOI">
+				<property name="phase" value="4"/>
+			</action>
+
+			<reward type="Item" id="meleeToolCommandoBreacher" value="1"/>
+			<reward type="Quest" id="quest_BattleshipMuseum03"/>
+		</quest>
+
+
+		<quest id="quest_BattleshipMuseum03">
+			<property name="name_key" value="quest_BattleshipMuseum03"/>
+			<property name="subtitle_key" value="quest_BattleshipMuseum03_subtitle"/>
+			<property name="description_key" value="quest_BattleshipMuseum03_description"/>
+			<property name="repeatable" value="false"/>
+			<property name="category_key" value="quest" />
+			<property name="difficulty_tier" value="5" param1="difficulty"/>
+			<property name="offer_key" value="quest_BattleshipMuseum03_offer" />
+			<property name="difficulty" value="medium" />
+			<property name="shareable" value="true"/>
+			<property name="login_rally_reset" value="true"/>
+
+			<action type="ShowMessageWindow">
+				<property name="title" value="BREACHING TOOL ACQUIRED" />
+				<property name="message" value="tutorialTipQuest07" />
+				<property name="delay" value="3"/>
+			</action>
+			
+			<action type="GameEvent">
+				<property name="phase" value="1"/>
+				<property name="event" value="ussnj_play_tip_03"/>
+				<property name="delay" value="10"/>
+			</action>
+			
 	<objective type="GotoPOISDX, SCore" value="10-6000" phase="1">
 	<property name="completion_distance" value="50" />
 	<property name="phase" value="1" />
@@ -381,7 +398,8 @@
 		<reward type="Item" id="SweetLife" ischosen="true" value="1"/>
 		<reward type="Item" id="BraggingRights" ischosen="true" value="1"/>
 	</quest>
-	<!-- ENDING A: Trader Mechanic Showdown -->
+		
+		<!-- ENDING A: Trader Mechanic Showdown -->
 		<quest id="quest_BattleshipMuseum05">
 			<property name="name_key" value="challenge_BattleshipMuseum05"/>
 			<property name="subtitle_key" value="challenge_BattleshipMuseum05_subtitle"/>
@@ -414,17 +432,33 @@
 				<property name="nav_object" value="rally"/>
 				<property name="rally_marker_type" value="questRallyMarkerInfestation"/>
 			</objective>
+
+			<!-- Start external kill counter when the showdown begins -->
+			<action type="GameEvent">
+				<property name="phase" value="3"/>
+				<property name="event" value="ussnj_start_kill_counter"/>
+			</action>
+
 			<objective type="ClearSleepers">
 				<property name="phase" value="3"/>
 				<property name="nav_object" value="sleeper_volume"/>
 			</objective>
+			
 			<objective type="POIStayWithin">
 				<property name="phase" value="3"/>
 				<property name="radius" value="75"/>
 			</objective>
+
+			<!-- Stop & hide kill counter once all waves are cleared -->
+			<action type="GameEvent">
+				<property name="phase" value="4"/>
+				<property name="event" value="ussnj_stop_kill_counter"/>
+			</action>
+			
 			<action type="UnlockPOI" >
 				<property name="phase" value="4"/>
 			</action>
+			
 			<objective type="Goto" id="trader" value="1" phase="4">
 				<property name="biome_filter_type" value="any"/>
 				<property name="Zoning" value="any"/>
@@ -437,6 +471,7 @@
 			<reward type="Exp" value="500"/>
 			<reward type="Quest" id="Completion_BraggingRights"/>
 		</quest>
+
 
 		<quest id="Completion_BraggingRights">
 			<property name="name_key" value="Challenge_Completion_BraggingRights"/>
@@ -458,6 +493,33 @@
 				<property name="event" value="play_pancakes_sound"/>
 				<property name="delay" value="2"/>
 			</action>
+
+			<reward type="Exp" value="500" />
+			<reward type="Quest" id="quest_JeffelonRetirement"/>
+		</quest>
+		
+		<quest id="quest_JeffelonRetirement">
+			<property name="name_key" value="quest_JeffelonRetirement" />
+			<property name="subtitle_key" value="quest_JeffelonRetirement_subtitle" />
+			<property name="description_key" value="quest_JeffelonRetirement_description" />
+			<property name="offer_key" value="quest_JeffelonRetirement_offer" />
+			<property name="completion_key" value="quest_JeffelonRetirement_completion" />
+			<property name="icon" value="ui_game_symbol_map_house" />
+			<property name="repeatable" value="false" />
+			<property name="shareable" value="false" />
+			<property name="category_key" value="quest" />
+			<property name="difficulty" value="easy" />
+			<property name="difficulty_tier" value="1" />
+
+			<objective type="GotoPOISDX, SCore" value="10-6000" phase="1">
+				<property name="completion_distance" value="10" />
+				<property name="phase" value="1" />
+				<property name="PrefabName" value="Jeffelon_Zuckergates_Estate" />
+				<property name="nav_object" value="quest" />
+			</objective>
+			
+			<reward type="Exp" value="500" />
+			<reward type="Quest" id="Completion"/>
 		</quest>
 
 		<quest id="sweet_life">
@@ -474,7 +536,7 @@
 			<property name="difficulty_tier" value="1" />
 			
 			<objective type="GotoPOISDX, SCore" value="10-6000" phase="1">
-				<property name="completion_distance" value="50" />
+				<property name="completion_distance" value="10" />
 				<property name="phase" value="1" />
 				<property name="PrefabName" value="bombshelter_10" />
 				<property name="nav_object" value="quest" />
@@ -522,7 +584,7 @@
 	<action type="ShowMessageWindow">
 	<property name="title" value="Congrats"/>
 	<property name="message" value="Congrats_message"/>
-	<property name="delay" value="2"/>
+	<property name="delay" value="20"/>
 	</action>
 	</quest>
 	</append>	

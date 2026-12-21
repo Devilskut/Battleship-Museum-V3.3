@@ -20,15 +20,20 @@
 			</property>
 		</item>
 	</insertAfter>
-
+	
+	<append xpath="/items/item[@name='clothingMaster']">
+		<property name="UnlockedBy" value="craftingArmor"/>
+	</append>
 
 	<append xpath="/items/item[contains(property[@name='Tags']/@value, 'miningTool')]/effect_group[1]">
 		<passive_effect name="EntityDamage" operation="perc_add" value="-0.90"/>
 	</append>
+	
 	<append xpath="/items/item[@name='foodBoiledMeat' or @name='foodMeatStew' or @name='foodFishTacos']">
 		<property name="SmellUse" value="0"/>
 		<property name="dSmellUse" value="0"/>
 	</append>
+	
 	<set xpath="//item[@name='foodBaconAndEggs']/effect_group/triggered_effect[@cvar='$foodAmountAdd']/@value">18</set>
 	<set xpath="//item[@name='foodBaconAndEggs']/effect_group/triggered_effect[@cvar='foodHealthAmount']/@value">9</set>
 	<set xpath="//item[@name='foodBaconAndEggs']/effect_group/triggered_effect[@cvar='foodHealthFarmer']/@value">9</set>
@@ -181,10 +186,10 @@
 	<set xpath="//item[@name='foodTunaFishGravyToast']/effect_group/triggered_effect[@cvar='foodStaminaFarmer']/@value">20</set>
 
 	<!-- Vegetable Stew -->
-	<set xpath="//item[@name='foodVegetableStew']/effect_group/triggered_effect[@cvar='$foodAmountAdd']/@value">15.5</set>
+	<set xpath="//item[@name='foodVegetableStew']/effect_group/triggered_effect[@cvar='$foodAmountAdd']/@value">15</set>
 	<set xpath="//item[@name='foodVegetableStew']/effect_group/triggered_effect[@cvar='$waterAmountAdd']/@value">10</set>
-	<set xpath="//item[@name='foodVegetableStew']/effect_group/triggered_effect[@cvar='foodHealthAmount']/@value">7.5</set>
-	<set xpath="//item[@name='foodVegetableStew']/effect_group/triggered_effect[@cvar='foodHealthFarmer']/@value">7.5</set>
+	<set xpath="//item[@name='foodVegetableStew']/effect_group/triggered_effect[@cvar='foodHealthAmount']/@value">7</set>
+	<set xpath="//item[@name='foodVegetableStew']/effect_group/triggered_effect[@cvar='foodHealthFarmer']/@value">7</set>
 	<set xpath="//item[@name='foodVegetableStew']/effect_group/triggered_effect[@cvar='.foodStaminaBonusAdd']/@value">10</set>
 	<set xpath="//item[@name='foodVegetableStew']/effect_group/triggered_effect[@cvar='foodStaminaFarmer']/@value">10</set>
 
@@ -238,7 +243,7 @@
 
 	<set xpath="/items/item[starts-with(@name, 'foodCan') and @name != 'foodCanSalmon' and @name != 'foodCanTuna']/property[@name='CreativeMode']/@value">None</set>
 
-	<insertbefore xpath="/items/item[@name='meleeHandAnimalZombieDog']">
+	<insertBefore xpath="/items/item[@name='meleeHandAnimalZombieDog']">
 
 		<item name="ammoProjectileZombieBoulder">
 			<property name="Meshfile" value="@:Other/Items/Weapons/Ranged/Boulder/BoulderThrownPrefab.prefab"/>
@@ -373,32 +378,14 @@
 				<passive_effect name="DamageModifier" operation="perc_add" value="0" tags="metal"/>
 			</effect_group>
 		</item>
-
-	</insertbefore>
+	</insertBefore>
 
 	<set xpath="//item[@name='resourceCoal']//property[@name='Group']/@value">Resources,Chemicals,CFChemicals</set>
 	<set xpath="//item[@name='resourceAcid']//property[@name='Group']/@value">Resources,Chemicals,CFChemicals</set>
-	<insertbefore xpath="//item[@name='resourceAcid']//property[1]">
+	<insertBefore xpath="//item[@name='resourceAcid']//property[1]">
 		<property name="UnlockedBy" value="craftingVehicles"/>
-	</insertbefore>
+	</insertBefore>
 	
-	<insertafter xpath="//item[@name='resourceAcid']">
-	<item name="resourceBatteryAcid">
-		<property name="CreativeMode" value="Player"/>
-		<property name="CustomIcon" value="resourceAcid"/>
-		<property name="HoldType" value="45"/>
-		<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
-		<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
-		<property name="DescriptionKey" value="resourceBatteryAcidDesc"/>
-		<property name="Material" value="MresourceAcid"/>
-		<property name="Weight" value="0"/>
-		<property name="Stacknumber" value="100"/> <!-- STK resource -->
-		<property name="EconomicValue" value="140"/>
-		<property name="EconomicBundleSize" value="1"/>
-		<property name="Group" value="Resources,Chemicals"/>
-	</item>
-	</insertafter>
-
 	<!-- Set SmellUse to 0 inside Action0 on the 4 vanilla foods that require salt in your mod -->
 		<set xpath="/items/item[@name='foodGrilledMeat' or @name='foodBoiledMeat' or @name='foodMeatStew' or @name='foodFishTacos']/property[@class='Action0']/property[@name='SmellUse']/@value">0</set>
 		<set xpath="/items/item[@name='foodGrilledMeat' or @name='foodBoiledMeat' or @name='foodMeatStew' or @name='foodFishTacos']/effect_group/display_value[@name='dSmellUse']/@value">0</set>
@@ -525,32 +512,41 @@
 			</item>
 
 			<!-- Tuna & Pickle Sandwich -->
-			<item name="foodTunaPickleSandwich">
-				<property name="CreativeMode" value="Player"/>
-				<property name="Extends" value="foodShamSandwich" param1="effect_group"/>
-				<property name="CustomIcon" value="foodShamSandwich"/>
-				<property name="CustomIconTint" value="200,245,215"/>
-				<property name="DescriptionKey" value="foodTunaPickleSandwichDesc"/>
-				<property name="DisplayType" value="foodWaterNegative"/>
-				<property name="UnlockedBy" value="craftingFood"/>
-				<property name="EconomicValue" value="55"/>
-				<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
-				<property class="Action0">
-					<property name="SmellUse" value="0"/>
-				</property>
-				<effect_group tiered="false" name="Food Effects">
-					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="42"/>
-					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="20"/>
-					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="5"/>
-					<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
-					<display_value name="$foodAmountAdd" value="42"/>
-					<display_value name="$waterAmountAdd" value="5"/>
-					<display_value name="foodHealthAmount" value="20"/>
-					<display_value name="dSmellUse" value="0"/>
-				</effect_group>
-			</item>
+		
+		<item name="foodTunaPickleSandwich">
+			<property name="Tags" value="food,foodSkill,fitness,farmerFoodBonus"/>
+			<property name="HoldType" value="31"/>
+			<property name="DisplayType" value="foodWaterNegative"/>
+			<property name="Meshfile" value="@:Other/Items/Food/parcelGenericPrefab.prefab"/>
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+			<property name="Material" value="Mplants"/>
+			<property name="Stacknumber" value="10"/>
+			<property name="EconomicValue" value="55"/>
+			<property name="EconomicBundleSize" value="1"/>
+			<property name="CraftingIngredientTime" value="5"/>
+			<property name="CustomIcon" value="foodShamSandwich"/>
+			<property name="CustomIconTint" value="200,245,215"/>
+			<property name="DescriptionKey" value="foodTunaPickleSandwichDesc"/>
+			<property name="UnlockedBy" value="craftingFood"/>
+			<property name="SoundPickup" value="sandwich_grab"/>
+			<property name="SoundPlace" value="sandwich_place"/>
+			<property class="Action0">
+				<property name="Class" value="Eat"/>
+				<property name="Delay" value="1.0"/>
+				<property name="Sound_start" value="player_eating"/>
+				<property name="SmellUse" value="0"/>
+			</property>
+			<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
+			<effect_group tiered="false" name="Food Effects">
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="62"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="20"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="5"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
+				<display_value name="dSmellUse" value="0"/>
+			</effect_group>
+		</item>
 
-	<!-- Weak Coffee: Modest hydration (+12), mild stamina boost (2 min), and a small 4% dysentery risk from the sea water -->
+		<!-- Weak Coffee: Modest hydration (+12), mild stamina boost (2 min), and a small 4% dysentery risk from the sea water -->
 			<item name="drinkJarWeakCoffee">
 				<property name="CreativeMode" value="Player"/>
 				<property name="Extends" value="drinkJarCoffee"/>
@@ -621,6 +617,25 @@
 			<property class="Action0">
 			<property name="QuestGiven" value="quest_BattleshipMuseum05"/>
 			</property>
+		</item>
+
+		<item name="meleeToolCommandoBreacher">
+			<property name="Extends" value="meleeToolRepairT1ClawHammer" param1="CustomIcon"/>
+			<property name="CustomIcon" value="meleeToolSalvageT1Wrench"/>
+			<property name="CustomIconTint" value="6900D2"/>
+			<property name="Tags" value="tool,melee,lightTool"/>
+			<property name="Meshfile" value="@:Other/Items/Tools/wrenchPrefab.prefab"/>
+			<property name="Material" value="Msteel"/>
+			<property name="Stacknumber" value="1"/>
+			<property name="EconomicValue" value="250"/>
+			<effect_group name="meleeToolCommandoBreacher" tiered="false">
+				<passive_effect name="EntityDamage" operation="base_set" value="5"/>
+				<passive_effect name="BlockDamage" operation="base_set" value="1000000"/>
+				<passive_effect name="AttacksPerMinute" operation="base_set" value="60"/>
+				<passive_effect name="StaminaLoss" operation="base_set" value="5" tags="primary"/>
+				<passive_effect name="DegradationMax" operation="base_set" value="1"/>
+				<passive_effect name="DegradationPerUse" operation="base_set" value="1"/>
+			</effect_group>
 		</item>
 		</append>
 

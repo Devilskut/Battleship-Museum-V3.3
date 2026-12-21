@@ -5,6 +5,7 @@ goLootRespawnDays,Loot Respawn[FF4F00]Select 7 Days [-]
 ussnjTab1Title,I. SHIP & STORY
 ussnjTab2Title,II. LEARN BY DOING
 ussnjTab3Title,III. SURVIVAL & ESCAPE
+ussnjTab4Title,IV. Galley Guide
 
 ussnjHistoryTabDesc,"[FFD700]USS NEW JERSEY (BB-62) — CAMDEN MUSEUM REPLICA[-]\n[B0C4DE]Permadeath Escape Challenge • Built and modded by DevilsKut[-]\n\n[00FFFF]THE STORY & TRADER HUGH'S LOCKDOWN[-]\nModeled after the Battleship New Jersey Museum on the Camden, NJ waterfront, this 887-foot dreadnought is now Trader Hugh's fortified prison. Hugh holds the Admissions Building on the pier—his doors open [FFD700]6:00 AM to 12:00 PM (Noon) SHARP[-]. Staying inside the trader area past noon sharp is not advised—you will be dumped into the lethal harbor or into the radiated field.\n\n[00FFFF]6 DIFFICULTY TIERS & FIRST 60 SECONDS[-]\n• [FFD700]Choose Your Tour Preset:[-] Scale your run from [FFD700]Deck Tourist[-] (Easy) and [FFD700]Harbor Sightseer[-] (Default) up to [FFD700]Galley Regular, Chief Boatswain, Fleet Historian[-], or [FF5555]Admiral of the Museum[-] (Extreme).\n\n• [FFD700]Open Your Backpack Bundle & Class Bag:[-] Your Stone Axe deals [FF5555]-90% zombie damage[-]. Craft your Class Kit immediately ([FFD700]Ordnance, Security, Bio-Warfare, Recon, or Systems Engineer[-]), and you already have standard-issue armor equipped.\n\n[00FFFF]DECK-BY-DECK COMPARTMENTS TO SEARCH[-]\n• [FFD700]Weapons Room & Turrets:[-] Fire-control stations for active [FFD700]20mm Phalanx CIWS[-], [FFD700]Patriot launchers[-], three [FFD700]16-inch/50 triple turrets[-], six [FFD700]5-inch/38 twin mounts[-], Tomahawk/Harpoon missile decks & 25mm Bushmasters.\n• [FFD700]Bridge, CIC, Quarters & Services:[-] Search conning tower, CIC, Crew/Officer Quarters, Barbershop, Laundry, [FFD700]Mailroom[-] & Brig for safes, Old Cash, schematics & mail parcels.\n• [FFD700]Medical Bay, Morgue, Galleys & Engineering:[-] Scavenge [FFD700]Medical & the Morgue[-] for antibiotics, beakers & meds; galleys for cooking gear & canned fish; and Engineering turbines for resources, pipes & parts."
 	
@@ -12,10 +13,21 @@ noteDuke01Desc,"[FFD700]LEARN BY DOING (LBD) — MOD BY SPHEREII[-]\n\n[00FFFF]1
 
 ussnjGuideTab3Desc,"[FFD700]PERMADEATH RULES, RECIPES & ESCAPE ROADMAP[-]\n\n[00FFFF]1. HARDCORE SURVIVAL, WATER & CUSTOM RECIPES[-]\n• [FF5555]Instant-Death Hazards:[-] Never jump into the harbor water or step into the [FF5555]SPICY radiated perimeter[-]. Bedrolls, Land Claims, and craftable vehicles are disabled.\n• [FFD700]Sea Water = Salt (Not Boiled Water!):[-] Boiling Sea Water makes [FFD700]Salt[-]—clean Boiled Water only comes from repaired or crafted (LVL 6 workstations) [FFD700]Dew Collectors[-]. Salt has been added to most vanilla recipes as well as new crafted recipes for example [FFD700]Cucumber Water[-] and [FFD700]Salted Tuna Stew[-].\n• [FFD700]Crafting Shortcuts:[-] Any crop crafts into [FFD700]Seeds for 2 crops[-] (no perk needed); check recipes for [FFD700]Old Cash, Acid & Beakers[-].\n\n[00FFFF]2. FOLLOW THE 5 CHALLENGE STAGES (PRESS 'Y')[-]\n• [FFD700]Stage 1–2:[-] Open Backpack/Class Bag, meet Hugh (6 AM–12 PM), [FFD700]find & repair broken Dew Collectors[-], plant Farm Plots, and trees.\n• [FFD700]Stage 3–4:[-] Survive Hugh's Toll-Booth, Engineering Trap & Yacht Party missions and if needed survive the Day 7 Blood Moon, craft the [FFD700]Gyrocopter Repair Kit[-], and fly from Devil's Airstrip to Trader Bob.\n• [FFD700]Stage 5 (Bragging Rights — Wall of Heroes):[-] Reach Trader Bob and refuse the payout—lock down his shop, survive the final harbor horde in one permadeath life, and post a screenshot of your victory in [FFD700]DevilsKut's Discord (discord.gg/jxXMkH5NuS)[-] to claim your permanent plaque on the Wall of Heroes!\n\n[00FFFF]3. CUSTOM THREATS, SECRETS & LOOT BAGS[-]\nWatch for [FF5555]secret wall shortcuts[-] and traps aboard the ship. Kill leaping [FFD700]Nutty Monkeys[-] (DK Bomb) at range and watch for [FFD700]Feral Ashblast, Bastard From Hell, MicroTech[-] (50% resist) & Colonel Sanders."
 
+ussnjGuideTab4Desc,"[FFD700]GALLEY COOKING UNLOCKS, RECIPES & STATS (LVL 0–20)[-]\n\n[70B8FF]TIER 1: BASIC RATIONS & LIGHT DRINKS (LVL 0–2)[-]\n- [98FB98]Lvl 0:[-] Weak Coffee (Campfire: 1 Sea Water, 1 Coffee Beans | +8W, +2HP, 4% Dysentery), Goldenrod Tea (+18W), Corn Bread, Corn on the Cob, Baked Potato\n- [98FB98]Lvl 1:[-] Red Tea (+18W), Chicken Nuggets (+12F, +6HP), Roadrunner Jerky (+15F, +7HP), Grilled/Boiled Meat (+1 Salt added)\n- [98FB98]Lvl 2:[-] Yucca Juice (+26W), Salted Salmon (Campfire: 1 Can Salmon, 1 Salt | +25F, -5W, +9HP), Salted Pickles (Backpack: 2 Cucumber, 1 Sea Water, 1 Salt | +15F, +10W, +8HP)\n\n[70B8FF]TIER 2: HEARTY GALLEY MEALS & MID DRINKS (LVL 3–7)[-]\n- [98FB98]Lvl 3:[-] Pumpkin Bread (+6F, +3HP), Blueberry Pie (+22F, +11HP), Coffee (+18W)\n- [98FB98]Lvl 4:[-] Bacon & Eggs (+18F, +9HP), Honey Tea (+8F, +18W), Pumpkin Cheesecake (+21F, +10HP)\n- [98FB98]Lvl 5:[-] Pumpkin Pie (+25F, +12HP), Vegetable Stew (+15F, +10W, +7HP), Meat Stew (+2 Salt added | +25F, +10W, +12HP)\n- [98FB98]Lvl 6:[-] Steak & Potato (+25F, +12HP), Salted Bacon & Eggs (Campfire: 1 Bacon & Eggs, 1 Salt | +38F, -3W, +18HP), Fish Tacos (+2 Salt added | +23F, +20HP)\n- [98FB98]Lvl 7:[-] Cucumber Water (Backpack: 1 Boiled Water, 2 Cucumber | +48W, +8HP), Hobo Stew (+32F, +10W, +16HP), Chili Dog (+26F, +15HP)\n\n[70B8FF]TIER 3: HIGH-TIER COMBOS & HEAVY HYDRATION (LVL 8–14)[-]\n- [98FB98]Lvl 8:[-] Tuna & Pickle Sandwich (Backpack: 2 Corn Bread, 1 Can Tuna, 1 Pickles | +62F, +5W, +20HP), Beer\n- [98FB98]Lvl 9:[-] Ash Chicken Stew (+38F, +10W, +18HP), Sham Chowder (+26F, +5W, +40HP)\n- [98FB98]Lvl 10:[-] Tuna Fish Gravy Toast (+45F, +22HP), Honey Glazed Sham (+49F, +24HP)\n- [98FB98]Lvl 12:[-] Chicken Wings (+49F, +24HP), Yucca Juice Smoothie (+16F, +58W)\n- [98FB98]Lvl 14:[-] Salted Steak & Eggs (Campfire: 1 Steak & Potato, 1 Salt | +58F, -5W, +25HP), Salted Tuna Stew (Campfire + Pot: 1 Can Tuna, 1 Potato, 1 Corn, 1 Salt, 1 Boiled Water | +55F, +25W, +30HP)\n\n[70B8FF]TIER 4: MASTER ELIXIRS & FEAST RATIONS (LVL 15–20)[-]\n- [98FB98]Lvl 15–18:[-] Grandpa's Awesome Sauce (15), Moonshine (16), Learning Elixir (18)\n- [98FB98]Lvl 20:[-] Honey Brisket (+70F, +35HP)\n\n[FFD700]GALLEY NOTE:[-] Boil 1 Sea Water in a Campfire with a Cooking Pot to make 1 Salt (boiling Sea Water directly into Boiled Water is disabled)."
+
+
 drinkJarRiverWater,Sea Water
 drinkJarRiverWaterDesc,Unfiltered sea water collected from open water sources. Boil it down in a campfire with a cooking pot to harvest salt.
 resourceSalt,Salt
 resourceSaltDesc,"Coarse mineral salt harvested from evaporated sea water. Used to season cooked meals and preserve rations in the wasteland."
+
+U-Boat,"U-Boat"
+U-BoatS2,"Damaged U-Boat"
+U-BoatDesc,"A decommissioned naval submarine. Can be searched for supplies and salvaged for metal, mechanical, and electrical parts with a wrench."
+
+missileOrdnanceDesc,"Military aerial ordnance. Can be searched for munitions and salvaged for gunpowder, guidance electronics, mechanical parts, and rocket components with a wrench."
+AGM-65Maverick,"AGM-65 Maverick"
+PL-11 (2),"PL-11 Dual Rack"
 
 foodSaltedSalmon,Salt-Cured Salmon
 foodSaltedSalmonDesc,"Canned salmon cured in coarse sea salt over a campfire. Boosts calorie density at the cost of a little extra thirst."
@@ -55,6 +67,7 @@ ESCAPE_AIR_STRIP,Devil's Air Strip
 Trader_dock,Museum Trader
 Spicy_Sea_10,Yacht Club
 ENTRANCE_TRAP,Museum Toll Booths
+Jeffelon_Zuckergates_Estate,Jeffelon Zuckergates Estate
 
 plantedCucumber_plant1,Cucumber (Seed)
 plantedCucumber_plant1Desc,"Plant in a farm plot or fertile soil to grow fresh cucumbers. Essential for crafting Cucumber Water and Salted Pickles."
@@ -91,6 +104,8 @@ Completion,Finale Ticket: Escape to Freedom
 CompletionDesc,"[00FF00]ENDING A: THE ESCAPE[-]\n\nRead this ticket from Trader Bob and fly to the sweet life you deserve."
 Bragging Rights,Finale Ticket: Bragging Rights
 BraggingRightsDesc,"[FF00BF]ENDING B: BRAGGING RIGHTS[-]\n\nRead this ticket to stand and fight the incoming horde for Trader Bob. Prove you own the battleship and claim ultimate bragging rights."
+
+buffUssnjFinalKillCounter,"Kills: {0:0}"
 
 gunT4Minigun,Minigun
 MinigunDesc," Very beefy and heavy gun "You will be slowed" "
@@ -205,6 +220,7 @@ vehiclesT3,Tier 3: Gas Cans
 vehiclesT4,Tier 4: Acid
 vehiclesT5,Tier 5: Flight
 
+vehicleGyrocopterRepairKit,Gyrocopter Repair Kit
 questRewardGyrocopterPartsBundle,Gyrocopter Parts Bundle
 
 meleeWpnBladeT3Machete,Devils' Blade
@@ -214,6 +230,12 @@ npcTraderJoel, Shadow_Floodlight
 
 zombieKamikazeBurnt,Ashen Seeker
 zombieKamikazeBurntFeral,Feral Ashblast
+
+zombieMoe,Admiral Perfect Trip
+zombieMoeFeral,Feral Admiral Perfect Trip
+zombieMoeRadiated,Radiated Admiral Perfect Trip
+zombieMoeCharged,Charged Admiral Perfect Trip 
+zombieMoeInfernal,Infernal Admiral Perfect Trip
 
 zombieBiker,Devilskut
 zombieBikerFeral,Feral Devilskut
@@ -279,6 +301,12 @@ zombieBoeFeral,Feral Bollesnavs
 zombieBoeRadiated,Radiated Bollesnavs
 zombieBoeCharged,Charged Bollesnavs
 zombieBoeInfernal,Infernal Bollesnavs
+
+zombieLab,kualija
+zombieLabFeral,Feral kualija
+zombieLabRadiated,Radiated kualija
+zombieLabCharged,Charged kualija
+zombieLabInfernal,Infernal kualija
 
 animalMountainLion,KatPop
 
@@ -366,6 +394,12 @@ challengeGatherGyrocopterRepairKitDesc,"With all structural materials,engines, a
 
 challenge_reward_GyrocopterKitComplete,3000 XP,Story Progression
 
+challenge_reward_UnlockGyroParts,Unlocks Gyrocopter Chassis & Accessories Recipes
+challenge_reward_UnlockGyroKit,Unlocks Gyrocopter Repair Kit Recipe
+challenge_reward_GyroKitComplete,2500 XP & Unlocks Battleship Museum Quest
+
+meleeToolCommandoBreacher,Commando Breaching Tool
+
 # --- Trader Jen ---
 challengeMeetJenShort,Meet Trader Dawnrox
 challengeMeetJenDesc," You can find Trader Dawnrox in the makeshift sickbay at Jen's clinic. She is friendlier than Trader Rekt and deals mostly in Medical supplies."
@@ -447,6 +481,7 @@ tutorialTipQuest05,"(Intercom static) You think you can just walk away from me? 
 
 tutorialTipQuest06,"This is your final ticket out of this living hell. You've got Bob's notes and the fuel you need. Sneak out to Devil's Airstrip, clear out the flesh-eaters guarding the tarmac, and use that repair kit you've been secretly putting together to get that gyrocopter airborne. Fly low, follow the coordinates to my mechanic shop, and don't look back. Hugh can't reach you in the sky."
 
+tutorialTipQuest07,"[FFD700]EMERGENCY GENERATOR ONLINE[-]\n\nWhile priming the auxiliary generator panel, you pry loose a heavy [FFFF00]Commando's Breaching Tool[-] wedged behind the housing.\n\n[98FB98]TACTICAL NOTE:[-] This tool is reinforced to have a [FFFF00]1 time --1-shot USE[-] even a [FF3333]1,000,000 HP[-] bulkhead. Equip it from your inventory (or ground if bag is full) and strike the [FF3333]red 1,000,000 HP block[-] leading to the [FFFF00]secret tunnel entrance below the engineering deck[-] to escape!"
 
 challenge_StartingBattleship,"The Battleship Captive"
 challenge_StartingBattleship_subtitle,"Survival Under Lock and Key"
@@ -460,7 +495,7 @@ quest_BattleshipMuseum_offer,"You want a scrap of food tonight? Then you're goin
 
 quest_BattleshipMuseum1,"The Engineering Trap"
 quest_BattleshipMuseum1_subtitle,"Survive Hugh's Death Trap in Engineering"
-quest_BattleshipMuseum1_description,"You tried to slip away toward Bob's coordinates, but Trader Hugh treats his captives with an iron fist and caught wind of your defiance. In a paranoid rage over losing his forced labor, he rigged the entire Engineering room with an explosive dead man's switch to execute you. The moment you step into the lower deck, the trap springs—but the explosives malfunction. Instead of blowing you to pieces, the system triggers the emergency security lockdown doors, trapping you in pitch blackness while releasing a massive, starving horde of zombies directly onto your position. You have to fight off this claustrophobic nightmare before you can even look for the Commando to override to the secret tunnel hatch  [FFFF00]below the engineering deck[-]."
+quest_BattleshipMuseum1_description,"You tried to slip away toward Bob's coordinates, but Trader Hugh treats his captives with an iron fist and caught wind of your defiance. In a paranoid rage over losing his forced labor, he rigged the entire Engineering room with an explosive dead man's switch to execute you. The moment you step into the lower deck, the trap springs—but the explosives malfunction. Instead of blowing you to pieces, the system triggers the emergency security lockdown doors, trapping you in pitch blackness while releasing a massive, starving horde of zombies directly onto your position. You have to fight off this claustrophobic nightmare and while activating the emergency generator you find a [FFFF00]Commando's breaching tool[-] that is strong enough to 1 shot the block! Use it to hit the [FF3333]red 1,000,000 HP block[-] leading to the [FFFF00]secret tunnel entrance below the engineering deck[-]."
 quest_BattleshipMuseum1_offer,"(Intercom static) You think you can just walk away from me? You belong to this pier now! If you won't work the forge, you can bleed for it. I've locked down the entire Engineering deck and opened up the holding pens. Enjoy the dark, you ungrateful rat. Let's see if those walkers leave enough of you to clean up the mess."
 
 quest_BattleshipMuseum03,"The Yacht Party Gauntlet"
@@ -477,10 +512,10 @@ challenge_BattleshipMuseum05,"Safe Harbor"
 challenge_BattleshipMuseum05_subtitle,"Speak with Trader Bob at his Mechanic Shop"
 challenge_BattleshipMuseum05_description,"The engine of the gyrocopter roars to life, carrying you far above the zombie-infested harbor and out of Trader Hugh's tyrannical reach. Following the flight coordinates, you successfully touch down in the secure roof top of Trader Bob's Mechanic Shop. The smell of motor oil and the sound of whirring power tools replace the nightmare of the battleship. Bob walks out to meet you, wiping his grease-stained hands on a rag, eagerly waiting to see if you actually managed to bring back the priceless mechanical manuals from the storage facility.\nWell look at you! You actually survived Hugh's little death trap and flew that rust-bucket all the way here. Hand over those manuals, friend, you've officially earned your freedom, and a cold drink's on me."
 
-quest_BattleshipMuseum6,"Noisy Neighbors"
+quest_BattleshipMuseum6,"Noisy Neighbors, optional mission"
 quest_BattleshipMuseum6_subtitle,"Clear out the infested park"
 quest_BattleshipMuseum6_description,"Trader Hugh need some peace and quiet"
-quest_BattleshipMuseum6_offer,"Maybe, I will give you something for your troubles."
+quest_BattleshipMuseum6_offer,"Maybe, I will give you something for your troubles. \nPsst, or you can find the hidden switch for his stash. Bob."
 
 Challenge_Completion,"Freedom Earned"
 Challenge_Completion_subtitle,"Escape Complete!"
@@ -489,28 +524,34 @@ Challenge_Completion_description,"Congratulations! You defied Trader Hugh's tyra
 
 quest_Battleship_FinaleChoice,The Final Call
 quest_Battleship_FinaleChoice_subtitle,Choose Your Endgame
-quest_Battleship_FinaleChoice_description,"The airstrip is secure, but your final move is up to you. Speak with the Trader and choose your ticket: [00FF00]Completion[-] to fly out, or [FF00BF]Bragging Rights[-] to stand and fight at Trader Bob's rather than tucking your tail and running."
+quest_Battleship_FinaleChoice_description,"The airstrip is secure, but your final move is up to you. Speak with the Trader and choose your ticket: [00FF00]Completion[-] to fly out and enjoy the sweet life, or [FF00BF]Bragging Rights[-] to stand and fight at Trader Bob's."
 
 challenge_BattleshipMuseum05_Alt,quests,The Final Breakout
 challenge_BattleshipMuseum05_Alt_subtitle,Escape to Freedom
-challenge_BattleshipMuseum05_Alt_description,quests,Quest,,,You've chosen to break out for good. Push through the final compound, secure your ride, and leave the harbor behind.
-challenge_BattleshipMuseum05_Alt_offer,quests,Quest,,,Take the Completion Ticket, clear the final compound, and fly out to freedom.
+challenge_BattleshipMuseum05_Alt_description,You've chosen to kick off your boots and enjoy the sweet life, secure your ride, and leave the harbor behind.
+challenge_BattleshipMuseum05_Alt_offer,Take the Completion Ticket and fly out to freedom.
 
 challenge_BattleshipMuseum05,Stand and Fight: Hold Trader Bob's
 challenge_BattleshipMuseum05_subtitle,Bragging Rights
-challenge_BattleshipMuseum05_description,"Rather than tucking your tail and running, you're digging in right where you landed. Help Trader Bob's compound, wipe out the incoming infected, and claim ultimate bragging rights."
-challenge_BattleshipMuseum05_offer,"Rather than tucking your tail and running, hold your ground at Trader Bob's compound and clear every last infected at the landing zone."
+challenge_BattleshipMuseum05_description,"Rather than kicking off your boots and enjoying your sweet life you have earned, you're digging in right where you landed. Help Trader Bob's compound, survive the 10 waves of incoming infected, and claim ultimate bragging rights."
+challenge_BattleshipMuseum05_offer,"Rather than kicking off your boots and enjoying your sweet life, hold your ground at Trader Bob's compound and clear every last infected at the landing zone."
 
 Congrats,"Battleship Challenge Complete"
 Congrats_message,"Congrats!  You have completed the Battleship Museum Challenge! GG!! Thank you for playing! If you are up for another challenge Please try the [FFFF00] Destroyer of Dreams High Seas [-] and [FFFF00] Aircraft Carrier Challenge High Seas [-]on the 7D2D Mod launcher by Sphereii or on 7daystodiemods.com"
 
 Challenge_Completion_BraggingRights,Victory: Ultimate Bragging Rights
 Challenge_Completion_BraggingRights_subtitle,You Stood Your Ground
-Challenge_Completion_BraggingRights_description,"You refused to run and held Trader Bob's compound against the worst the island had to throw at you. You didn't just survive—you conquered the USS New Jersey Battleship Museum challenge."
+Challenge_Completion_BraggingRights_description,"You refused to leave and held Trader Bob's compound against the worst the island had to throw at you. You didn't just survive—you conquered the USS New Jersey Battleship Museum challenge."
 				
 BraggingRights_Congrats_Title,"ULTIMATE BRAGGING RIGHTS!"
-Congrats_message_BraggingRights,"[FF00BF]YOU STOOD YOUR GROUND AND WON![-]\n\nRather than tucking your tail and running, you held the landing zone at Trader Bob's and wiped out the final onslaught. Nobody on the island can question your grit—you've earned true Bragging Rights!"
+Congrats_message_BraggingRights,"[FF00BF]YOU STOOD YOUR GROUND AND WON![-]\n\nRather than flying off into the sunset, you held the landing zone at Trader Bob's and wiped out the final onslaught. Nobody on the island can question your grit—you've earned true Bragging Rights!\n\nTake a screenshot of your completed challenge and post it in DevilsKut's Discord to earn your permanent plaque on the Wall of Heroes:
+Join the Official Discord: https://discord.gg"
 
+quest_JeffelonRetirement,Retiring in Style
+quest_JeffelonRetirement_subtitle,Claim the Jeffelon Zuckergates Estate
+quest_JeffelonRetirement_description,"You have earned your bragging rights. Travel to the Jeffelon Zuckergates Estate—a fortified hillside mansion complete with perimeter walls, pools, and an underground bunker—clear out any unwanted guests, and settle into your apocalypse retirement home."
+quest_JeffelonRetirement_offer,"You proved you can survive the worst out there. Why not live like a billionaire while the world burns? Head over to the Jeffelon Zuckergates Estate and make yourself at home."
+quest_JeffelonRetirement_completion,"Coordinates are marked on your map. Watch out for sleepers inside, and remember to seal the sewer tunnel once you move in."
 
 quest_sweet_life,Sweet Life
 quest_sweet_life_subtitle,Find the Blue Sky Project

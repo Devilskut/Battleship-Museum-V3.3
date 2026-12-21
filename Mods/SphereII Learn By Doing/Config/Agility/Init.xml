@@ -17,15 +17,15 @@
                  1200, the same number every perk uses, level 1 lands in under two
                  hours and the full ten levels total 31,150, still three and a half
                  times a perk's whole ladder. The 1.2 curve is global and unchanged. -->
-            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$attagility_lbd_xptonext" operation="set" value="1200"/>
+            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$attagility_lbd_xptonext" operation="set" value="1000"/>
 
             <!-- perkArchery -->
             <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perkarchery_lbd_xp" operation="set" value="0"/>
-            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perkarchery_lbd_xptonext" operation="set" value="600"/>
+            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perkarchery_lbd_xptonext" operation="set" value="500"/>
 
             <!-- perkGunslinger -->
             <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perkgunslinger_lbd_xp" operation="set" value="0"/>
-            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perkgunslinger_lbd_xptonext" operation="set" value="600"/>
+            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perkgunslinger_lbd_xptonext" operation="set" value="500"/>
 
             <!-- perkDeepCuts -->
             <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$perkdeepcuts_lbd_xp" operation="set" value="0"/>

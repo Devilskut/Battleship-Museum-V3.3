@@ -3,7 +3,7 @@
 	<ServerGroup Name="USS New Jersey Battleship Museum Challenge" Logo="" Description="Can you escape the Battleship?">
 		<Server Name="USS New Jersey Battleship Museum Challenge V.3.3" Logo="">
 			<Description>
-				An overhaul mod pack for Release Ver. 3.4 (b10).
+				An overhaul mod pack for Release Ver. 3.5 (b16).
 
 				This mod pack was created for a solo or dual permadeath survival challenge onboard a full-scale Camden, NJ Waterfront replica of the US Iowa-class Battleship (USS New Jersey BB-62), concept design, custom POIs, items, and quests engineered by DevilsKut.
 
@@ -39,13 +39,13 @@
 
 				Military Blocks							-Author: Cannon_Fodder83, Shrader971
 				0-SCore, Learn by Doing					-Author: Sphereii
-
+				Locks									-Author: Xyth
 				Shout outs and thanks to the mod authors, Special CPB Blocks permission by StallionsDen CP Team, SarahAndJeff, TFP, Specter (toSarahandjeff).
 
 				Join the Official Discord for support, bug reports, and Wall of Heroes submissions: https://discord.gg
 
 			</Description>
-			<Version>3.4 (b10)</Version>
+			<Version>3.5 (b16)</Version>
 			<EAC>Disabled</EAC>
 			<Discord>https://discord.gg</Discord>
 			<Donate></Donate>
