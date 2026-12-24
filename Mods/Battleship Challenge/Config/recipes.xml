@@ -115,7 +115,7 @@
 		</recipe>
 
 		<recipe name="plantedCucumber_plant1" count="1">
-		<ingredient name="Cucumber" count="2" />
+		    <ingredient name="Cucumber" count="2" />
 		</recipe>
 
 		<recipe name="LumberJack" count="1" craft_time="1" is_trackable="false">
@@ -216,6 +216,61 @@
 		<recipe name="resourceSalt" count="1" craft_area="campfire" craft_tool="toolCookingPot" craft_time="30">
             <ingredient name="drinkJarRiverWater" count="1"/>
         </recipe>	
+  
+	<recipe name="ceilingLight05" count="1" craft_area="workbench" tags="workbenchCrafting">
+			<ingredient name="resourceForgedIron" count="2"/>
+			<ingredient name="resourceElectricParts" count="2"/>
+			<ingredient name="resourceScrapPolymers" count="2"/>
+		</recipe>
+
+		<recipe name="recessedLight" count="1" craft_area="workbench" tags="workbenchCrafting">
+			<ingredient name="resourceForgedIron" count="2"/>
+			<ingredient name="resourceElectricParts" count="3"/>
+			<ingredient name="resourceScrapPolymers" count="2"/>
+		</recipe>
+
+		<recipe name="lightPanelLEDBlack" count="1" craft_area="workbench" tags="workbenchCrafting">
+			<ingredient name="resourceForgedIron" count="2"/>
+			<ingredient name="resourceElectricParts" count="4"/>
+			<ingredient name="resourceScrapPolymers" count="3"/>
+		</recipe>
+
+		<!-- Wall Sconce -->
+		<recipe name="lightWallGooseneckGrey" count="1" craft_area="workbench" tags="workbenchCrafting">
+			<ingredient name="resourceForgedIron" count="3"/>
+			<ingredient name="resourceElectricParts" count="2"/>
+		</recipe>
+
+		<!-- Table & Desk Lamps -->
+		<recipe name="tableLampLight01White" count="1" craft_area="workbench" tags="workbenchCrafting">
+			<ingredient name="resourceForgedIron" count="1"/>
+			<ingredient name="resourceElectricParts" count="2"/>
+			<ingredient name="resourceCloth" count="2"/>
+		</recipe>
+
+		<recipe name="endTableLamp" count="1" craft_area="workbench" tags="workbenchCrafting">
+			<ingredient name="resourceForgedIron" count="1"/>
+			<ingredient name="resourceElectricParts" count="2"/>
+			<ingredient name="resourceCloth" count="2"/>
+		</recipe>
+
+		<recipe name="deskLampLight02Brown" count="1" craft_area="workbench" tags="workbenchCrafting">
+			<ingredient name="resourceForgedIron" count="2"/>
+			<ingredient name="resourceElectricParts" count="2"/>
+		</recipe>
+
+		<recipe name="deskLampLight02Green" count="1" craft_area="workbench" tags="workbenchCrafting">
+			<ingredient name="resourceForgedIron" count="2"/>
+			<ingredient name="resourceElectricParts" count="2"/>
+			<ingredient name="resourceScrapPolymers" count="1"/>
+		</recipe>
+
+		<recipe name="deskLampLight02Blue" count="1" craft_area="workbench" tags="workbenchCrafting">
+			<ingredient name="resourceForgedIron" count="2"/>
+			<ingredient name="resourceElectricParts" count="2"/>
+			<ingredient name="resourceScrapPolymers" count="1"/>
+		</recipe>
+  
 	</append>
   <remove xpath="/recipes/recipe[@name='drinkJarBoiledWater' and ingredient[@name='drinkJarRiverWater']]"/>
 

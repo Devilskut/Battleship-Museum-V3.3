@@ -15,7 +15,7 @@
 			</effect_group>
 		</buff>
 	</append>
-
+	
 	<insertAfter xpath="//buff[@name='buffInternalBleeding']">
 <buff name="buffInternalBleedingAC" name_key="buffInternalBleedingName" description_key="buffInternalBleedingDesc" tooltip_key="buffInternalBleedingTooltip" icon="ui_game_symbol_critical" icon_color="255,0,0" icon_blink="true">
 	<damage_type value="bloodloss"/>		

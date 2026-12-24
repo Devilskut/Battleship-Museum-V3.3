@@ -48,6 +48,25 @@ foodTunaPickleSandwichDesc,"Two salvaged Sham sandwiches stacked with canned tun
 drinkJarRedTea,Bug Juice
 drinkJarRedTeaDesc,Rumors Say it can clean the paint off bulkheads.
 
+ceilingLight05,Flush Ceiling Light
+ceilingLight05Desc,"A compact, centered overhead ceiling fixture. Hold [E] to toggle power or adjust light color and brightness."
+recessedLight,Recessed Ceiling Light
+recessedLightDesc,"A flush-mounted square ceiling light panel. Hold [E] to toggle power or customize color and range."
+lightPanelLEDBlack,Black LED Ceiling Panel
+lightPanelLEDBlackDesc,"A modern black-framed overhead LED panel. Hold [E] to toggle power or customize color and brightness."
+lightWallGooseneckGrey,Grey Gooseneck Wall Light
+lightWallGooseneckGreyDesc,"An industrial wall-mounted gooseneck sconce. Hold [E] to toggle power or customize color and brightness."
+tableLampLight01White,White Table Lamp
+tableLampLight01WhiteDesc,"A classic fabric-shaded table lamp for quarters and cabins. Hold [E] to toggle power or adjust lighting."
+endTableLamp,End Table Lamp
+endTableLampDesc,"A compact bedside or desk lamp. Hold [E] to toggle power or adjust light color and intensity."
+deskLampLight02Brown,Brown Desk Lamp
+deskLampLight02BrownDesc,"A metal-shaded task lamp in a brown finish. Hold [E] to toggle power or adjust light color and brightness."
+deskLampLight02Green,Green Banker Desk Lamp
+deskLampLight02GreenDesc,"A classic green-shaded brass desk lamp for navigation desks and offices. Hold [E] to toggle power or adjust lighting."
+deskLampLight02Blue,Blue Desk Lamp
+deskLampLight02BlueDesc,"A metal-shaded task lamp in a navy blue finish. Hold [E] to toggle power or adjust light color and brightness."
+
 foodRawMeat,Prime Kuts
 foodRawMeatDesc,"Prime Kuts: Because nothing says 'five-star dining' like hacking up a deer in a radiated wasteland."
 
@@ -296,11 +315,11 @@ zombieMaleHazmatRadiated,Radiated Audiogasms
 zombieMaleHazmatCharged,Charged Audiogasms
 zombieMaleHazmatInfernal,Infernal Audiogasms
 
-zombieBoe,Bollesnavs
-zombieBoeFeral,Feral Bollesnavs
-zombieBoeRadiated,Radiated Bollesnavs
-zombieBoeCharged,Charged Bollesnavs
-zombieBoeInfernal,Infernal Bollesnavs
+zombieYo,Bollesnavs
+zombieYoFeral,Feral Bollesnavs
+zombieYoRadiated,Radiated Bollesnavs
+zombieYoCharged,Charged Bollesnavs
+zombieYoInfernal,Infernal Bollesnavs
 
 zombieLab,kualija
 zombieLabFeral,Feral kualija
@@ -308,10 +327,15 @@ zombieLabRadiated,Radiated kualija
 zombieLabCharged,Charged kualija
 zombieLabInfernal,Infernal kualija
 
+zombieBusinessMan,GodZiebZilla
+zombieBusinessManFeral,Feral GodZiebZilla
+zombieBusinessManRadiated,Radiated GodZiebZilla
+zombieBusinessManCharged,Charged GodZiebZilla
+zombieBusinessManInfernal,Infernal GodZiebZilla
+
 animalMountainLion,KatPop
 
 Devils_Pup,Devils' Pup
-
 
 # ============================================================
 # CHALLENGES - GROUPS
@@ -398,7 +422,9 @@ challenge_reward_UnlockGyroParts,Unlocks Gyrocopter Chassis & Accessories Recipe
 challenge_reward_UnlockGyroKit,Unlocks Gyrocopter Repair Kit Recipe
 challenge_reward_GyroKitComplete,2500 XP & Unlocks Battleship Museum Quest
 
+
 meleeToolCommandoBreacher,Commando Breaching Tool
+meleeToolCommandoBreacherDesc,"A single-use tactical breaching tool found while activating the emergency generator. This [FFFF00]Commando's breaching tool[-] is strong enough to 1-shot the block before breaking! Use your one hit on the [FF3333]red escape block[-] leading to the [FFFF00]secret tunnel entrance below the engineering deck[-].\n CAN THROW AWAY AFTER USE"
 
 # --- Trader Jen ---
 challengeMeetJenShort,Meet Trader Dawnrox
@@ -462,7 +488,13 @@ loadingTipBattleship15_title,Permadeath & Curfew
 loadingTipBattleship15,"Designed for true Permadeath: bedrolls, land claims, and craftable vehicles are disabled. Remember—Trader Hugh's doors are only open 6:00 AM to 12:00 PM SHARP!"
 
 loadingTipBattleship16_title,Wall of Heroes — Bragging Rights
-loadingTipBattleship16,"Escaping the Museum is only half the battle. At Trader Bob's compound, refuse the payout, lock down the shop, and survive the final harbor horde in one permadeath life—then take a screenshot of your completed challenge and post it in DevilsKut's Discord (discord.gg/jxXMkH5NuS) to earn your permanent plaque on the Wall of Heroes!"
+loadingTipBattleship16,"Escaping the Museum is only half the battle. At Trader Bob's compound, refuse the payout, lock down the shop, and survive the final harbor horde in one permadeath life—then press F1, type bmreport to copy your verified Battleship Tracker debrief, and paste it in DevilsKut's Discord (discord.gg/jxXMkH5NuS) to earn your permanent plaque on the Wall of Heroes!"
+
+loadingTipBattleship17_title,Ship & Base Lighting Control
+loadingTipBattleship17,"Craft ceiling, wall, and desk lights at the Workbench—no generator needed. Hold [E] on ship or crafted lights to toggle power or edit RGB color and range, but use sparingly as too many lights will cause lag."
+
+loadingTipBattleship18_title,Bragging Rights Kill Counter
+loadingTipBattleship18,"A live zombie kill counter now tracks every enemy you drop during the Ultimate Bragging Rights showdown at Trader Bob's compound—watch your count climb as you fight to survive the final harbor onslaught."
 
 dishongTowerBundle,Battleship Starter Items,,
 dishongTowerBundleDesc,Starter items for the Battleship challenge.,,
@@ -544,8 +576,7 @@ Challenge_Completion_BraggingRights_subtitle,You Stood Your Ground
 Challenge_Completion_BraggingRights_description,"You refused to leave and held Trader Bob's compound against the worst the island had to throw at you. You didn't just survive—you conquered the USS New Jersey Battleship Museum challenge."
 				
 BraggingRights_Congrats_Title,"ULTIMATE BRAGGING RIGHTS!"
-Congrats_message_BraggingRights,"[FF00BF]YOU STOOD YOUR GROUND AND WON![-]\n\nRather than flying off into the sunset, you held the landing zone at Trader Bob's and wiped out the final onslaught. Nobody on the island can question your grit—you've earned true Bragging Rights!\n\nTake a screenshot of your completed challenge and post it in DevilsKut's Discord to earn your permanent plaque on the Wall of Heroes:
-Join the Official Discord: https://discord.gg"
+Congrats_message_BraggingRights,"[FF00BF]YOU STOOD YOUR GROUND AND WON![-]\n\nRather than flying off into the sunset, you held the landing zone at Trader Bob's and wiped out the final onslaught. Nobody on the island can question your grit—you've earned true Bragging Rights!\n\nPress F1, type bmreport to copy your verified Battleship Tracker debrief, and paste it in DevilsKut's Discord to earn your permanent plaque on the Wall of Heroes:\nJoin the Official Discord: https://discord.gg"
 
 quest_JeffelonRetirement,Retiring in Style
 quest_JeffelonRetirement_subtitle,Claim the Jeffelon Zuckergates Estate

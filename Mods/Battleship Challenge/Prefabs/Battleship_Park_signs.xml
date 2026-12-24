@@ -116,8 +116,18 @@
   <sign guid="69d15c6d-3388-451e-9f2a-276ac60e5132" name="New Sign" modified="2026-12-19 07:51:33Z" next_poly_id="0" next_text_id="1" next_noise_id="0" next_group_id="0">
     <layer name="Text 01" type="TextSignLayer" pos="0, 0" rot="0" scale="0.3, 0.3" color="#FFFFFFFF" mode="ColorOnly" font="LiberationSans" text="Text3" direction="0" spacing="1" softness="0" dilate="0" />
   </sign>
-  <sign guid="64e8b79d-470a-42bb-91e9-320ac46e9890" name="New Sign" modified="2026-12-19 07:52:04Z" next_poly_id="0" next_text_id="1" next_noise_id="0" next_group_id="0">
-    <layer name="Text 01" type="TextSignLayer" pos="0, 0" rot="0" scale="0.3, 0.3" color="#FFFFFFFF" mode="ColorOnly" font="LiberationSans" text="Text5" direction="0" spacing="1" softness="0" dilate="0" />
+  <sign guid="64e8b79d-470a-42bb-91e9-320ac46e9890" name="Admiral GODZIEBZILLA" modified="2026-12-23 23:42:00Z" next_poly_id="5" next_text_id="6" next_noise_id="0" next_group_id="0">
+    <layer name="Backdrop Fill" type="TextSignLayer" pos="0, 0" rot="0" scale="3, 3" color="#0B2F64FF" mode="ColorOnly" font="Stardos Stencil" text="____________________" direction="0" spacing="1" softness="0" dilate="2" />
+    <layer name="Star Top Left" type="TextSignLayer" pos="-0.4, 0.4" rot="0" scale="0.18, 0.18" color="#D4AF37FF" mode="ColorOnly" font="Stardos Stencil" text="*" direction="0" spacing="1" softness="0" dilate="0" />
+    <layer name="Star Top Right" type="TextSignLayer" pos="0.4, 0.4" rot="0" scale="0.18, 0.18" color="#D4AF37FF" mode="ColorOnly" font="Stardos Stencil" text="*" direction="0" spacing="1" softness="0" dilate="0" />
+    <layer name="Star Bottom Left" type="TextSignLayer" pos="-0.4, -0.4" rot="0" scale="0.18, 0.18" color="#D4AF37FF" mode="ColorOnly" font="Stardos Stencil" text="*" direction="0" spacing="1" softness="0" dilate="0" />
+    <layer name="Star Bottom Right" type="TextSignLayer" pos="0.4, -0.4" rot="0" scale="0.18, 0.18" color="#D4AF37FF" mode="ColorOnly" font="Stardos Stencil" text="*" direction="0" spacing="1" softness="0" dilate="0" />
+    <layer name="Name Text" type="TextSignLayer" pos="0, 0.14" rot="0" scale="0.105, 0.105" color="#F2CD5CFF" mode="ColorOnly" font="Stardos Stencil" text="GodZiebZilla" direction="0" spacing="0.82" softness="0" dilate="0.04" />
+    <layer name="Status Text" type="TextSignLayer" pos="0, -0.16" rot="0" scale="0.13, 0.13" color="#F2CD5CFF" mode="ColorOnly" font="Stardos Stencil" text="ADMIRAL" direction="0" spacing="0.9" softness="0" dilate="0.04" />
+    <layer name="Poly 01" type="PolygonSignLayer" pos="-0.002615799, 0.9736235" rot="0" scale="2, 0.02" color="#D4AF37FF" mode="ColorOnly" sides="4" smoothness="0" starify="0" softness="0" dilate="0" frequency="5" shapeMode="Normal" />
+    <layer name="Poly 02" type="PolygonSignLayer" pos="-0.02615799, -0.9736241" rot="0" scale="2, 0.02" color="#D4AF37FF" mode="ColorOnly" sides="4" smoothness="0" starify="0" softness="0" dilate="0" frequency="5" shapeMode="Normal" />
+    <layer name="Poly 03" type="PolygonSignLayer" pos="0.9736237, 0.04185279" rot="0" scale="0.02, 2" color="#D4AF37FF" mode="ColorOnly" sides="4" smoothness="0" starify="0" softness="0" dilate="0" frequency="5" shapeMode="Normal" />
+    <layer name="Poly 04" type="PolygonSignLayer" pos="-0.9736238, 0.03923666" rot="0" scale="0.02, 2" color="#D4AF37FF" mode="ColorOnly" sides="4" smoothness="0" starify="0" softness="0" dilate="0" frequency="5" shapeMode="Normal" />
   </sign>
   <sign guid="f4f8800c-510d-4ee3-b987-811bc2808ec4" name="Completed Kualija" modified="2026-12-19 07:58:45Z" next_poly_id="5" next_text_id="6" next_noise_id="0" next_group_id="0">
     <layer name="Backdrop Fill" type="TextSignLayer" pos="0, 0" rot="0" scale="3, 3" color="#0B2F64FF" mode="ColorOnly" font="Stardos Stencil" text="____________________" direction="0" spacing="1" softness="0" dilate="2" />

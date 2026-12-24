@@ -1,0 +1,9 @@
+C:\7D2D_Projects\BattleshipMuseumTracker\obj\Release\net48\BattleshipMuseumTracker.csproj.AssemblyReference.cache
+C:\7D2D_Projects\BattleshipMuseumTracker\obj\Release\net48\BattleshipMuseumTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\7D2D_Projects\BattleshipMuseumTracker\obj\Release\net48\BattleshipMuseumTracker.AssemblyInfoInputs.cache
+C:\7D2D_Projects\BattleshipMuseumTracker\obj\Release\net48\BattleshipMuseumTracker.AssemblyInfo.cs
+C:\7D2D_Projects\BattleshipMuseumTracker\obj\Release\net48\BattleshipMuseumTracker.csproj.CoreCompileInputs.cache
+C:\7D2D_Projects\BattleshipMuseumTracker\bin\Release\net48\BattleshipMuseumTracker.dll
+C:\7D2D_Projects\BattleshipMuseumTracker\bin\Release\net48\BattleshipMuseumTracker.pdb
+C:\7D2D_Projects\BattleshipMuseumTracker\obj\Release\net48\BattleshipMuseumTracker.dll
+C:\7D2D_Projects\BattleshipMuseumTracker\obj\Release\net48\BattleshipMuseumTracker.pdb

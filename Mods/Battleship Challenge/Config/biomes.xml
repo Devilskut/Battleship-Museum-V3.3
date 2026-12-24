@@ -2,5 +2,6 @@
        
   <!-- Remove all surface biome decorations -->
   <remove xpath="/worldgeneration/biomes/biome//decorations/decoration" />
-
+	<set xpath="/worldgeneration/biomes/biome/@gamestage_modifier">0</set>
+	<set xpath="/worldgeneration/biomes/biome/@gamestage_bonus">0</set>
 </configs>

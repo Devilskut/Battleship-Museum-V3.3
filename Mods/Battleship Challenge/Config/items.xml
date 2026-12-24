@@ -235,13 +235,12 @@
     <set xpath="/items/item[@name='drinkJarRiverWater']/property[@name='DisplayType']/@value">item</set>
 
 	<set xpath="/items/item[@name='foodEgg']/property[@name='EconomicValue']/@value">30</set>
+	<set xpath="/items/item[starts-with(@name, 'foodCan') and @name != 'foodCanSalmon' and @name != 'foodCanTuna']/property[@name='CreativeMode']/@value">None</set>
 	
 	<remove xpath="/items/item[@name='ammoProjectileZombieBoulder']" />
 	<remove xpath="/items/item[@name='ammoProjectileZombieBoulderFeral']" />
 	<remove xpath="/items/item[@name='ammoProjectileZombieBoulderCharged']" />
 	<remove xpath="/items/item[@name='ammoProjectileZombieBoulderInfernal']" />
-
-	<set xpath="/items/item[starts-with(@name, 'foodCan') and @name != 'foodCanSalmon' and @name != 'foodCanTuna']/property[@name='CreativeMode']/@value">None</set>
 
 	<insertBefore xpath="/items/item[@name='meleeHandAnimalZombieDog']">
 
@@ -275,7 +274,7 @@
 				<passive_effect name="DamageModifier" operation="perc_set" value="0" tags="earth"/>
 				<passive_effect name="DamageModifier" operation="perc_set" value="0" tags="stone"/>
 				<passive_effect name="DamageModifier" operation="perc_add" value="0" tags="metal"/>
-				<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" target="other" cvar="abrasionZombieHit" operation="set" value="1800"/> -->
+				<triggered_effect trigger="onSelfAttackedOther" action="ModifyCVar" target="other" cvar="abrasionZombieHit" operation="set" value="1800"/> 
 				<!--AbrasionRegular-->
 			</effect_group>
 		</item>
@@ -584,24 +583,6 @@
 				</effect_group>
 			</item>
 
-			<!-- Salted Pickles: Restores both food (+18) and hydration (+10) with zero dysentery risk -->
-			<item name="foodPickles">
-				<property name="CreativeMode" value="Player"/>
-				<property name="Extends" value="foodCropYuccaFruit"/>
-				<property name="CustomIcon" value="foodCropYuccaFruit"/>
-				<property name="CustomIconTint" value="160,220,130"/>
-				<property name="DescriptionKey" value="foodPicklesDesc"/>
-				<property name="UnlockedBy" value="craftingFood"/>
-				<property name="EconomicValue" value="35"/>
-				<property name="Group" value="Food/Cooking,CFFood/Cooking"/>
-				<effect_group tiered="false" name="Food Effects">
-					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$foodAmountAdd" operation="add" value="15"/>
-					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="$waterAmountAdd" operation="add" value="10"/>
-					<triggered_effect trigger="onSelfPrimaryActionEnd" action="ModifyCVar" cvar="foodHealthAmount" operation="add" value="8"/>
-					<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="buffProcessConsumables"/>
-				</effect_group>
-			</item>
-	
 		<item name="SweetLife">
 			<property name="Extends" value="adminQuestTicketMaster"/>
 			<property name="DescriptionKey" value="CompletionDesc"/>		
@@ -620,7 +601,8 @@
 		</item>
 
 		<item name="meleeToolCommandoBreacher">
-			<property name="Extends" value="meleeToolRepairT1ClawHammer" param1="CustomIcon"/>
+			<property name="Extends" value="meleeToolRepairT1ClawHammer" param1="CustomIcon,DescriptionKey"/>
+			<property name="DescriptionKey" value="meleeToolCommandoBreacherDesc"/>
 			<property name="CustomIcon" value="meleeToolSalvageT1Wrench"/>
 			<property name="CustomIconTint" value="6900D2"/>
 			<property name="Tags" value="tool,melee,lightTool"/>
@@ -1095,7 +1077,7 @@
 			</property>
 
 			<effect_group tiered="false">
-				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingFood" level="2" show_message="false"/>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddProgressionLevel" progression_name="craftingFood" level="1" show_message="false"/>
 			</effect_group>
 		</item>
 

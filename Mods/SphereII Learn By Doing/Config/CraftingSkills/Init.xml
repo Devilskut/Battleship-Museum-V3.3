@@ -84,7 +84,7 @@
             
             <!-- Robotics -->
             <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$craftingrobotics_lbd_xp" operation="set" value="0"/>
-            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$craftingrobotics_lbd_xptonext" operation="set" value="15"/>
+            <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$craftingrobotics_lbd_xptonext" operation="set" value="40"/>
 
             <!-- Armor -->
             <triggered_effect trigger="onSelfBuffStart" action="ModifyCVar" cvar="$craftingarmor_lbd_xp" operation="set" value="0"/>
